@@ -113,6 +113,9 @@ Favoriete artiest
 Tijdperiode filteren
 * Wanneer de gebruiker muziek binnen een bepaalde periode wilt bespelen, wil hij hierop kunnen filteren, zodat hij bijvoorbeeld muziek uit de jaren 80 kan uitkammen.
 
+## Lo-fi wireflow
+
+<img width="928" alt="wireflow" src="https://github.com/user-attachments/assets/d3772f31-0ce6-4e63-9bc8-9f6c0a6cfc48" />
 
 
 
