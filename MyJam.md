@@ -98,6 +98,20 @@ Nieuw instrument
 Zoeken op artiest
 * Wanneer de gebruiker een artiest opzoekt via de zoekmachine, wil hij dat hij niet alleen nummers van die artiest maar ook soort gelijke content, zodat hij meer inspiratie kan vinden.
 
+Soort muziekstuk
+* Wanneer de gebruiker solo's wilt spelen, wil hij hierin kunnen filteren, zodat hij de specifieke content krijgt die hij zoekt.
+
+Informatie nummer
+* Wanneer de gebruiker een nummer heeft gevonden, wilt hij andere informatie kunnen lezen over de origin van het nummer, zodat hij zijn muziek kennis kan verbreden.
+
+Willekeurige knop
+* Wanneer de gebruiker nieuwe muziek wilt ontdekken, wil hij een verrassing's knop die willekeurige muziek aanbiedt, zodat hij meer kan ontdekken.
+
+Favoriete artiest
+* Wanneer de gebruiker een favorieten artiest heeft, wilt hij deze kunnen opslaan op zijn profiel, zodat hij snel en gemakkelijk bij muziek van die artiest kan komen.
+
+Tijdperiode filteren
+* Wanneer de gebruiker muziek binnen een bepaalde periode wilt bespelen, wil hij hierop kunnen filteren, zodat hij bijvoorbeeld muziek uit de jaren 80 kan uitkammen.
 
 
 
