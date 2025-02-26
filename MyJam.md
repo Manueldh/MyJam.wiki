@@ -51,6 +51,59 @@ Een speelse & dynamische app met leuke kleurtjes die creativiteit stimuleert.
 * Express voor de server
 * Node.js voor algemene backend 
 
+## Job stories
+
+Zoekfunctionaliteit
+* Wanneer de gebruiker een nieuw nummer wilt vinden om te spelen, wil hij gebruik maken van de zoekfunctie zodat hij kan filteren en sorteren op genre, instrument en moeilijkheidsgraad. 
+
+Persoonlijke voorkeuren
+* Wanneer de gebruiker voornamelijk een specifieke genre speelt, wil hij/zij dat de app zijn voorkeur onthoudt en vooral nummers uit dat genre aanbeveelt.
+
+Inspiratie
+* Wanneer de gebruiker geen idee heeft welk nummer hij/zij wilt bespelen, wilt hij dat de app een willekeurig nummer aanbeveelt op basis van voorkeuren, zodat hij snel en makkelijk nieuwe muziek ontdekt.
+
+Navigatie
+* Wanneer de gebruiker een lijst met aanbevolen nummers bekijkt, wil hij direct een preview kunnen horen, zodat hij sneller kan beslissen of het een interessant nummer is.
+
+Personalisatie
+* Wanneer de gebruiker door zoekresultaten bladert, wil hij een favorieten lijst kunnen maken, zodat hij nummers kan opslaan en gemakkelijk terug kan vinden.
+
+Ontdekking
+* Wanneer de gebruiker in een andere stemming is dan normaal, wil hij dat de app af en toe iets onverwachts aanbeveelt, zodat hij uit zijn comfort zone kan stappen binnen de muziek.
+
+Sociale functie
+* Wanneer de gebruiker een nummer geweldig vind wilt hij deze kunnen delen met zijn vrienden, zodat zij het ook kunnen proberen.
+
+Community
+* Wanneer een bepaald nummer vaak wordt gespeeld door andere gebruikers van hetzelfde niveau, dan wil de gebruiker deze kunnen zien, zodat het duidelijk is welke nummers populair zijn binnen een bepaalde groep.
+
+Beoordeling
+* Wanneer de gebruiker een nummer moeilijk vind, wil hij in de app kunnen zien hoe anderen het beoordelen qua moeilijkheidsgraad, zodat hij beter kan inschatten of het geschikt is.
+
+Integratie met andere platforms
+* Wanneer de gebruiker een nummer zoekt, wil hij de direct bijhorende Youtube-tutorials kunnen vinden, zodat hij sneller de oefening kan oppakkken.
+
+Info nummer
+* Wanneer de gebruiker een lijst met nummers bekijkt, wil hij direct kunnen zien of er een backing track beschikbaar is, zodat hij makkelijker mee kan spelen.
+
+Geschiedenis
+* Wanneer de gebruiker een nummer eerder heeft gespeeld, wil hij dit kunnen markeren als 'gespeeld' in zijn profiel, zodat hij bijhoud wat hij al heeft geprobeerd.
+
+Aparte lijst
+* Wanneer de gebruiker een nummer te moeilijk vind, wil hij deze kunnen opslaan in een map 'toekomstige uitdaging', zodat hij deze later terug kan vinden.
+
+Nieuw instrument
+* Wanneer de gebruiker een nieuw instrument leert spelen, wil hij dat de app aanbevelingen daarop aanpast, zodat hij nummers krijgt die geschikt zijn voor beginners.
+
+Zoeken op artiest
+* Wanneer de gebruiker een artiest opzoekt via de zoekmachine, wil hij dat hij niet alleen nummers van die artiest maar ook soort gelijke content, zodat hij meer inspiratie kan vinden.
+
+
+
+
+
+
+
 
 
  
