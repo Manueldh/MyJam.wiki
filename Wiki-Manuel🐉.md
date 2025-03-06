@@ -9,3 +9,7 @@ Als laatste hebben we ook afspraken gemaakt in ons team, zo hebben we een aantal
 
 
 # Week 4
+In week 4 ben ik zelf vooral bezig geweest met de api van Spotify laten werken. Ik liep hier tegen veel problemen aan omdat er nergens echt duidelijk stond hoe het nou moest en ik kreeg verschillende errors. Ik had vooral grote problemen met een temporary authentication key maar op het moment dat ik het schrijf werkt het nu wel, alleen nog niet op de manier die we willen. Op het moment moet de gebruiker zelf met Spotify inloggen om data te kunnen zien, maar we willen dat de gebruiker gewoon kan 'browsen' door muziek zonder zelf een Spotify account te moeten hebben.
+
+
+
