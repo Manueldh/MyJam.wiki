@@ -121,6 +121,7 @@ Tijdperiode filteren
 
 <img width="977" alt="Scherm­afbeelding 2025-03-07 om 14 48 01" src="https://github.com/user-attachments/assets/ccebfb72-7281-43b4-a912-24a5598cfe32" />
 
+## Competenties
 
 
 
