@@ -1,1 +1,7 @@
 # Week 3
+
+Hier zijn we, voor mijn gevoel, echt begonnen aan het project. Na oude en nieuwe theorie geleerd te hebben voor twee weken door middel oefeningen hebben we teams gemaakt. En zijn direct daarna aan de slag gegaan met het bedenken van een goede matching applicatie. Zo hebben we enkele methodes gebruikt, ieder heeft ideeen ingebracht en zijn zo uitgekomen met het idee van een website die helpt bij het vinden van muziek om zelf te leren op basis van voorkeuren en eigen muzikale ervaringen. Zo zijn we dus al bezig geweest met de competenties Samen ontwerpen, verbeelden en conceptualiseren en eigenlijk ook wel georganiseerd en professioneel ontwerpen.
+
+Later in de week hebben we de taken meer opgesplitst, zo zijn andere begonnen met een basis neerzetten van onze server, en zijn we aan de slag gegaan met schermen ontwerpen, ik zelf heb me uiteindelijk gefocust op een passend logo maken, daarbij eerst onderzoek gedaan naar wat allemaal mogelijk is en passend zou zijn bij ons idee. Daarna aan de slag gegaan een meerdere variaties op gemaakt, om uiteindelijk met overleg van het team een keuze te maken voor ons logo. Hierbij komt bijvoorbeeld vakkundig en onderzoekend ontwerpen kijken, maar ook evalueren, of de juiste keuzes gemaakt zijn en wat er te veranderen is.
+
+# Week 4
