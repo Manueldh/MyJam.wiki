@@ -122,6 +122,20 @@ Tijdperiode filteren
 <img width="977" alt="Scherm­afbeelding 2025-03-07 om 14 48 01" src="https://github.com/user-attachments/assets/ccebfb72-7281-43b4-a912-24a5598cfe32" />
 
 ## Competenties
+In de eerste week waarin we zijn gaan samen werken hebben we al een proces doorstaan dat kan gekoppeld worden aan verschillende competenties. Zoals: oriënteren en begrijpen, verbeelden en conceptualiseren, prototypen en uitwerken.
+
+### Oriënteren en begrijpen
+We hebben producteisen onderzocht waarin we ons op willen focussen in onze webapp en vervolgens hebben we onderzoek gedaan naar wat mogelijk is qua technische eisen. Hierbij hebben we het over databases, API'S en voor de toepassende code benodigdheden (Node.js en express etc.). Maar ook hebben we visueel onderzoek gedaan aan de hand van moodboards en wireframes om verschillende mogelijkheden van onze toekomstige web-app op tafel te leggen. 
+
+We dachten eraan naar nader onderzoek om de Spotify API te gebruiken voor de muziek data. Alleen heeft deze database niet alle elementen waarop we willen kunnen filteren en sorteren (zoals instrumenten en moeilijkheidsgraad). We zijn nog in onderzoek of we hierin chatgpt deze data misschien kan aanvullen.
+
+### Verbeelden en conceptualiseren
+Om ons idee tot leven te wekken hebben we in eerste instantie mindmaps gemaakt om onze mogelijkheden te bekijken qua concept. We willen graag voor een concept gaan dat ieder teamlid in geïnteresseerd is. We zijn zo gekomen bij een app voor mensen die een muziek instrument bespelen en inspiratie zoeken voor liedjes. Om dit idee verder te verbeelden en conceptualiseren zijn we aan de slag gegaan met een visueel moodboard en een lo-fi ontwerp. Vervolgens zijn we samen in gesprek gegaan over welke look en feel wij allemaal individueel hebben bij het thema van onze webapp. Hieruit kwamen kleuren zoals geel en oranje naar voren en waren we het hier snel over eens.
+
+We hebben een nieuwe visuele moodboard gemaakt op de afgesproken look en feel en vervolgens zijn we van lo-fi naar hi-fi gaan ontwerpen met de gekozen stijl.
+
+
+
 
 
 
