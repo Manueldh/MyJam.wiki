@@ -15,7 +15,7 @@ Op basis van de muziekinstrument die je speelt nummers ter inspiratie aangeboden
 ### _Doelgroep_
 Onze doelgroep bestaat uit mensen die een muziekinstrument bespelen, variërend van beginners tot gevorderden. Ze hebben een passie voor muziek en zoeken inspiratie om nieuwe nummers te spelen. Dit kunnen jongeren zijn die net beginnen met gitaar, maar ook volwassenen die een nieuw instrument leren. Onze app helpt hen bij het ontdekken van geschikte nummers, afgestemd op hun speelniveau, muzieksmaak en instrument.
 
-### _Interacties_
+### _Componenten_
 * Account maken
 * Muziekinstrument kiezen
 * Zoeken
