@@ -134,8 +134,13 @@ Om ons idee tot leven te wekken hebben we in eerste instantie mindmaps gemaakt o
 
 We hebben een nieuwe visuele moodboard gemaakt op de afgesproken look en feel en vervolgens zijn we van lo-fi naar hi-fi gaan ontwerpen met de gekozen stijl.
 
+<img width="335" alt="Scherm­afbeelding 2025-03-09 om 18 22 25" src="https://github.com/user-attachments/assets/bf666d96-4686-41a1-b0a3-ab2243cd36a7" />
 
+### Stijlblad
+<img width="674" alt="Scherm­afbeelding 2025-03-09 om 18 23 07" src="https://github.com/user-attachments/assets/48548486-d613-46c0-8be5-8a6fa86c0aed" />
 
+### Logo iteraties
+<img width="520" alt="Scherm­afbeelding 2025-03-09 om 18 25 29" src="https://github.com/user-attachments/assets/2e2df70d-00f0-4112-936c-c82e6aa5d27e" />
 
 
 
