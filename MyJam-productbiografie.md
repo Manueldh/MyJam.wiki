@@ -1,11 +1,10 @@
-# Welcome to the MyJam wiki!
+# Week 1
 
 ## **Brainstorm concept**
 
 Met conceptualiseren zijn we begonnen met verschillende thema's en onderwerpen op tafel gooien die we zelf interessant vinden. Hieruit kwamen: games, films, muziek, boeken, sport en persoonlijkheden. We hadden al snel een overeenstemming bij muziek en zijn hier op door gegaan. We dachten aan verschillende sub-onderwerpen onder muziek waarmee een matching website mogelijk gemaakt kan worden. De verschillende richtingen die zijn overwogen zijn: concerten, recente stream activiteit, het spelen van een muziekinstrument en de LP verzamelaars community. Ook dachten we na over het combineren van muziek en films in 1 app: op basis van een recent bekeken film de soundtrack ontdekken via een app. 
 
 ![mindmap](https://github.com/user-attachments/assets/627fa0e1-37b3-442f-be20-1804a09d74d7)
-
 
 ## **Uiteindelijk Idee:**
 
@@ -14,8 +13,7 @@ We zijn uiteindelijk richting de hobby van het bespelen van een muziekinstrument
 Op basis van de muziekinstrument die je speelt nummers ter inspiratie aangeboden kijken om zelf te kunnen spelen. Hierin kunnen we verschillende kanten op met filteren en sorteren en verschillende soorten detail content aanbieden. 
 
 ### _Doelgroep_
-
-Mensen die een muziekinstrument spelen
+Onze doelgroep bestaat uit mensen die een muziekinstrument bespelen, variërend van beginners tot gevorderden. Ze hebben een passie voor muziek en zoeken inspiratie om nieuwe nummers te spelen. Dit kunnen jongeren zijn die net beginnen met gitaar, maar ook volwassenen die een nieuw instrument leren. Onze app helpt hen bij het ontdekken van geschikte nummers, afgestemd op hun speelniveau, muzieksmaak en instrument.
 
 ### _Interacties_
 * Account maken
@@ -141,6 +139,8 @@ We hebben een nieuwe visuele moodboard gemaakt op de afgesproken look en feel en
 
 ### Logo iteraties
 <img width="520" alt="Scherm­afbeelding 2025-03-09 om 18 25 29" src="https://github.com/user-attachments/assets/2e2df70d-00f0-4112-936c-c82e6aa5d27e" />
+
+
 
 
 
