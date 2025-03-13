@@ -156,6 +156,8 @@ In week 2 zijn we allemaal vooral aan de slag gegaan met coderen. We hebben ons 
 * Twijfel over design, oranje te zakelijk, we missen dynamiek.
 * Nieuw design met toelichting keuzes
 
+## Onderzoek doelgroep
+
 
 
 
