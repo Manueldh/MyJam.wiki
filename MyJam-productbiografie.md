@@ -150,6 +150,10 @@ In week 2 zijn we allemaal vooral aan de slag gegaan met coderen. We hebben ons 
 * Bespreken gebruik ListJS
 * Duidelijkheid over branches en mergen. (Voorstel: misschien toch branch per teamlid ipv. per functie).
 
+### Kleine recap
+* Twijfel over design, oranje te zakelijk, we missen dynamiek.
+* Nieuw design met toelichting keuzes
+
 
 
 
