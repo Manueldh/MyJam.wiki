@@ -13,3 +13,10 @@ Deze week heb ik me vooral beziggehouden met de wiki, die nog verder moet worden
 In week 4 zijn we begonnen aan het inlogscherm. Als frontender lag mijn focus op het maken van de form en het visuele ontwerp ervan. Daarnaast heb ik ervoor gezorgd dat alle CSS- en HTML-basis klaarstonden, zodat de backenders direct aan de slag konden met hun taken.
 
 Wat me deze week opviel, is dat we nog moeite hebben met het mergen van code. We weten ondertussen hoe het moet, maar we moeten misschien meer afspraken maken over wanneer we wel en niet mergen. Ik merk dat ik het ook een beetje spannend vind. Ik ben namelijk bang om hierin grote fouten te maken wat heel erg cruciaal is voor andermans code.
+
+# Week 5
+
+-> opmaak pagina's
+-> struggles flex
+-> js script onderzoek buttons selecteren en gegevens opslaan
+-> re-design kleuren overleg
