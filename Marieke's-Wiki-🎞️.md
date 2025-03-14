@@ -8,6 +8,23 @@ Uiteindelijk moesten we kiezen tussen twee verschillende concepten: een webapp w
 
 Deze week heb ik me vooral beziggehouden met de wiki, die nog verder moet worden aangevuld. Hierbij heb ik gekeken naar de job-stories en gebruikersbelangen, evenals de technische eisen. Mijn andere teammates hebben zich gefocust op het ontwerp.
 
+## Competenties
+
+In de eerste week van de samenwerking heb ik al een proces doorlopen dat gekoppeld kan worden aan verschillende competenties, zoals: oriënteren en begrijpen, verbeelden en conceptualiseren, prototypen en uitwerken.
+
+### _Oriënteren en begrijpen_
+Ik heb producteisen onderzocht waarop ik mij wil focussen in de webapp en vervolgens heb ik onderzoek gedaan naar de technische mogelijkheden. Hierbij hebben we als team gekeken naar databases, API’s en de benodigde programmeertalen en frameworks, zoals Node.js en Express. Daarnaast heb ik ook visueel onderzoek gedaan met behulp van moodboards en wireframes om verschillende mogelijkheden van de toekomstige webapp in kaart te brengen.
+
+Tijdens het onderzoek overwogen we de Spotify API te gebruiken voor muziekdata. Echter, deze database bevat niet alle elementen waarop we willen filteren en sorteren, zoals instrumenten en moeilijkheidsgraad. Daarom ben zijn andere teamleden nog aan het onderzoeken of ChatGPT kan worden ingezet om deze data aan te vullen.
+
+### _Verbeelden en conceptualiseren_
+Om ons idee tot leven te wekken, ben ik begonnen met het maken van mindmaps om verschillende conceptmogelijkheden te verkennen. Ik wilde een concept ontwikkelen dat aansluit bij al onze interesses en we kwamen zo op het idee voor een app voor mensen die een muziekinstrument bespelen en inspiratie zoeken voor liedjes.
+
+Om dit idee verder te verbeelden en conceptualiseren, ben ik aan de slag gegaan met een visueel moodboard en een lo-fi ontwerp. Vervolgens heb ik nagedacht over de gewenste look & feel van de webapp. We merkten dat kleuren zoals geel en oranje goed pasten bij de sfeer die we wilden creëren, en we hebben deze gekozen als basis voor het ontwerp.
+
+Daarna heb ik een nieuw visueel moodboard gemaakt op basis van de gekozen look & feel. Vervolgens hebben we de overstap gemaakt van een lo-fi naar een hi-fi ontwerp, waarbij we de stijl verder hebben uitgewerkt.
+
+
 # Week 4
 
 In week 4 zijn we begonnen aan het inlogscherm. Als frontender lag mijn focus op het maken van de form en het visuele ontwerp ervan. Daarnaast heb ik ervoor gezorgd dat alle CSS- en HTML-basis klaarstonden, zodat de backenders direct aan de slag konden met hun taken.
