@@ -37,7 +37,13 @@ Wat me deze week opviel, is dat we nog moeite hebben met het mergen van code. We
 
 Ik merkte vooral dat ik veel spanning had met het mergen dus we heb dit best vaak getest en soms ook merge foutmeldingen gehad. Hierbij ook weer op hulp gevraagd bij teammates om dit samen uit te vogelen of hulp gezocht bij de docent. Het is een stukje waar ik zelf nog even soepel in moet worden om dit met meer zekerheid te kunnen doen.
 
+## Competenties
 
+### _Prototypen en uitwerken_
+
+Ik heb de competentie prototypen en uitwerken toegepast door aan de slag te gaan met EJS templates en hierin alle html op te zetten die we als basis nodig hebben. Ook is de basis gelegd in de CSS in de fonts en een root aangemaakt met de onze basis kleuren. Ik heb gewerkt aan de basis opbouw van de inlog formulieren pagina's. 
+
+Ook hebben we als team regelmatig samen gezeten om proberen te mergen. Dit was nog best wel een dingetje omdat dit niet altijd heel soepel liep. Tijdens de les zijn we allemaal aan de slag met coderen en dit zijn ook momenten waarin ik constant ervoor zorg dat waar ik mee bezig is in overeenstemming is met anderen. We willen daarnaast ook onze site responsive maken en hier is ook al een begin aan gemaakt. 
 
 # Week 5
 
