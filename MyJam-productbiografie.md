@@ -152,10 +152,6 @@ In week 2 zijn we allemaal vooral aan de slag gegaan met coderen. We hebben ons 
 
 # Week 3
 
-### Kleine recap
-* Twijfel over design, oranje te zakelijk, we missen dynamiek.
-* Nieuw design met toelichting keuzes
-
 ## Redesign
 Deze week was er een moment waarin we onze site lieten zien aan andere mensen buiten ons team. Toen kregen we vaker de opmerking dat de combinatie van oranje en wit heel zakelijk overkomt maar niet echt de sfeer van ons concept goed overbrengt. De speelse en dynamische sfeer die we willen neerzetten komt niet echt over. We kwamen er vervolgens achter dat grotendeels het team eigenlijk zelf ook van mening was dat de oranje met wit niet helemaal passend was. We zijn hierin nog verder gaan ontwerpen en kleuren gaan opzoeken in blauw en paars.
 
@@ -165,7 +161,6 @@ Niet iedereen was het eens met de kleur blauw/paars dus zijn we vervolgens nog e
 
 <img width="1500" alt="Scherm­afbeelding 2025-03-14 om 19 16 07" src="https://github.com/user-attachments/assets/55f0de8b-640f-4389-b64e-3e68143ccca5" />
 
-
 **Paar close-ups:**
 
 <img width="400" alt="Scherm­afbeelding 2025-03-14 om 19 19 06" src="https://github.com/user-attachments/assets/4324d8c8-568b-435c-ad49-d135c8960bcd" />
@@ -174,7 +169,9 @@ Niet iedereen was het eens met de kleur blauw/paars dus zijn we vervolgens nog e
 
 <img width="400" alt="Scherm­afbeelding 2025-03-14 om 19 19 40" src="https://github.com/user-attachments/assets/7c773b0f-b3b7-43e4-92cf-08df84918eab" />
 
+## Front-end vs Back-end
 
+Binnen het team zijn we nog in gesprek over de aanpak voor het verwerken van requests naar de Spotify API en de database. We overwegen of deze eerst via de server (backend) moeten verlopen of direct vanuit de frontend uitgevoerd kunnen worden. Het is wel een functie wat er aan zit te komen aangezien andere taken zoals CSS en databases, accounts maken etc. al bijna afgerond zijn. 
 
 
 
