@@ -14,6 +14,14 @@ In week 4 zijn we begonnen aan het inlogscherm. Als frontender lag mijn focus op
 
 Wat me deze week opviel, is dat we nog moeite hebben met het mergen van code. We weten ondertussen hoe het moet, maar we moeten misschien meer afspraken maken over wanneer we wel en niet mergen. Ik merk dat ik het ook een beetje spannend vind. Ik ben namelijk bang om hierin grote fouten te maken wat heel erg cruciaal is voor andermans code.
 
+<img width="300" alt="Scherm­afbeelding 2025-03-14 om 18 45 54" src="https://github.com/user-attachments/assets/ec04d686-99cd-400a-99c5-7e8fd75514fd" />
+<img width="300" alt="Scherm­afbeelding 2025-03-14 om 18 46 04" src="https://github.com/user-attachments/assets/23cf31f2-910d-4c77-b5ef-f54bddd60d13" />
+<img width="300" alt="Scherm­afbeelding 2025-03-14 om 18 46 14" src="https://github.com/user-attachments/assets/fc7e79c0-3bfb-489d-837e-82a5921ff0db" />
+
+Ik merkte vooral dat ik veel spanning had met het mergen dus we heb dit best vaak getest en soms ook merge foutmeldingen gehad. Hierbij ook weer op hulp gevraagd bij teammates om dit samen uit te vogelen of hulp gezocht bij de docent. Het is een stukje waar ik zelf nog even soepel in moet worden om dit met meer zekerheid te kunnen doen.
+
+
+
 # Week 5
 
 Ik ben vooral aan de slag gegaan met CSS'en. Ik merk altijd als ik weer opnieuw moet inkomen in coderen dat ik dan voornamelijk moeite heb met flexbox. De gedachten gang van elementen en containers centeren terwijl daar binnen alles links moet uitgelijnd zijn vind ik soms lastig om in te komen. Het is een soort gedachten gang waarin ik weet wat ik moet doen maar ik vergeet hoe ik flex hierin kan toepassen. Dus elke keer kost het even extra moeite om dit voor elkaar te krijgen. Maar dit is wel gewoon uiteindelijk gelukt.
