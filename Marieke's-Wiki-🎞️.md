@@ -16,7 +16,29 @@ Wat me deze week opviel, is dat we nog moeite hebben met het mergen van code. We
 
 # Week 5
 
--> opmaak pagina's
--> struggles flex
--> js script onderzoek buttons selecteren en gegevens opslaan
--> re-design kleuren overleg
+Ik ben vooral aan de slag gegaan met CSS'en. Ik merk altijd als ik weer opnieuw moet inkomen in coderen dat ik dan voornamelijk moeite heb met flexbox. De gedachten gang van elementen en containers centeren terwijl daar binnen alles links moet uitgelijnd zijn vind ik soms lastig om in te komen. Het is een soort gedachten gang waarin ik weet wat ik moet doen maar ik vergeet hoe ik flex hierin kan toepassen. Dus elke keer kost het even extra moeite om dit voor elkaar te krijgen. Maar dit is wel gewoon uiteindelijk gelukt.
+
+<img width="800" alt="Scherm­afbeelding 2025-03-14 om 15 08 35" src="https://github.com/user-attachments/assets/de1a488d-2772-4726-8e6a-a29d1dd73464" />
+
+Het is uiteraard uiteindelijk wel gelukt en hiermee ben ik ook de drempel overgegaan binnen het coderen en zit ik er nu weer helemaal in. 
+
+Ik vond het vooral belangrijk dat in de derde week van ons project de basis van onze CSS klaar was. Hier was ik vorige week al mee bezig maar ging nog niet heel snel omdat ik dus nog moest inkomen. Nu is dit wel afgerond, ook met het nieuwe design. Want we hebben het design een beetje omgegooid en dit moest natuurlijk aangepast worden. 
+
+Ik heb er deze week ook voor gezorgd met javascript dat je meerdere buttons tegelijkertijd kan selecteren. Het is nu alleen nog een kwestie van deze keuzes opslaan als je op volgende klikt en dat deze keuzes worden onthouden als je een vraag terug wilt. Ik heb het hierbij over de intro vragen die je krijgt als je een zoektocht wilt beginnen in MyJam. In het begin was ik van alles aan het proberen in Javascript maar werkte het steeds niet. Terwijl je dit in principe makkelijk voor elkaar moet krijgen met een class add in een for each etc. Het werkte pas toen ik mijn javascript code uit onze index.js haalde en een aparte js file aanmaakte voor deze functie. 
+
+<img width="1000" alt="Scherm­afbeelding 2025-03-14 om 15 09 01" src="https://github.com/user-attachments/assets/7d424fd4-00b4-41b2-ab25-6ed15c03de46" />
+<img width="350" alt="Scherm­afbeelding 2025-03-14 om 15 09 33" src="https://github.com/user-attachments/assets/017c2a22-487d-46e1-af16-cf232c56109d" />
+<img width="500" alt="Scherm­afbeelding 2025-03-14 om 15 09 14" src="https://github.com/user-attachments/assets/58e9b382-bb33-4149-8b04-926091e94e4a" />
+
+
+
+### Wat het doet in onze website:
+<img width="400" alt="Scherm­afbeelding 2025-03-14 om 15 04 26" src="https://github.com/user-attachments/assets/258ce8a9-d4df-4d0b-88c9-73108e467607" />
+<img width="400" alt="Scherm­afbeelding 2025-03-14 om 15 04 41" src="https://github.com/user-attachments/assets/305e6416-2d09-41ff-be41-941ecee87ed6" />
+<img width="400" alt="Scherm­afbeelding 2025-03-14 om 15 04 55" src="https://github.com/user-attachments/assets/d14cfcd8-b49f-466b-8f05-c242e8e39d1a" />
+
+
+
+
+
+
