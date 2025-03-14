@@ -32,7 +32,7 @@ Ik heb er deze week ook voor gezorgd met javascript dat je meerdere buttons tege
 
 
 
-### Wat het doet in onze website:
+**Wat het doet in onze website:**
 <img width="400" alt="Scherm­afbeelding 2025-03-14 om 15 04 26" src="https://github.com/user-attachments/assets/258ce8a9-d4df-4d0b-88c9-73108e467607" />
 <img width="400" alt="Scherm­afbeelding 2025-03-14 om 15 04 41" src="https://github.com/user-attachments/assets/305e6416-2d09-41ff-be41-941ecee87ed6" />
 <img width="400" alt="Scherm­afbeelding 2025-03-14 om 15 04 55" src="https://github.com/user-attachments/assets/d14cfcd8-b49f-466b-8f05-c242e8e39d1a" />
