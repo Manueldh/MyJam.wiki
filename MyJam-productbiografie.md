@@ -113,11 +113,11 @@ Tijdperiode filteren
 
 ## Lo-fi wireflow
 
-<img width="928" alt="wireflow" src="https://github.com/user-attachments/assets/d3772f31-0ce6-4e63-9bc8-9f6c0a6cfc48" />
+<img width="990" alt="wireflow" src="https://github.com/user-attachments/assets/d3772f31-0ce6-4e63-9bc8-9f6c0a6cfc48" />
 
 ## Hi-fi ontwerpen
 
-<img width="977" alt="Scherm­afbeelding 2025-03-07 om 14 48 01" src="https://github.com/user-attachments/assets/ccebfb72-7281-43b4-a912-24a5598cfe32" />
+<img width="990" alt="Scherm­afbeelding 2025-03-07 om 14 48 01" src="https://github.com/user-attachments/assets/ccebfb72-7281-43b4-a912-24a5598cfe32" />
 
 ## Competenties
 In de eerste week waarin we zijn gaan samen werken hebben we al een proces doorstaan dat kan gekoppeld worden aan verschillende competenties. Zoals: oriënteren en begrijpen, verbeelden en conceptualiseren, prototypen en uitwerken.
@@ -132,13 +132,13 @@ Om ons idee tot leven te wekken hebben we in eerste instantie mindmaps gemaakt o
 
 We hebben een nieuwe visuele moodboard gemaakt op de afgesproken look en feel en vervolgens zijn we van lo-fi naar hi-fi gaan ontwerpen met de gekozen stijl.
 
-<img width="335" alt="Scherm­afbeelding 2025-03-09 om 18 22 25" src="https://github.com/user-attachments/assets/bf666d96-4686-41a1-b0a3-ab2243cd36a7" />
+<img width="400" alt="Scherm­afbeelding 2025-03-09 om 18 22 25" src="https://github.com/user-attachments/assets/bf666d96-4686-41a1-b0a3-ab2243cd36a7" />
 
 ### Stijlblad
-<img width="674" alt="Scherm­afbeelding 2025-03-09 om 18 23 07" src="https://github.com/user-attachments/assets/48548486-d613-46c0-8be5-8a6fa86c0aed" />
+<img width="400" alt="Scherm­afbeelding 2025-03-09 om 18 23 07" src="https://github.com/user-attachments/assets/48548486-d613-46c0-8be5-8a6fa86c0aed" />
 
 ### Logo iteraties
-<img width="520" alt="Scherm­afbeelding 2025-03-09 om 18 25 29" src="https://github.com/user-attachments/assets/2e2df70d-00f0-4112-936c-c82e6aa5d27e" />
+<img width="400" alt="Scherm­afbeelding 2025-03-09 om 18 25 29" src="https://github.com/user-attachments/assets/2e2df70d-00f0-4112-936c-c82e6aa5d27e" />
 
 # Week 2
 
@@ -156,7 +156,25 @@ In week 2 zijn we allemaal vooral aan de slag gegaan met coderen. We hebben ons 
 * Twijfel over design, oranje te zakelijk, we missen dynamiek.
 * Nieuw design met toelichting keuzes
 
-## Onderzoek doelgroep
+## Redesign
+Deze week was er een moment waarin we onze site lieten zien aan andere mensen buiten ons team. Toen kregen we vaker de opmerking dat de combinatie van oranje en wit heel zakelijk overkomt maar niet echt de sfeer van ons concept goed overbrengt. De speelse en dynamische sfeer die we willen neerzetten komt niet echt over. We kwamen er vervolgens achter dat grotendeels het team eigenlijk zelf ook van mening was dat de oranje met wit niet helemaal passend was. We zijn hierin nog verder gaan ontwerpen en kleuren gaan opzoeken in blauw en paars.
+
+<img width="600" alt="Scherm­afbeelding 2025-03-14 om 19 10 34" src="https://github.com/user-attachments/assets/990be2e1-4c97-4392-8520-9a5ec3e88fa1" />
+
+Niet iedereen was het eens met de kleur blauw/paars dus zijn we vervolgens nog even door gaan brainstormen op oranje. We hebben uiteindelijk gekozen voor een meer dark-mode uitstraling om het minder zakelijk en formeel te laten lijken. Hiermee ze we toch meer tevreden met de uitstraling en konden de front-enders aan de slag met dit aanpassen in de CSS.
+
+<img width="1500" alt="Scherm­afbeelding 2025-03-14 om 19 16 07" src="https://github.com/user-attachments/assets/55f0de8b-640f-4389-b64e-3e68143ccca5" />
+
+
+**Paar close-ups:**
+
+<img width="400" alt="Scherm­afbeelding 2025-03-14 om 19 19 06" src="https://github.com/user-attachments/assets/4324d8c8-568b-435c-ad49-d135c8960bcd" />
+
+<img width="400" alt="Scherm­afbeelding 2025-03-14 om 19 20 44" src="https://github.com/user-attachments/assets/59da3b5a-e4eb-478b-8fa7-2e1bb9d596b1" />
+
+<img width="400" alt="Scherm­afbeelding 2025-03-14 om 19 19 40" src="https://github.com/user-attachments/assets/7c773b0f-b3b7-43e4-92cf-08df84918eab" />
+
+
 
 
 
