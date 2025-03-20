@@ -71,6 +71,8 @@ Ik heb er deze week ook voor gezorgd met javascript dat je meerdere buttons tege
 * Bezig met buttons omzetten in forms zetten (gedoe met css en checkboxes visueel laten checken)
 * Gegevens onthouden als je toch je aanpassingen annuleert wanneer je gegevens van je account wilt veranderen (staat op de planning)
 
+-> forms afgerond, code voorbeelden toevoegen hier + uitleg complicaties (class verandering etc.)
+
 
 
 
