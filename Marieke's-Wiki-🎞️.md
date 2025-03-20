@@ -66,6 +66,11 @@ Ik heb er deze week ook voor gezorgd met javascript dat je meerdere buttons tege
 <img width="400" alt="Scherm­afbeelding 2025-03-14 om 15 04 41" src="https://github.com/user-attachments/assets/305e6416-2d09-41ff-be41-941ecee87ed6" />
 <img width="400" alt="Scherm­afbeelding 2025-03-14 om 15 04 55" src="https://github.com/user-attachments/assets/d14cfcd8-b49f-466b-8f05-c242e8e39d1a" />
 
+# Week 6
+
+* Bezig met buttons omzetten in forms zetten (gedoe met css en checkboxes visueel laten checken)
+* Gegevens onthouden als je toch je aanpassingen annuleert wanneer je gegevens van je account wilt veranderen (staat op de planning)
+
 
 
 
