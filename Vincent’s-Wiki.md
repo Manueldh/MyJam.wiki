@@ -4,6 +4,8 @@ Hier zijn we, voor mijn gevoel, echt begonnen aan het project. Na oude en nieuwe
 
 Later in de week hebben we de taken meer opgesplitst, zo zijn andere begonnen met een basis neerzetten van onze server, en zijn we aan de slag gegaan met schermen ontwerpen, ik zelf heb me uiteindelijk gefocust op een passend logo maken, daarbij eerst onderzoek gedaan naar wat allemaal mogelijk is en passend zou zijn bij ons idee. Daarna aan de slag gegaan een meerdere variaties op gemaakt, om uiteindelijk met overleg van het team een keuze te maken voor ons logo. Hierbij komt bijvoorbeeld vakkundig en onderzoekend ontwerpen kijken, maar ook evalueren, of de juiste keuzes gemaakt zijn en wat er te veranderen is.
 
+
+
 # Week 4
 
 
