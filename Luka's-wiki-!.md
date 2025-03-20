@@ -1,3 +1,23 @@
+# Oriënteren en begrijpen
+Oriënteren en begrijpen was een competentie die vooral in de eerste weken van het team project voorkwamen. We hebben de meeste taken binnen deze compententie als team in de les gemaakt. De technische analyse ging over het hele project door. Door de weken heen werden er constant nieuwe libraries aan ons uitgelegd. Deze moesten we dan ook analyseren en kijken of het van toepassing kwam tot ons project. Zo heb ik bijvoorbeeld libraries zoals bycrpt en xss toegevoegd na een beetje onderzoek. Ik vond dit soort dingen leuk om te doen omdat libraries natuurlijk voor veel leuke functionaliteiten kunnen zorgen. De gebruikers belangen hebben we vroeg vastgesteld, want dat is erg belangrijk voor ons idee. Want met de gebruikersbelangen konden we eigenlijk echte functionaliteiten vaststellen. Zo hebben we hier bijvoorbeeld vastgesteld dat inloggen veilig moest gebeuren, waar ik later aan ging werken.
+# Conceptualiseren & verbeelden
+In de eerste week hadden we ook hier weer als team een mindmap gemaakt waar we verschillende onderwerpen besproken. We hadden bijvoorbeeld interesse in muziek, games en films. Uiteindelijk gingen we verder nadenken over wat we kunnen doen met deze onderwerpen, en muziek sprong hier wel uit in vergelijking met de rest. Toen we dus hadden bedacht dat we muziek wouden gebruiken hebben we ieder 5 job stories erover geschreven, 20 in totaal. We gaan niet alle job stories ook echt maken, maar hier zaten wel veel dingen in die we konden gebruiken. Ik heb hierna wireframes gemaakt van de muziek functionaliteit. Ik had toen met mijn team besloten om de muziek functionaliteit in stappen te doen. Eerst zou je een paar schermen krijgen waar onze website vraagt om de preferences van de gebruiker. en daarna word je gestuurd naar een resultaten pagina. Later zijn deze schermen ook in een flow gezet, zodat iedereen binnen het team begrijpt wat voor idee erachter zit. We hebben later als team deze schetsen ook in een hi-fi variant gezet, zodat de frontenders ook echt een goede referentie hebben voor het ontwerpen van de website. 
+# Prototypen 
+Ik heb erg veel in prototypen gedaan. We hebben in ons team de backend rollen opgedeeld in functionaliteiten. Dus alles waar ik aan werkte maaktte ik ook af. Mijn taken lagen vooral binnen accounts van ons platform. Ik ben met de accounts begonnen door de opdrachten uit de les toe te passen op onze opdracht. Omdat je bij accounts heel veel kleine dingen kan verzinnen ging ik dit ook steeds meer uitbreiden. Denk aan het aanpassen van je gegevens, het beschermen van dubbele emails, en bijvoorbeeld een mogelijkheid om je wachtwoord te kunnen resetten. Voor sommige van deze functies heb ik dingen gedaan waar ik nog nooit eerder naar had gekeken, zoals bijvoorbeeld het wachtwoord resetten waardoor het echt cooler aanvoeld. Muziek is een best persoonlijk onderwerp, dus we willen de gebruiker verzekeren dat ze hun account met hun opgeslagen nummers nooit verliezen. Daarom heb ik gewerkt aan een simpele manier om je vergeten wachtwoord te resetten. Door middel van een veilige manier (via mail) zodat we ook aan de gebruikerseisen blijven voldoen. 
+# Evalueren 
+
+# Samen ontwerpen 
+
+# Georganiseerd ontwerpen 
+
+# Professioneel ontwerpen 
+
+# Vakkundig ontwerpen
+
+
+
+
+
 # Week 3
 
 In week 3 zijn we vooral bezig geweest met het oriënteren rondom ons idee. Dus de competentie oriënteren en begrijpen. De meeste taken in week 1 hebben we samen als groep gedaan, maar ik had in verschillende onderwerpen wel meer interesse. Omdat ik met de backend in deze week echt aan het experimenteren was vond ik het ook leuk om gelijk na te denken over wat we konden doen qua technische dingen voor onze app. Zo hebben we achterhaald dat we waarschijnlijk de spotify api nodig hebben, maar deze ook moeten bewerken, want we willen meer data eraan toevoegen. Ik heb met mijn team de scherm schetsen ook echt serieus genomen. IK ben begonnen met het maken van wireframe/lo-fi varianten op figma, die je kan zien in de wiki. Om de frontend zo overzichtelijk mogelijk te maken hebben we ook elk scherm in ons idee op een hi-fi manier gemaakt. We hebben de schermen met elkaar verdeeld. Ik heb hier het filter scherm gemaakt. Kortom, deze week zijn we vooral in een groep aan de slag gegaan, maar ik denk dat ik het meeste tijd heb besteed aan het visuele aspect, door de schermen die ik heb gemaakt.
