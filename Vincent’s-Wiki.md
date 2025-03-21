@@ -28,6 +28,7 @@ Ook ben ik aan de slag gegaan met het menu bovenaan de pagina, de main navbar. D
 
 <img src="https://github.com/user-attachments/assets/051f52e4-f29b-42d7-a23a-0200fa295775" width="400">
 
+Heb transform scale gebruikt voor het soepel laten verdwijnen van de elementen, in combinatie met opacity. Alleen de iconen bleven nog over. Deze ook wat groter geschaald. In eerste instantie kwamen de iconen niet op de juiste positie, dit omdat de verdwenen element er wel nog waren, alleen onzichtbaar, dus stonden nog in de weg. Dit opgelost met position absolute. Had wel nog dat de iconen, die space evenly kregen, meteen oversprongen bij de overgang. Dit soepel krijgen heeft toch even geduurd. Uiteindelijk heb ik afstanden gemeten, en een procent van width gemeten, toen met keyframes geregeld dat ze soepel de ruimte innemen die ze krijgen bij de korte navbar. Heb de animatie niet kunnen regelen voor de overgang naar lange navbar, maar dat valt minder op.
 
 # Week 5
 
