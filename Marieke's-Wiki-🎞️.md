@@ -101,4 +101,6 @@ Komt nog...
 
 Feedback-vraag: Ik snap niet hoe ik checkbox keuzes moet opslaan. Onderzoek naar js met sessionstorage, snap er helemaal niks van.
 
+Eigen uitdaging: Stappen maken in javascript. Überhaupt iets proberen op te slaan in session storage.
+
 
