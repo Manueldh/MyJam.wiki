@@ -66,14 +66,34 @@ Ik heb er deze week ook voor gezorgd met javascript dat je meerdere buttons tege
 <img width="400" alt="Scherm­afbeelding 2025-03-14 om 15 04 41" src="https://github.com/user-attachments/assets/305e6416-2d09-41ff-be41-941ecee87ed6" />
 <img width="400" alt="Scherm­afbeelding 2025-03-14 om 15 04 55" src="https://github.com/user-attachments/assets/d14cfcd8-b49f-466b-8f05-c242e8e39d1a" />
 
+## Competenties
+
 # Week 6
 
-* Bezig met buttons omzetten in forms zetten (gedoe met css en checkboxes visueel laten checken)
-* Gegevens onthouden als je toch je aanpassingen annuleert wanneer je gegevens van je account wilt veranderen (staat op de planning)
+Afgelopen week kwam er een kwestie aanbod in onze code. We willen namelijk dat als de gebruiker in de eerste paar filter vragen keuzes maakt, dat deze worden opgeslagen en op gestuurd. Ik had deze filtervragen gemaakt in buttons waar je uit kon kiezen en ik had met javascript ervoor gezorgd dat je meerdere kon aanklikken. Het probleem hiervan is dat het moeilijk is om deze keuzes op te sturen naar de database. Althans deze manier van doen is onhandig. Een klein ding wat ik merk vooral aan mezelf als front-ender is dat ik soms te gefocust ben op de opmaak en daarin keuzes maak die uiteindelijk niet handig zijn technisch gezien. 
 
--> forms afgerond, code voorbeelden toevoegen hier + uitleg complicaties (class verandering etc.)
+We hebben even vanuit buiten ons team om inzicht gevraagd in deze kwestie bij de docent. Hierop kwam ik eruit dat ik de buttons om zou moeten zetten in en form met checkboxes. Op deze manier is het veel makkelijker om de antwoorden van gebruikers op te slaan en te gebruiken. 
+
+<img width="600" alt="Scherm­afbeelding 2025-03-21 om 12 02 26" src="https://github.com/user-attachments/assets/c50eb846-44ae-45f3-946e-e32cbc5c79f4" />
+<img width="500" alt="Scherm­afbeelding 2025-03-21 om 12 03 18" src="https://github.com/user-attachments/assets/999487c8-b4e3-45f0-9b6d-89ccc12a1c91" />
 
 
+Opzich is dit niet iets moeilijks om te doen alleen mijn aanpak was niet het beste. Ik had het beste even helemaal opnieuw kunnen beginnen maar ik wilde er eigenlijk zo min mogelijk tijd aan besteden dus probeerde ik in eerste instantie mijn bestaande code te transformeren. Dit duurde eigenlijk alleen maar langer aangezien ook veel css op verschillende elementen en classes had toegepast en hierdoor alleen maar meer tijd aan het verspillen was aan zoeken tussen mijn code. Uiteindelijk is het wel gelukt. 
+
+Enigste aanmerking was dat ik moeite had met begrijpen hoe ik de "checked" checkboxes kon stylen want dat deed ie steeds niet. Ik heb met 1 input getest via de console of die überhaupt wordt aangeklikt wat dus wel zo was, alleen werd het visueel niet weergegeven. Met onderzoek en hulp van mijn teamgenoot heb ik hier uiteindelijk de juiste code voor gevonden en doet ie het nu zoals die hoort.
+
+<img width="500" alt="Scherm­afbeelding 2025-03-21 om 12 12 51" src="https://github.com/user-attachments/assets/bfbd9f6c-a1f7-44ad-b9ee-6df305520d82" />
+
+<img width="600" alt="Scherm­afbeelding 2025-03-21 om 12 03 52" src="https://github.com/user-attachments/assets/2ea06a9d-35bd-4e7e-95e5-b9058cd5c3ef" />
+
+Er zijn nog redelijk een paar dingen waar ik me op moet gaan focussen en dat zijn:
+* Form opslaan in session storage 
+* Gegevens onthouden van je account als je annuleert in het proces om deze gegevens aan te passen
+* Responsive design toepassen
+
+De eerste twee punten zijn dingen waar ik geen beeld bij heb hoe ik dit moet doen. Maar ik ga dit onderzoeken.
+
+## Competenties
 
 
 
