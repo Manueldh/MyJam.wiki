@@ -18,10 +18,15 @@ En hier wat elementen die ik gemaakt had voor het ontwerp.
 In deze week zijn we verder gegaan op ons ontwerp, de schermen meer uitgewerkt en een meer definitief opzet gemaakt. Ik heb me onder andere nog bezig gehouden met een nieuw ontwerp voor de moeilijkheid. We hadden in het ontwerp er sterren voor, dus van makkelijkst (1 ster) naar moeilijkst (5 sterren
 ). Dit gaf echter wel een beetje het gevoel alsof het een beoordeling was in plaats van een moeilijkheid graad. Dit kan ook wel vallen onder vakkundig en onderzoekend ontwerpen. Opzoek naar details die niet helemaal kloppen en niet het juiste gevoel of idee geven, en die maken zodat het duidelijk en beter eruit ziet.
 
-<img src="https://github.com/user-attachments/assets/758253fe-aa03-432a-95fd-4d5498910f86" width="400">
+<img src="https://github.com/user-attachments/assets/758253fe-aa03-432a-95fd-4d5498910f86" width="500">
 
 Een paar van de variaties die ik gemaakt heb.
 
+Ook ben ik aan de slag gegaan met het menu bovenaan de pagina, de main navbar. De basis html uitgebreid en geoptimaliseerd en basis css toegevoegd, hier verder nog geen complicaties toegevoegd. Ook meteen aan responsiveness gewerkt, hier kwamen een paar uitdagingen bij kijken, vooral bij het soepel laten lopen van de animaties bij de overgangen tussen lange en korte navbar.
+
+<img src="https://github.com/user-attachments/assets/2440510e-19d6-4381-9c43-8d3d31e519bb" width="800">
+
+<img src="https://github.com/user-attachments/assets/051f52e4-f29b-42d7-a23a-0200fa295775" width="400">
 
 
 # Week 5
