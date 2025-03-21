@@ -32,5 +32,34 @@ Heb transform scale gebruikt voor het soepel laten verdwijnen van de elementen, 
 
 # Week 5
 
+Hier ben ik begonnen aan de resultaten pagina, met de filter en sorteer opties. Eerst de basis opzet in de html gemaakt, toen per onderdeel de css. Om de checkboxes te stylen zoals we wouden moest eerst alle standaard opmaak eraf gehaald worden, niet veel problemen daarmee gelukkig, alleen dat ik ze even niet de juiste formaat kreeg, bleek dat er stylen van andere pagina's het aan het beïnvloeden waren. 
+Ook hier zat er wat uitdaging in het animeren van alles, maar uiteindelijk niet heel veel problemen mee gehad, behalve dan het select menu voor het sorteren, deze helemaal krijgen zoals gewenst is niet helemaal gelukt. Zo bleef er een border wanneer die uitgeklapt was. Ook het pijltje omlaag ernaast animeren had niet heel veel succes, wel gelukt om deze om te laten draaien, maar kon niet duidelijk krijgen wanneer het select menu open of dicht was, dus soms ging het pijltje dan de verkeerde kant op staan. Veel geprobeerd waaronder functies met focus en blur.
+
+<img src="https://github.com/user-attachments/assets/26e83e2f-7bec-4e52-b637-2b870428d8d0" width="400">
+
+Hier is het select menu voor sorteren te zien, met onder andere de border die ik niet weg kreeg.
+
+Verder was het ook wel een uitdaging om de geselecteerde filters boven aan de pagina te zetten, daar was redelijk wat js voor nodig.
+
+<img src="https://github.com/user-attachments/assets/daeb938c-0de3-433d-8493-46e470f0d512" width="500">
+
+Eerst vaststellen waar de geselecteerde filters moeten komen en wat de filter checkboxen zijn. En dan zorgen dat elke word gecheckt of die geselecteerd is en dan een actie uitvoeren.
+
+<img src="https://github.com/user-attachments/assets/fcadf20d-4322-4deb-bff8-a5d03b4db975" width="800">
+
+Dan zorgen dat er een geselecteerde filter element word aangemaakt en die ook in de juiste tags genest worden, dus op de juiste plaats komen, maar natuurlijk ook met de juiste benaming. En ook zorgen dat deze weer verwijderd word.
+Dit ging allemaal nog redelijk soepel, maar toen bleek dat wanneer je de pagina refreshed, dat de checkboxen geselecteerd bleven, maar dat de geselecteerde filters boven aan de pagina verdwenen.
+
+<img src="https://github.com/user-attachments/assets/f39190b5-b9a8-4c34-b9cf-53c5d377e3e1" width="400">
+
+Dus toen uiteindelijk dit nog toegevoegd, om telkens bij het herladen te checken welke filter checkboxen geselecteerd zijn en dan de geselecteerde filters weer toe te voegen. Wat nu wel gebeurt is dat de geselecteerde filter herordend worden. Eerst staan ze in de volgorde dat je de filters hebt geselecteerd, maar na de pagina refreshen staan ze in volgorde van de filters (boven naar onder).
 
 # Week 6
+
+In deze week eerlijk gezegd ook best druk met de special 3D bezig geweest. Maar daarnaast vooral de code geoptimaliseerd hier en daar, waaronder de menu balk een position fixed gegeven in plaats van sticky, daarbij nog een container tag toegevoegd en de css wat aangepast, anders trede de menu balk buiten het scherm. Ook gezorgd dat wanneer je naar onder scrolt de menu balk verdwijnt, maar dat die terug komt het moment dat je weer naar beneden scrolt.
+
+Verder nog ontwerpen uitgetekend voor het responsive maken van de resultaten pagina, en dan is de volgende stap dit ook te gaan coderen.
+
+<img src="https://github.com/user-attachments/assets/6b0b63b3-c6e0-4e18-ae88-f075aec8b3bf" width="800">
+
+Hierboven dus wat ik ga maken wanneer het scherm kleiner word.
