@@ -15,7 +15,14 @@ En hier wat elementen die ik gemaakt had voor het ontwerp.
 
 # Week 4
 
-In deze week zijn we verder gegaan op ons ontwerp, de schermen meer uitgewerkt en een meer definitief opzet gemaakt. Ik heb me onder andere nog bezig gehouden met een nieuw ontwerp voor de moeilijkheid 
+In deze week zijn we verder gegaan op ons ontwerp, de schermen meer uitgewerkt en een meer definitief opzet gemaakt. Ik heb me onder andere nog bezig gehouden met een nieuw ontwerp voor de moeilijkheid. We hadden in het ontwerp er sterren voor, dus van makkelijkst (1 ster) naar moeilijkst (5 sterren
+). Dit gaf echter wel een beetje het gevoel alsof het een beoordeling was in plaats van een moeilijkheid graad. Dit kan ook wel vallen onder vakkundig en onderzoekend ontwerpen. Opzoek naar details die niet helemaal kloppen en niet het juiste gevoel of idee geven, en die maken zodat het duidelijk en beter eruit ziet.
+
+<img src="https://github.com/user-attachments/assets/758253fe-aa03-432a-95fd-4d5498910f86" width="400">
+
+Een paar van de variaties die ik gemaakt heb.
+
+
 
 # Week 5
 
