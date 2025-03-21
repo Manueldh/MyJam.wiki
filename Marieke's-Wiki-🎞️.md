@@ -99,4 +99,6 @@ De eerste twee punten zijn dingen waar ik geen beeld bij heb hoe ik dit moet doe
 ## Competenties
 Komt nog...
 
+Feedback-vraag: Ik snap niet hoe ik checkbox keuzes moet opslaan. Onderzoek naar js met sessionstorage, snap er helemaal niks van.
+
 
