@@ -92,6 +92,8 @@ Er zijn nog redelijk een paar dingen waar ik me op moet gaan focussen en dat zij
 * Gegevens onthouden van je account als je annuleert in het proces om deze gegevens aan te passen
 * Responsive design toepassen
 
+<img width="400" alt="Scherm­afbeelding 2025-03-21 om 12 19 28" src="https://github.com/user-attachments/assets/bb7ef056-57ff-44e2-8e90-6afb744c8df9" />
+
 De eerste twee punten zijn dingen waar ik geen beeld bij heb hoe ik dit moet doen. Maar ik ga dit onderzoeken.
 
 ## Competenties
