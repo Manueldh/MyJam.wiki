@@ -63,3 +63,5 @@ Verder nog ontwerpen uitgetekend voor het responsive maken van de resultaten pag
 <img src="https://github.com/user-attachments/assets/6b0b63b3-c6e0-4e18-ae88-f075aec8b3bf" width="800">
 
 Hierboven dus wat ik ga maken wanneer het scherm kleiner word.
+
+In het weekend van week 6 dus aan de slag gegaan met het responsive maken van de resultaten pagina, ook heb ik een favorieten pagina toegevoegd en ook deze responsive gemaakt.
