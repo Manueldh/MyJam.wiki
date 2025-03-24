@@ -103,7 +103,7 @@ Feedback-vraag: Ik snap niet hoe ik checkbox keuzes moet opslaan. Onderzoek naar
 
 Eigen uitdaging: Stappen maken in javascript. Überhaupt iets proberen op te slaan in session storage.
 
-# Week 6
+# Week 7
 
 Uitdaging iets in session storage opslaan gelukt.
 
