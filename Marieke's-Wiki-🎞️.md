@@ -103,4 +103,22 @@ Feedback-vraag: Ik snap niet hoe ik checkbox keuzes moet opslaan. Onderzoek naar
 
 Eigen uitdaging: Stappen maken in javascript. Überhaupt iets proberen op te slaan in session storage.
 
+# Week 6
+
+Uitdaging iets in session storage opslaan gelukt.
+
+<img width="500" alt="Scherm­afbeelding 2025-03-24 om 12 59 40" src="https://github.com/user-attachments/assets/7729d88c-9a64-474c-a885-54fa63dfff3d" />
+<img width="500" alt="Scherm­afbeelding 2025-03-24 om 12 59 25" src="https://github.com/user-attachments/assets/b9ad7339-a936-47c0-b6d7-04559bb4a5fd" />
+
+Ik heb er ook voor gezorgd dat als je je account gegevens wilt aanpassen en tijdens dit proces cancelt, dat je originele gegevens weer terug komen te staan want er is niks veranderd.
+
+<img width="550" alt="Scherm­afbeelding 2025-03-24 om 13 25 08" src="https://github.com/user-attachments/assets/2e4d18d4-1bc5-450a-b653-3484ba8ef961" />
+
+
+<img width="400" alt="Scherm­afbeelding 2025-03-24 om 13 25 31" src="https://github.com/user-attachments/assets/29c083e6-6bcc-4478-8afc-e136a1487705" />
+<img width="400" alt="Scherm­afbeelding 2025-03-24 om 13 25 51" src="https://github.com/user-attachments/assets/b6286975-0f15-4d0e-938c-e61fa3fc11d4" />
+<img width="400" alt="Scherm­afbeelding 2025-03-24 om 13 25 31" src="https://github.com/user-attachments/assets/4c82410f-eb6a-4bc8-9819-fd205bf04da7" />
+
+
+
 
