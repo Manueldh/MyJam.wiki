@@ -119,6 +119,14 @@ Ik heb er ook voor gezorgd dat als je je account gegevens wilt aanpassen en tijd
 <img width="400" alt="Scherm­afbeelding 2025-03-24 om 13 25 51" src="https://github.com/user-attachments/assets/b6286975-0f15-4d0e-938c-e61fa3fc11d4" />
 <img width="400" alt="Scherm­afbeelding 2025-03-24 om 13 25 31" src="https://github.com/user-attachments/assets/4c82410f-eb6a-4bc8-9819-fd205bf04da7" />
 
+* Antwoorden in session storage te hoge uitdaging in javascript. Is nog niet het javascript level van cmd'ers tot nu toe en kom er ook niet uit na veel onderzoek.
+
+Dit oplossen op een andere manier. 
+* Een lange form (kan niet want de forms zien er anders uit)
+* Input field hidden (backend ding)
+
+Vervolgens: Andere javascript uitdagingen doen:
+* Carrousel met spin wheel effect? Bij aanbevelingen in favorieten
 
 
 
