@@ -53,6 +53,11 @@ Eigenlijk wil ik mergen maar dan niet in de main maar in mijn branch alleen weet
 En als laatste heb ik nog het probleem dat als ik een 2e favoriet wil opslaan dat ik dan een foutmelding krijg. Ik denk zelf dat dit te maken heeft met dat er op het moment iets undefined wordt toegevoegd aan de array en dit niet 2 keer kan dus ik wil dat als eerst oplossen.
 
 
+# Week 7
 
+Na het feedbackgesprek kwam ik eigenlijk tot de realisatie dat het favorieten opslaan anders moet, Sonja zei dat ik de button beter in een form kon zetten en dan een post request kon maken zodat ik dit niet moeilijk hoef te doen met een eigen fetch request via javascript. Ik heb dit gedaan en toen werkte het eigenlijk vrijwel gelijk met een stuk minder code. Wel had ik nog een probleem dat na de actie van het opslaan de pagina maar bleef laden en het uiteindelijk een foutmelding gaf en met hulp van CoPilot kwam ik erachter dat dat kwam omdat ik geen response terugstuur. 
+![image](https://github.com/user-attachments/assets/c75b747b-a961-457f-b470-368a7751ed80)
+
+Na wat hulp van Ivo heb ik een redirect toegevoegd wat er voor zorgt dat de pagina dan opnieuw laad. Dit is wel de minder complexe versie omdat het herladen van de pagina wat minder 'professioneel' is dan dat het gewoon soepeltjes gaat en niet herlaad.
 
 
