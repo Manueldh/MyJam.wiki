@@ -140,3 +140,6 @@ Met math random heb ik in javascript ervoor gezorgd dat als je op de button klik
 
 <img width="400" alt="Scherm­afbeelding 2025-03-27 om 13 00 52" src="https://github.com/user-attachments/assets/80a93411-4ad2-4f21-9c91-0afc0bd6985e" />
 
+Andere dingen die ik heb gedaan:
+* Responsive ontwerp afgerond
+* Kleine inlaad animaties toegevoegd
