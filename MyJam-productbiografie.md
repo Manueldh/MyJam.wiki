@@ -1,4 +1,4 @@
-# Week 1
+# Conceptualisatie
 
 ## **Brainstorm concept**
 
@@ -140,7 +140,7 @@ We hebben een nieuwe visuele moodboard gemaakt op de afgesproken look en feel en
 ### Logo iteraties
 <img width="400" alt="Scherm­afbeelding 2025-03-09 om 18 25 29" src="https://github.com/user-attachments/assets/2e2df70d-00f0-4112-936c-c82e6aa5d27e" />
 
-# Week 2
+# Proces
 
 In week 2 zijn we allemaal vooral aan de slag gegaan met coderen. We hebben ons gefocust op het neerzetten van een inlog pagina en een registratie pagina. Hierin zijn we ook vooral gaan stoeien met mergen en branches. We merkten dat we hierin toch nog wel een beetje problemen of verwarringen in ervaarden. Een punt die we nog goed moeten bespreken met elkaar. De front-enders zijn aan de slag gegaan met CSS en HTML in ejs templates. De back-enders zijn aan de slag gegaan met kunnen inloggen in het formulier met je eigen account (en dat je niet al een bestaande gebruikersnaam kan registreren), en er is grondig onderzoek gedaan naar de Spotify API en andere muziek databases die wij willen gebruiken (eventueel als dit lukt).
 
@@ -150,7 +150,6 @@ In week 2 zijn we allemaal vooral aan de slag gegaan met coderen. We hebben ons 
 * Bespreken gebruik ListJS
 * Duidelijkheid over branches en mergen. (Voorstel: misschien toch branch per teamlid ipv. per functie).
 
-# Week 3
 
 ## Redesign
 Deze week was er een moment waarin we onze site lieten zien aan andere mensen buiten ons team. Toen kregen we vaker de opmerking dat de combinatie van oranje en wit heel zakelijk overkomt maar niet echt de sfeer van ons concept goed overbrengt. De speelse en dynamische sfeer die we willen neerzetten komt niet echt over. We kwamen er vervolgens achter dat grotendeels het team eigenlijk zelf ook van mening was dat de oranje met wit niet helemaal passend was. We zijn hierin nog verder gaan ontwerpen en kleuren gaan opzoeken in blauw en paars.
