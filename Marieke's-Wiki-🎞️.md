@@ -128,5 +128,15 @@ Dit oplossen op een andere manier.
 Vervolgens: Andere javascript uitdagingen doen:
 * Carrousel met spin wheel effect? Bij aanbevelingen in favorieten
 
+Ben begonnen met een kleine variant hiervan door eerst even als voorbeeld zelf liedjes te maken in een variabelen. Later zullen dit de liedjes zijn in de favorieten zelf. 
 
+Met math random heb ik in javascript ervoor gezorgd dat als je op de button klikt een van deze liedjes in beeld krijgt. Later wil ik dit mooier en groter visualiseren bv met een carrousel. Ik wacht alleen tot mijn teamgenoot Vincent heeft uigevogeld hoe hij de data kan linken aan zijn filter en sorteer pagina.
+
+<img width="400" alt="Scherm­afbeelding 2025-03-27 om 13 00 16" src="https://github.com/user-attachments/assets/2b259a91-747b-403b-9e24-943b6b28d12e" />
+
+<img width="400" alt="Scherm­afbeelding 2025-03-27 om 13 00 31" src="https://github.com/user-attachments/assets/070dd03e-0a2c-4174-9497-f31ed5861de0" />
+
+<img width="400" alt="Scherm­afbeelding 2025-03-27 om 13 00 44" src="https://github.com/user-attachments/assets/aab5da9e-2c04-44ed-8348-b9aa8f570db8" />
+
+<img width="400" alt="Scherm­afbeelding 2025-03-27 om 13 00 52" src="https://github.com/user-attachments/assets/80a93411-4ad2-4f21-9c91-0afc0bd6985e" />
 
