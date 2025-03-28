@@ -105,12 +105,27 @@ Eigen uitdaging: Stappen maken in javascript. Überhaupt iets proberen op te sla
 
 # Week 7
 
-Uitdaging iets in session storage opslaan gelukt.
+
+**Session storage**
+
+De uitdaging om iets in de session storage op te slaan is wel gelukt. Deze feedback kreeg ik bij de feedback sessie van week 6. Om een moeilijke uitdaging aan te pakken, bij iets kleins te beginnen. Namelijk kennis maken met de session storage en er iets (maakt nie uit wat) in op te slaan. Dit was best simpel. Om iets in de session storage op te slaan moet je iets een key en een value geven. In ieder geval dat heb ik ondervonden. Op deze manier kon ik het terug vinden in inspecteren modus.
 
 <img width="500" alt="Scherm­afbeelding 2025-03-24 om 12 59 40" src="https://github.com/user-attachments/assets/7729d88c-9a64-474c-a885-54fa63dfff3d" />
 <img width="500" alt="Scherm­afbeelding 2025-03-24 om 12 59 25" src="https://github.com/user-attachments/assets/b9ad7339-a936-47c0-b6d7-04559bb4a5fd" />
 
-Ik heb er ook voor gezorgd dat als je je account gegevens wilt aanpassen en tijdens dit proces cancelt, dat je originele gegevens weer terug komen te staan want er is niks veranderd.
+Vervolgens wilden ik verder. Alleen hier kwam weer het probleem dat ik niet kon uitvogelen hoe ik dit moest doen met gebruikers hun keuzes in forms. Ik dacht eerst aan het toevoegen van alle input values in arrays maar eigenlijk kwam ik hier helemaal niet in verder. Ik heb het nog geprobeerd te begrijpen samen met teamleden maar we kwamen er niet uit. Ik heb uiteindelijk advies gevraagd aan de docent (Ivo). Ivo vertelde mij dat dit soort dingen met de session storage voor elkaar krijgen wel een hele moeilijke uitdaging is en wel ver boven ons level ligt. Ik kreeg dit idee zelf ook wel.
+
+Vervolgens werden er 2 andere mogelijkheden geopperd:
+* Een lange form (kan niet want de forms zien er anders uit)
+* Input field hidden (backend ding)
+
+Die eerste valt al weg omdat niet al onze forms dezelfde uitstraling hebben en dit het nog lastiger maakt. Input field hidden heb ik me nog niet in verdiept maar dit bleek ook een back-end taak te zijn volgens Ivo. Het is dus des ondanks nog steeds even uitvogelen hoe we dit gaan doen.
+
+**Account gegevens**
+
+Daarnaast heb ik er wel voor kunnen zorgen dat als je je account gegevens wilt aanpassen en tijdens dit proces cancelt, dat je originele gegevens weer terug komen te staan aangezien er dan niks veranderd is.
+
+Ik heb voor mezelf ook comments achter gelaten bij de javascript om te begrijpen wat er precies is gebeurd om dit voor elkaar te krijgen en heb hierbij ook samen gewerkt met chatgpt. Namelijk wist ik niet dat "readonly" hierbij ervoor zorgt dat een control niet editbaar is bijvoorbeeld. Maar dit heb ik nu wel geleerd.
 
 <img width="550" alt="Scherm­afbeelding 2025-03-24 om 13 25 08" src="https://github.com/user-attachments/assets/2e4d18d4-1bc5-450a-b653-3484ba8ef961" />
 
@@ -119,16 +134,11 @@ Ik heb er ook voor gezorgd dat als je je account gegevens wilt aanpassen en tijd
 <img width="400" alt="Scherm­afbeelding 2025-03-24 om 13 25 51" src="https://github.com/user-attachments/assets/b6286975-0f15-4d0e-938c-e61fa3fc11d4" />
 <img width="400" alt="Scherm­afbeelding 2025-03-24 om 13 25 31" src="https://github.com/user-attachments/assets/4c82410f-eb6a-4bc8-9819-fd205bf04da7" />
 
-* Antwoorden in session storage te hoge uitdaging in javascript. Is nog niet het javascript level van cmd'ers tot nu toe en kom er ook niet uit na veel onderzoek.
 
-Dit oplossen op een andere manier. 
-* Een lange form (kan niet want de forms zien er anders uit)
-* Input field hidden (backend ding)
+**Vervolgens: Andere javascript uitdagingen doen:**
+* Carrousel met spin wheel effect? Bij aanbevelingen in favorieten.
 
-Vervolgens: Andere javascript uitdagingen doen:
-* Carrousel met spin wheel effect? Bij aanbevelingen in favorieten
-
-Ben begonnen met een kleine variant hiervan door eerst even als voorbeeld zelf liedjes te maken in een variabelen. Later zullen dit de liedjes zijn in de favorieten zelf. 
+Om nog meer uitdagingen voor mezelf als front-ender in javascript te knutselen hebben we een functie bedacht voor de favorieten van de gebruiker. In deze pagina komt een functie dat je je favorieten aanbevelingen kan randomizen als je niet weet welk nummer je moet kiezen. Ik heb hier voor eerst de basis functie gemaakt omdat ik nog moest wachten op teamgenoten die deze data moesten koppelen aan de gebruikers. 
 
 Met math random heb ik in javascript ervoor gezorgd dat als je op de button klikt een van deze liedjes in beeld krijgt. Later wil ik dit mooier en groter visualiseren bv met een carrousel. Ik wacht alleen tot mijn teamgenoot Vincent heeft uigevogeld hoe hij de data kan linken aan zijn filter en sorteer pagina.
 
@@ -143,3 +153,10 @@ Met math random heb ik in javascript ervoor gezorgd dat als je op de button klik
 Andere dingen die ik heb gedaan:
 * Responsive ontwerp afgerond
 * Kleine inlaad animaties toegevoegd
+
+Op de planning:
+* Favorieten pagina als je niet bent ingelogd
+* Randomize verder afmaken
+
+## Competenties
+komt nog...
