@@ -64,4 +64,33 @@ Verder nog ontwerpen uitgetekend voor het responsive maken van de resultaten pag
 
 Hierboven dus wat ik ga maken wanneer het scherm kleiner word.
 
-In het weekend van week 6 dus aan de slag gegaan met het responsive maken van de resultaten pagina, ook heb ik een favorieten pagina toegevoegd en ook deze responsive gemaakt.
+In het weekend van week 6 dus aan de slag gegaan met het responsive maken van de resultaten pagina, ook heb ik een favorieten pagina toegevoegd en ook deze responsive gemaakt. Het meeste van de songs, de resultaten dus, gingen wel soepel. Het staat in een grid en met media queries word er gezorgd dat de positie en grid layouts veranderen. Er zijn wel nog teksten die ik meer binnen kaders wil houden, lukt in principe wel met overflow en nowrap en dergelijke, maar de ellipsis wouden niet werken, kan zijn omdat er het grid geen duidelijk afmetingen heeft waar de ellipsis op reageert, maar dat is een dingetje voor laten mocht er tijd over zijn.
+Waar wat meer moeite in gestoken is, is de filters links uit het scherm krijgen bij een te smal scherm, en te zorgen dat er een knop kwam die de filters weer terug bracht, vooral het soepel uit beeld brengen en terug brengen was nog wat, uiteindelijk de filters position absolute gegeven en de column met resultaten wat ruimte gegeven links, zo was het prima met transition soepel te krijgen. Ik had wel wat problemen met een achtergrond, of eigenlijk een overlay maken die de achtergrond verduisterde wanneer de filters geopend waren bij een smal scherm. Maar toen gagaan voor een div met een sluitknop erin die gemaakt word wanneer er op de filterknop gedrukt word. Maar helaas lukte dat niet soepel te animeren, omdat de div gecreëerd word op het moment dat de filters het scherm in komen, was er niet echt een beginstand om op te animeren. Na een tijd gespeeld te hebben met verschillende keyframe animaties en transitions heb ik gezorgd dat er een div met een sluitknop werd toegevoegd wanneer het scherm smal genoeg was zodat de filters verdwenen, zo was de achtergrond fade (overlay) er al, een kon die mooi geanimeerd worden.
+
+<img src="https://github.com/user-attachments/assets/a2aca19d-cc12-488c-927b-1f677b0638cc" width="600">
+
+Hier de code die de overlay div met de button toevoegt wanneer het scherm smaller dan 750px word. Op deze manier was uiteindelijk alles netjes responsive, een ook geanimeerd om er een soepel en mooi geheel van te maken.
+
+Competenties die ik hierbij kan halen zijn verbeelden en conceptualiseren, vooral omdat ik nu verder ben gegaan met conceptualiseren van onze verbeeldingen, natuurlijk het verbeteren en gebruik fijner maken door verder in te gaan op wat ik al gecodeerd had. Zo zijn er ook wel prototypen en uitwerken te vinden en oriënteren en begrijpen, het eerste omdat ons idee verder uitgewerkt word tot een werkend en mooi geheel, en het tweede omdat ik ook nog steeds veel opzoek ben nar manieren en methodes om mijn doelen te bereiken.
+
+# Week 7
+
+Dit was zeker een leuke en interessante week, ben ook wat bezig geweest met de backend, waarin ik ook weer nieuwe dingen heb geleerd. Zo was het eerste doel de songs die we uit de database hadden gehaald op de resultaat pagina te tonen, waar we dan kunnen filteren en sorteren. 
+Het begon ermee dat ik de JSON met de tracks dus zichtbaar moest krijgen, er was al een gedeeltelijk opzetje gemaakt door Manuel, daar mee verder gegaan.
+
+<img src="https://github.com/user-attachments/assets/10001ff2-7039-4662-b68f-9b957e32bdf8" width="800">
+
+Hier word de ejs filter-sorteer gerenderd met variabele tracks, wat een array van objecten is, in dit geval dus de songs/tracks die uit onze api komen. Vervolgens dus de song.ejs die in filter-sorteer word opgeroepen, wat de template is voor een song, die met een forEach, en <%= %> gebruiken om de juiste data op de juiste plek te zetten, wat te zien is in de volgende afbeelding.
+
+<img src="https://github.com/user-attachments/assets/ebc634d6-ee55-4353-8b98-4c50d3d0d38d" width="800">
+
+Het probleem was dat er op het moment dat ik dit moest doen nog best een hoop data miste, zoals onder andere de album cover, afspeelduur, populariteit en zo voort. Dus toen kreeg ik de uitdaging dit toe te voegen, in eerste instantie was het idee via de frontend, dus per track de id opzoeken en dan de extra data toe te voegen, maar dit ging toch vrij snel de deur uit aangezien dat het laden van de pagina nogal lang zou gaan duren, dus toen bij de code in de server waar de data naar de frontend word gestuurd wat dingen toegevoegd zodat de data werk toegevoegd en opgeslagen van de JSON voor onze tracks. Heb helaas niet de volledige code meer, want het is nu toegevoegd aan de scraper van Manuel, om nu alle data vanaf dezelfde plek tegelijk toe te voegen.
+
+<img src="https://github.com/user-attachments/assets/deeaef6d-1869-491d-a787-b8986e33d0a1" width="800">
+
+De code hierboven is een deel van de code die ik gebruikt had voor het toevoegen van data, dit had ik tijdelijk met een nieuwe route gedaan, in eerste instantie deed ik dat niet, en ook niet met een limit, waardoor alle data tegelijk werd opgeroepen, en dat werd al gauw teveel aanroepen voor de spotify api. Dus toen maar zo. Waar gezocht word naar de tracks zonder die data, dan de data via de api ophaalt en deze koppelt aan de track met de matchende id.
+
+Hier toch best lang mee bezig geweest, ook vooral met de previewUrl die een 30 seconde preview van het liedje moest toevoegen, maar die kwam telkens terug als null, niet aanwezig dus. Dus ik dacht de tracks die we hebben hebben geen preview. Gelukkig bleek het anders te zitten, iets met dat spotify het niet meer ondersteunde, maar dat heeft Manuel opgelost.
+
+Na al de belangrijke data te hebben toegevoegd en de tracks uit de api op de pagina te zien waren heb ik nog paginatie toegevoegd, dit omdat het rond de 500 tracks waren, en het dus een erg lange lijst was geworden.
+
