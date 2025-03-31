@@ -1,3 +1,50 @@
+# Oriënteren en begrijpen
+## Gebruikersbelangen
+
+## Technische Analyse
+
+
+# Conceptualiseren & Verbeelden
+## Conceptontwikkeling
+
+## Visueel communiceren
+
+## Stijlgids
+
+
+# Prototypen
+## Prototypeontwikkeling
+
+## Documentatie
+
+
+# Evalueren
+## Productfeedback
+
+
+# Samen ontwerpen
+## Feedback op teamrol
+
+## Hulp vragen
+
+
+# Georganiseerd ontwerpen
+## Projectplanning
+
+## Verslaglegging
+
+
+# Professioneel ontwerpen
+## Zelfreflectie
+
+## Presenteren
+
+
+# Vakkundig ontwerpen
+## Standaarden
+
+
+
 # Week 3
 In deze week zijn we gestart met ons project en hebben we ons idee bedacht. We hebben hiervoor een mindmap gemaakt met verschillende soorten hobby's en hebben vanuit hier gekozen voor muziek, en vanuit daar zijn we op ons idee gekomen. Bij ons idee hebben we vervolgens de doelgroep gekozen, hier moeten we wel nog wat meer onderzoek naar doen aangezien we nu alleen de doelgroep hebben gekozen maar nog niet uitgebreid onderzocht. We hebben wel vanuit deze doelgroep al een lijst van gebruikersbelangen bij ons idee gemaakt en ook veel verschillende job stories uitgewerkt, van deze job stories hebben we er 1 uitgekozen die we echt gaan prototypen. 
 Na de job stories zijn we aan ons ontwerp begonnen, we zijn allemaal eerst voor onszelf begonnen om te kijken wat voor verschillende ideeën er zijn, en vanuit daar hebben we de beste dingetjes gepakt van de ontwerpen en die samengebracht tot eentje. Toen hebben we de pagina's verdeeld en zijn we allemaal individueel gaan ontwerpen en heeft Marieke hier vervolgens een stijlblad bij gemaakt.
