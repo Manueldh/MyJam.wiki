@@ -57,13 +57,11 @@ Op basis van vergelijkbare apps kunnen we dus al afleiden wat er nodig is om een
 
 * **Spotify API voor de liedjes:** De Spotify API biedt toegang tot miljoenen nummers, waardoor we geen muziek zelf hoeven te hosten. Gebruikers kunnen muziek direct via de app beluisteren, en we kunnen gepersonaliseerde aanbevelingen doen op basis van hun voorkeuren.
 
-Gebruik van EJS voor de templates: EJS wordt gebruikt om dynamische HTML-pagina’s te genereren. Dit zorgt ervoor dat we gegevens zoals muziekaanbevelingen en gebruikersinformatie makkelijk kunnen tonen zonder de pagina te vernieuwen.
+* **Gebruik van EJS voor de templates:** EJS wordt gebruikt om dynamische HTML-pagina’s te genereren. Dit zorgt ervoor dat we gegevens zoals muziekaanbevelingen en gebruikersinformatie makkelijk kunnen tonen zonder de pagina te vernieuwen.
 
-### Express voor de server
-Express wordt gebruikt om de server te beheren. Het maakt het eenvoudig om routes en verzoeken van de gebruiker te verwerken en zorgt voor snelle communicatie tussen de frontend en backend.
+* **Express voor de server:** Express wordt gebruikt om de server te beheren. Het maakt het eenvoudig om routes en verzoeken van de gebruiker te verwerken en zorgt voor snelle communicatie tussen de frontend en backend.
 
-### Node.js voor algemene backend 
-We kiezen voor Node.js voor de backend omdat het snel en efficiënt is in het verwerken van meerdere gelijktijdige verzoeken, wat zorgt voor een soepele gebruikerservaring in de app.
+* **Node.js voor algemene backend:** We kiezen voor Node.js voor de backend omdat het snel en efficiënt is in het verwerken van meerdere gelijktijdige verzoeken, wat zorgt voor een soepele gebruikerservaring in de app.
 
 ### _Componenten_
 * Account maken
