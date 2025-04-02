@@ -160,3 +160,16 @@ Op de planning:
 
 ## Competenties
 komt nog...
+
+# Week 8
+
+Ik zit deze week heel erg in de knel met post/get requests van de forms. We beginnen onze user journey met een paar filter vragen die ik naar forms had omgezet op basis van feedback. Deze forms moeten wel de antwoorden van gebruikers opslaan en door kunnen sturen naar de volgende pagina. 
+
+De eerste pagina is de instrumenten pagina, deze is een GET. Vervolgens kan je door naar genre en difficulty, deze zijn beide POSTS. Dit gaat nog goed. Tot dat je van difficulty naar onze home pagina wilt gaan (filter-sorteer) waarin alle nummers en resultaten worden ingeladen. Dit wilt maar niet werken. Ik heb lopen brainstormen met een teamgenoot (Luka) en samen gewerkt met Copilot, maar niks werkt. Zit er nu al twee dagen aan en begin ook te twijfelen aan hoe we deze filters überhaupt gaan opslaan. Aangezien dit toch misschien weer terecht komt bij een session of local storage want het afgelopen weken ook niet heel goed deed. Ik loop hierin vast. 
+
+Voor nu zal ik de laatste button even omzetten naar een link zodat die wel kan navigeren naar de home pagina. Ik ga overleggen met mijn team hoe ik dit kan aanpakken
+<img width="900" alt="Scherm­afbeelding 2025-03-31 om 16 19 19" src="https://github.com/user-attachments/assets/c265b679-a506-49b8-a727-8dcbecbd4e52" />
+.
+<img width="900" alt="Scherm­afbeelding 2025-03-31 om 16 19 01" src="https://github.com/user-attachments/assets/f35887ce-f006-4ef1-9d88-aa87aa0b6634" />
+
+Ik wil me eigenlijk vooral ook kunnen focussen op een andere functie in javascript die ik al had aangemaakt waarin een random favoriet wordt gekozen als je op de button klikt. Deze moet alleen nog gelinkt worden aan de favorieten liedjes.
