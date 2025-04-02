@@ -32,16 +32,34 @@ Op basis van vergelijkbare apps kunnen we dus al afleiden wat er nodig is om een
 
 
 ## **Gebruikersbelangen:**
-* Muziekaanbevelingen
-* Filteren op moeilijkheidsgraad
-* Filteren op instrument
-* Filteren op genre
-* Nummers opslaan
-* Beveiligd inloggen
-* Toegankelijk in responsive
-* Luisteren van muziek
-* Standaard details muziekstuk
-* Aanbeveling oefen apps
+### Muziekaanbevelingen
+Gebruikers willen dat de app hen muzieknummers aanbeveelt die passen bij hun speelniveau, muzieksmaak en instrument. Dit helpt hen om nieuwe muziek te ontdekken zonder door een enorme lijst te moeten zoeken.
+
+### Filteren op moeilijkheidsgraad
+Muzikanten willen gemakkelijk kunnen filteren op moeilijkheidsgraad om ervoor te zorgen dat de muziek die ze willen spelen geschikt is voor hun huidige vaardigheden, of ze nu net beginnen of al gevorderd zijn. 
+
+### Filteren op instrument
+Gebruikers willen hun muziek aanbevelingen kunnen afstemmen op het instrument dat ze bespelen. Dit zorgt ervoor dat ze alleen nummers te zien krijgen die relevant zijn voor hun specifieke instrument.
+
+### Filteren op genre
+Muzikanten willen kunnen filteren op muziekgenres, zodat ze nummers kunnen vinden die passen bij hun persoonlijke smaak. Dit maakt de app meer gepersonaliseerd en aantrekkelijker voor gebruikers.
+
+### Nummers opslaan
+Gebruikers willen nummers kunnen opslaan in hun favorieten, zodat ze deze later gemakkelijk kunnen terugvinden of nog een keer kunnen oefenen.
+
+### Beveiligd inloggen
+Voor veiligheid en privacy willen gebruikers een beveiligd inlogsysteem. Dit zorgt ervoor dat hun gegevens en voorkeuren goed beschermd zijn.
+
+### Toegankelijk in responsive
+De app moet toegankelijk zijn op verschillende apparaten, van smartphones tot tablets en laptops, zodat gebruikers de app altijd kunnen gebruiken, waar ze ook zijn.
+
+### Luisteren van muziek
+Gebruikers willen de mogelijkheid hebben om muziek direct via de app te beluisteren, zodat ze kunnen bepalen of ze het nummer willen spelen, zonder de app te hoeven verlaten.
+
+### Standaard details muziekstuk
+Gebruikers willen basisinformatie over elk muziekstuk kunnen inzien, zoals de artiest, het jaar van uitgave, en eventueel een korte beschrijving van het nummer, zodat ze meer context hebben bij het kiezen van een nummer.
+
+### Aanbeveling oefen apps
 
 ## **Technische analyse:**
 * Mangodb voor gebruikers
