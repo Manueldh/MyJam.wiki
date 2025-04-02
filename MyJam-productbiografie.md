@@ -32,41 +32,38 @@ Op basis van vergelijkbare apps kunnen we dus al afleiden wat er nodig is om een
 
 
 ## **Gebruikersbelangen:**
-### Muziekaanbevelingen
-Gebruikers willen dat de app hen muzieknummers aanbeveelt die passen bij hun speelniveau, muzieksmaak en instrument. Dit helpt hen om nieuwe muziek te ontdekken zonder door een enorme lijst te moeten zoeken.
 
-### Filteren op moeilijkheidsgraad
-Muzikanten willen gemakkelijk kunnen filteren op moeilijkheidsgraad om ervoor te zorgen dat de muziek die ze willen spelen geschikt is voor hun huidige vaardigheden, of ze nu net beginnen of al gevorderd zijn. 
+* **Muziekaanbevelingen:** Gebruikers willen dat de app hen muzieknummers aanbeveelt die passen bij hun speelniveau, muzieksmaak en instrument. Dit helpt hen om nieuwe muziek te ontdekken zonder door een enorme lijst te moeten zoeken.
 
-### Filteren op instrument
-Gebruikers willen hun muziek aanbevelingen kunnen afstemmen op het instrument dat ze bespelen. Dit zorgt ervoor dat ze alleen nummers te zien krijgen die relevant zijn voor hun specifieke instrument.
+* **Filteren op moeilijkheidsgraad:** Muzikanten willen gemakkelijk kunnen filteren op moeilijkheidsgraad om ervoor te zorgen dat de muziek die ze willen spelen geschikt is voor hun huidige vaardigheden, of ze nu net beginnen of al gevorderd zijn. 
 
-### Filteren op genre
-Muzikanten willen kunnen filteren op muziekgenres, zodat ze nummers kunnen vinden die passen bij hun persoonlijke smaak. Dit maakt de app meer gepersonaliseerd en aantrekkelijker voor gebruikers.
+* **Filteren op instrument:** Gebruikers willen hun muziek aanbevelingen kunnen afstemmen op het instrument dat ze bespelen. Dit zorgt ervoor dat ze alleen nummers te zien krijgen die relevant zijn voor hun specifieke instrument.
 
-### Nummers opslaan
-Gebruikers willen nummers kunnen opslaan in hun favorieten, zodat ze deze later gemakkelijk kunnen terugvinden of nog een keer kunnen oefenen.
+* **Filteren op genre:** Muzikanten willen kunnen filteren op muziekgenres, zodat ze nummers kunnen vinden die passen bij hun persoonlijke smaak. Dit maakt de app meer gepersonaliseerd en aantrekkelijker voor gebruikers.
 
-### Beveiligd inloggen
-Voor veiligheid en privacy willen gebruikers een beveiligd inlogsysteem. Dit zorgt ervoor dat hun gegevens en voorkeuren goed beschermd zijn.
+* **Nummers opslaan:** Gebruikers willen nummers kunnen opslaan in hun favorieten, zodat ze deze later gemakkelijk kunnen terugvinden of nog een keer kunnen oefenen.
 
-### Toegankelijk in responsive
-De app moet toegankelijk zijn op verschillende apparaten, van smartphones tot tablets en laptops, zodat gebruikers de app altijd kunnen gebruiken, waar ze ook zijn.
+* **Beveiligd inloggen:** Voor veiligheid en privacy willen gebruikers een beveiligd inlogsysteem. Dit zorgt ervoor dat hun gegevens en voorkeuren goed beschermd zijn.
 
-### Luisteren van muziek
-Gebruikers willen de mogelijkheid hebben om muziek direct via de app te beluisteren, zodat ze kunnen bepalen of ze het nummer willen spelen, zonder de app te hoeven verlaten.
+* **Toegankelijk in responsive:** De app moet toegankelijk zijn op verschillende apparaten, van smartphones tot tablets en laptops, zodat gebruikers de app altijd kunnen gebruiken, waar ze ook zijn.
 
-### Standaard details muziekstuk
-Gebruikers willen basisinformatie over elk muziekstuk kunnen inzien, zoals de artiest, het jaar van uitgave, en eventueel een korte beschrijving van het nummer, zodat ze meer context hebben bij het kiezen van een nummer.
+* **Luisteren van muziek:** Gebruikers willen de mogelijkheid hebben om muziek direct via de app te beluisteren, zodat ze kunnen bepalen of ze het nummer willen spelen, zonder de app te hoeven verlaten.
 
-### Aanbeveling oefen apps
+* **Standaard details muziekstuk:** Gebruikers willen basisinformatie over elk muziekstuk kunnen inzien, zoals de artiest, het jaar van uitgave, en eventueel een korte beschrijving van het nummer, zodat ze meer context hebben bij het kiezen van een nummer.
 
 ## **Technische analyse:**
-* Mangodb voor gebruikers
-* Spotify API voor de liedjes
-* Gebruik van EJS voor de templates
-* Express voor de server
-* Node.js voor algemene backend 
+
+* **Mangodb voor gebruikers:** We gebruiken MongoDB om gebruikersgegevens op te slaan omdat het flexibel is en makkelijk om te schakelen tussen verschillende datatypes. Dit helpt ons om snel gegevens zoals voorkeuren en favoriete nummers op te slaan en te beheren.
+
+* **Spotify API voor de liedjes:** De Spotify API biedt toegang tot miljoenen nummers, waardoor we geen muziek zelf hoeven te hosten. Gebruikers kunnen muziek direct via de app beluisteren, en we kunnen gepersonaliseerde aanbevelingen doen op basis van hun voorkeuren.
+
+Gebruik van EJS voor de templates: EJS wordt gebruikt om dynamische HTML-pagina’s te genereren. Dit zorgt ervoor dat we gegevens zoals muziekaanbevelingen en gebruikersinformatie makkelijk kunnen tonen zonder de pagina te vernieuwen.
+
+### Express voor de server
+Express wordt gebruikt om de server te beheren. Het maakt het eenvoudig om routes en verzoeken van de gebruiker te verwerken en zorgt voor snelle communicatie tussen de frontend en backend.
+
+### Node.js voor algemene backend 
+We kiezen voor Node.js voor de backend omdat het snel en efficiënt is in het verwerken van meerdere gelijktijdige verzoeken, wat zorgt voor een soepele gebruikerservaring in de app.
 
 ### _Componenten_
 * Account maken
