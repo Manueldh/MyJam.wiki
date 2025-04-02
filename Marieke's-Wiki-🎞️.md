@@ -12,12 +12,21 @@ Deze week heb ik me vooral beziggehouden met de wiki, die nog verder moet worden
 
 In de eerste week van de samenwerking heb ik al een proces doorlopen dat gekoppeld kan worden aan verschillende competenties, zoals: oriënteren en begrijpen, verbeelden en conceptualiseren, prototypen en uitwerken.
 
-### _Oriënteren en begrijpen_
+## _Oriënteren en begrijpen_
+
+## Gebruikersbelangen
+## Technische analyse
+
 Ik heb producteisen onderzocht waarop ik mij wil focussen in de webapp en vervolgens heb ik onderzoek gedaan naar de technische mogelijkheden. Hierbij hebben we als team gekeken naar databases, API’s en de benodigde programmeertalen en frameworks, zoals Node.js en Express. Daarnaast heb ik ook visueel onderzoek gedaan met behulp van moodboards en wireframes om verschillende mogelijkheden van de toekomstige webapp in kaart te brengen.
 
 Tijdens het onderzoek overwogen we de Spotify API te gebruiken voor muziekdata. Echter, deze database bevat niet alle elementen waarop we willen filteren en sorteren, zoals instrumenten en moeilijkheidsgraad. Daarom ben zijn andere teamleden nog aan het onderzoeken of ChatGPT kan worden ingezet om deze data aan te vullen.
 
-### _Verbeelden en conceptualiseren_
+
+## _Verbeelden en conceptualiseren_
+
+## Conceptontwikkeling
+## Visueel communiceren
+## Stijlgids
 Om ons idee tot leven te wekken, ben ik begonnen met het maken van mindmaps om verschillende conceptmogelijkheden te verkennen. Ik wilde een concept ontwikkelen dat aansluit bij al onze interesses en we kwamen zo op het idee voor een app voor mensen die een muziekinstrument bespelen en inspiratie zoeken voor liedjes.
 
 Om dit idee verder te verbeelden en conceptualiseren, ben ik aan de slag gegaan met een visueel moodboard en een lo-fi ontwerp. Vervolgens heb ik nagedacht over de gewenste look & feel van de webapp. We merkten dat kleuren zoals geel en oranje goed pasten bij de sfeer die we wilden creëren, en we hebben deze gekozen als basis voor het ontwerp.
@@ -39,7 +48,10 @@ Ik merkte vooral dat ik veel spanning had met het mergen dus we heb dit best vaa
 
 ## Competenties
 
-### _Prototypen en uitwerken_
+## _Prototypen en uitwerken_
+
+### Prototypeontwikkeling
+### Documentatie
 
 Ik heb de competentie prototypen en uitwerken toegepast door aan de slag te gaan met EJS templates en hierin alle html op te zetten die we als basis nodig hebben. Ook is de basis gelegd in de CSS in de fonts en een root aangemaakt met de onze basis kleuren. Ik heb gewerkt aan de basis opbouw van de inlog formulieren pagina's. 
 
@@ -68,6 +80,27 @@ Ik heb er deze week ook voor gezorgd met javascript dat je meerdere buttons tege
 
 ## Competenties
 Komt nog...
+
+## Samen ontwerpen
+
+### Feedback op teamrol
+### Hulp vragen
+
+## Georganiseerd ontwerpen
+
+### Projectplanning
+### Verslaglegging
+
+## Professioneel ontwerpen
+
+### Zelfreflectie
+### Presenteren
+
+## Vakkundig ontwerpen
+### Standaarden
+
+## Evaluatie
+### Productfeedback
 
 # Week 6
 
