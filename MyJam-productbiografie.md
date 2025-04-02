@@ -15,19 +15,20 @@ Op basis van de muziekinstrument die je speelt nummers ter inspiratie aangeboden
 ### _Doelgroep_
 Onze doelgroep bestaat uit mensen die een muziekinstrument bespelen, variërend van beginners tot gevorderden. Ze hebben een passie voor muziek en zoeken inspiratie om nieuwe nummers te spelen. Dit kunnen jongeren zijn die net beginnen met gitaar, maar ook volwassenen die een nieuw instrument leren. Onze app helpt hen bij het ontdekken van geschikte nummers, afgestemd op hun speelniveau, muzieksmaak en instrument.
 
-### _Componenten_
-* Account maken
-* Muziekinstrument kiezen
-* Zoeken
-* Filteren & Sorteren
-* Audio's beluisteren
-* Opslaan in favorieten
+**Onderzoek doelgroep**
 
-### _Look & Feel_
+Als je kijkt naar bestaande app die door mensen worden gebruikt die een muziek instrument bespelen, dan zijn deze over het algemeen gebruiksvriendelijk en toegankelijk. Ze zijn eenvoudig te navigeren wat efficiëntie bied. Voorbeeld: Yousician. 
 
-Een speelse & dynamische app met leuke kleurtjes die creativiteit stimuleert.
+Wat heeft Yousician dan?
+* Eenvoudige interface en visuele ondersteuning, gebruikers komen hierdoor makkelijk door de stappen. 
+* Aanpasbare moeilijkheid
+* Breed instrumentbereik: ondersteund verschillende instrumenten wat dus voor een groter publiek toegankelijk is.
 
-![moodboard](https://github.com/user-attachments/assets/324fde08-eac7-458b-a47d-daa697ca20cd)
+Daarnaast bieden veel vergelijkbare apps een breed scala aan liedjes en genres dat gebruikers meer keuzes biedt in het leren van nummers die aansluit bij hun persoonlijke voorkeuren, wat de motivatie kan verhogen. 
+
+Tot slot is een heel belangrijk punt voor mensen die een muziek instrument bespelen, dat er flexibiliteit en aanpasbaarheid in de app toegepast is op gebieden zoals leerdoelen, vaardigheidsniveau en soorten muziekstukken. Dit wordt naar voren gebracht in verschillende reviews en artikelen dat dit een groot pluspunt is, maar ook een soort standaard.
+
+Op basis van vergelijkbare apps kunnen we dus al afleiden wat er nodig is om een goede app voor onze doelgroep neer te zetten.
 
 
 ## **Gebruikersbelangen:**
@@ -48,6 +49,21 @@ Een speelse & dynamische app met leuke kleurtjes die creativiteit stimuleert.
 * Gebruik van EJS voor de templates
 * Express voor de server
 * Node.js voor algemene backend 
+
+### _Componenten_
+* Account maken
+* Muziekinstrument kiezen
+* Zoeken
+* Filteren & Sorteren
+* Audio's beluisteren
+* Opslaan in favorieten
+
+### _Look & Feel_
+
+Een speelse & dynamische app met leuke kleurtjes die creativiteit stimuleert.
+
+![moodboard](https://github.com/user-attachments/assets/324fde08-eac7-458b-a47d-daa697ca20cd)
+
 
 ## Job stories
 
