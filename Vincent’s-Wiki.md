@@ -92,5 +92,104 @@ De code hierboven is een deel van de code die ik gebruikt had voor het toevoegen
 
 Hier toch best lang mee bezig geweest, ook vooral met de previewUrl die een 30 seconde preview van het liedje moest toevoegen, maar die kwam telkens terug als null, niet aanwezig dus. Dus ik dacht de tracks die we hebben hebben geen preview. Gelukkig bleek het anders te zitten, iets met dat spotify het niet meer ondersteunde, maar dat heeft Manuel opgelost.
 
-Na al de belangrijke data te hebben toegevoegd en de tracks uit de api op de pagina te zien waren heb ik nog paginatie toegevoegd, dit omdat het rond de 500 tracks waren, en het dus een erg lange lijst was geworden.
+Na al de belangrijke data te hebben toegevoegd en de tracks uit de api op de pagina te zien waren heb ik nog paginatie toegevoegd, dit omdat het rond de 500 tracks waren, en het dus een erg lange lijst was geworden. Heb variabelen voor de hoeveel items per pagina en de actuele pagina. Hieronder een deel van de paginatie code:
 
+<img src="https://github.com/user-attachments/assets/71f92b0a-381c-46a1-b64b-15c7cd47c23a" width="800">
+
+De code hierboven is al wat geoptimaliseerd voor het filteren en sneller laden van de pagina wat later kwam, dus daar kom ik nog op terug. Om te beginnen moet ik de pagina berekenen, dus hoeveel tracks per pagina, maar vooral zodat ze goed worden laten zien bij navigatie door de paginatie, dus welke 20 tracks er op welke pagina in de juiste volgorde worden laten zien. Daarna een functie die berekent hoe veel pagina's er zijn en gebaseerd daarop button elementen aan maakt.
+
+Dan was het eindelijk tijd om het filteren aan de praat te krijgen. Moet eerlijk zeggen dat ik soms zo in het proces ziet en van probleem naar probleem ga dat ik vergeet alles perfect bij te houden. Maar in dit geval begon ik meet het kijken naar ListJS, en hoe ik dit zou kunnen gebruiken, maar kwam er al snel achter dat dit niet helemaal ging werken voor wat ik wou, of ik zou het wel werkend kunnen krijgen, maar het had conflicten met veel wat ik al had gemaakt, zo zou ListJS zelf paginatie regelen, vond het nog niet zo'n probleem om dan mijn paginatie weer weg te halen, maar het hele selected filters die ik bovenaan de pagina had gemaakt werkte ook meteen niet meer na het installeren van ListJS en het met require toevoegen aan de js.
+
+Dus zelf maar aan de slag gegaan om het werkend te krijgen. Om te beginnen moest ik de data hebben waarop gefilterd moest worden, echter stond dit niet allemaal in de songs, alleen nog wat basis info zoals cover, artiest, song titel, release date, en afspeelduur. Dus de belangrijke dingen voor het filteren miste, de instrumenten, genres en difficulty. Dus had ik deze als data-set toegevoegd aan de song div., samen met al wat data voor het sorteren, wat ik later weer een beetje anders heb gedaan.
+
+<img src="https://github.com/user-attachments/assets/6b36f3bc-00e5-43f7-a560-24c2e9e0edd1" width="500">
+
+Vervolgens was het zorgen dat ik de value in elke categorie kon aflezen en die kon matchen aan de data-sets van de song. De code hieronder is ook al wat nieuwer, want in eerste instantie werd er alleen per geselecteerde filter gekeken, dus alles werd getoond al was maar 1 filter van toepassing, maar dat is niet echt logisch, want gebruikers willen specifiek nummer met bijvoorbeeld pop op een piano met de moeilijkheid van beginner. Dus uiteindelijk de code nog zo aangepast dat dat nu minsten 1 van de filters uit elke categorie moet matchen voor een beter resultaat, er natuurlijk rekening mee houden dat wanneer er geen filters zijn geselecteerd dat die niet word mee genomen, soort van.
+
+<img src="https://github.com/user-attachments/assets/d6cd21ea-fd7f-435a-aa67-d140212f385d" width="800">
+
+Er was alleen toch een dingetje waarmee ik zat, en dat was dat al deze song data niet zichtbaar was voor de gebruiker, dus ze konden wel filteren, maar het moment dat er meerder filters waren geselecteerd kon er niet gecheckt worden welke filters van toepassing waren op welke song. Dus snel terug naar het ontwerp op figma, en met overleg van het team was het volgende ontwerp goed gekeurd voor implementatie:
+
+<img src="https://github.com/user-attachments/assets/c6be6625-f5f8-4e02-bcbd-c7c63fd1581c" width="500">
+
+En het uiteindelijke resultaat op onze website:
+
+<img src="https://github.com/user-attachments/assets/3ce9f994-184d-4a92-b1e5-48583bd8beb1" width="500">
+
+Op deze manier was er beter overzicht voor de gebruiker waar die nou naar opzoek was. Verder heb ik met wat niet hele bijzondere code gezorgd dat deze extra informatie onzichtbaar was, ingeklapt zullen we maar zeggen. En dat bij het klikken op de song dat het soepel zichtbaar werd, met behulp van het toevoegen van een class visible. Ook daarbij zorgen dat er maar 1 extra info tab open staat tegelijk, zodat er niet teveel info tegelijk open staat en het onoverzichtelijk maakt. Als laatste ook nog gezorgd dat de omlijning van de data in de extra info gehighlight werd als de passende filter geselecteerd was, zodat de gebruiker meteen kan zien welke filter van toepassing is.
+
+<img src="https://github.com/user-attachments/assets/77ce53e0-86ae-4032-91f5-989eefce20dd" width="500">
+
+Hier ook alweer redelijk wat competenties tegen gekomen, onder andere Oriënteren en begrijpen - vanwege het opzoeken van verbeteringen wat fijner zou zijn voor de gebruiker zoals meer gegevens verschaffen met betrekking tot het filteren en wat ze zoeken, Verder ook weer Verbeelden en conceptualiseren, aangezien we verder zijn gegaan met het maken van ons concept met de gebruiker in gedachten, niet vasthouden aan het vaste ontwerp, maar waar nodig is dingen toevoegen of weglaten om het zo gebruikers vriendelijk te maken, misschien valt dit ook enigszins onder Prototypen en uitwerken. Verder hebben we dan ook weer Samen ontwerpen gezien, waarbij we elkaar om feedback vragen bij nieuwe toepassingen/ontwerpen, en ook samen besluiten of we het ook echt toepassen. En tenslotte noem ik hier ook nog Vakkundig en onderzoekend ontwerpen, aangezien ik voortdurend bezig ben met onderzoeken naar hoe ik het het beste kan oplossen, zelfs al kom ik niet altijd tot de beste oplossing, het is toch een proces van constant leren en verbeteren.
+
+En dan het laatste wat ik deze week heb toegepast is het sorteren. Hier kijk ik naar de value van de select opties in de html, gebaseerd daarop is er een switch gemaakt die voor elke select optie een case maakt. In eerste instantie had ik ook hier een data-set in de song waarbij dus gekeken werd naar de data in deze songs om het sorteren toe te passen, maar er stonden uiteindelijk wel heel veel data-sets in de song div, werden hele grote div's in de inspector. Dus heb ik het gelinkt naar de inner text van de song info die de gebruiker ook kan zien, dit wil ik ook nog gaan doen voor het filteren, zodat ik die data-sets ook weer uit de song div kan halen, met de hoeveelheid songs die we hebben scheelt dat zowel code lengte als het inladen van al deze data uit onze json in deze data-sets. Hieronder de code van het sorteren wat ik net heb uitgelegd:
+
+<img src="https://github.com/user-attachments/assets/3a9fee44-c9c6-4eab-9430-f3a9cf9e4b78" width="800">
+
+# Week 8
+
+Aan het begin van deze week, in de les, nu alles werkte wat betreft het filteren en sorteren gingen we onze json uitbreiden met de spotify api scraper, dit was Manuel zijn afdeling dus hij ging daarmee aan de slag. Waar we al snel achter kwamen echter, was dat met een aanzienlijk grotere hoeveelheid songs in de data base dat het laden van de pagina enorm veel trager was, en dat we te maken kregen met andere foutmeldingen. Een oplossing hiervoor is om meer backend te gaan werken, dus alleen de data van de 20 songs op te halen en die te tonen, dan moest het filteren en sorteren ook via de backend, want dan kan je daar door de data gaan om het vervolgens te filteren en sorteren. Dit zal echter toch minder soepel overkomen voor de gebruiker, want er zijn dan extra knoppen nodig, en je krijgt meer te maken met requests en responses, vooral get, maar ook wel push als je de filters wilt opslaan en dergelijke. Dus daar komt ook herladen van de nieuwe filters bij kijken bijvoorbeeld. Terwijl bij de frontend er direct per klik gesorteerd kan worden op de songs, zonder herladen van pagina's of requests, er word direct gekeken en toegepast. Daarnaast had ik ook al enorm veel tijd zitten in het werkend krijgen van de frontend filteren en sorteren. Dus besloten dat eerst soepeler te krijgen met de backend filter en sorteren als back-up.
+
+Om te beginnen heb ik een lazy-load functie gemaakt, die zorgt dat alleen de cover img geladen worden wanneer ze zichtbaar zijn, en dus niet als ze nog op display none staan, wat zo is wanneer ze op niet zichtbare paginas staan. Dit door de data-src om te zetten in de src wanneer die zichtbaar is. Ik had ook wat gevonden over loading="lazy" als attribuut in de img, maar dat zou dan alleen werken voor moderne browsers, en de meeste hebben dat wel, maar misschien nog niet iedereen. Ik verwacht wel dat onze doelgroep dat zou hebben, maar denk dat dit nu nog een veiligere werkende optie is.
+
+<img src="https://github.com/user-attachments/assets/28ce827b-a69f-4c01-be90-a4661353dc10" width="500">
+
+Dan het volgende wat voor lang laden zorgen en error meldingen in de inspector, en dat was de audio. Hier is redelijk veel tijd in gaan zitten om de beste oplossing te zoeken, met wat niet correcte observaties in het begin. Een paar weken eerder had ik namelijk te maken gehad met het data toevoegen aan onze database json, waaronder dus de previewUrls, die in vergelijking tot de andere data anzienlijk langer duurde en meer moeite had om die toe te voegen. Dus in eerste instantie was mijn idee alleen deze urls toevoegen wanneer er ook echt op de play button gedrukt werd.
+Hierdoor moest ik een nieuwe route maken die echt specifiek de json naar de frontend stuurde, zodat ik met een AJAX aanroeping in die json keek en de url toevoegde. Dat werkte een beetje, maar het koste tijd, en de play buttons leken niet allemaal te werken, of reageerde heel traag, totaal niet gebruiksvriendelijk dus. Maar uiteindelijk, ook na het beter bestuderen van de foutmeldingen in de inspector waren het niet de previewUrls die voor het probleem zorgden. Zo was het dus niet de url waarvan ik eerst dacht dat die in het audio element voor problemen zorgde, maar er waren gewoon teveel audio elementen, aangezien elke song zijn eigen had, vandaar ook de melding dat er webMediaPlayers waren uitgeschakeld omdat er teveel waren. 
+Na lang en frustrerend bezig te zijn geweest, heb ik een algemene audio element aangemaakt in de js en de previewUrls in de play button gezet, op deze manier werd de pagina laad tijd aanzienlijk verkort en was het afspelen van de preview weer soepel.
+
+<img src="https://github.com/user-attachments/assets/a3bb9587-9e3e-4102-a5ac-f7f5915c11ec" width="500">
+
+Dit is een stukje van de audio afspelen js. Het staat in zijn eigen script genaamd play-audio.js
+
+Vervolgens was er ook nog het probleem dat eerst alle songs moesten worden ingeladen voordat de paginatie kon renderen en de songs dus netjes per pagina van 20 songs kon laten zien, ik zorgt dus eerst naar een manier om de paginatie te renderen zonder dat het nodig was om alle tracks in te laden. Zo had ik via de backend al eerder geregeld dat de totalTracks ook werd meegestuurd met de andere data vanuit de json. Deze data lade ik vervolgens in de container van de resultaten, daar kwam dus het totaal aantal tracks te staan die zich in de json bevonden. Dan wou ik zorgen dat de paginatie zich meteen kon renderen gebaseerd op deze data in plaats van te moeten wachten tot alle songs individueel waren ingeladen. 
+Ik ben hier best een tijd mee bezig geweest, en veel moment gehad dat andere code hierdoor brak, dat de paginatie helemaal niet meer werkte, of een moment waar de songs helemaal niet meer zichtbaar werden. Uiteindelijk was het gelukt om de paginatie te renderen gebaseerd op deze data, met een soort delay, omdat ook die data een split second nodig had om in te laden, dus daar moest de paginatie op renderen. Maar de songs waren nergens te bekennen, dus er was alleen paginatie aanwezig. De tijd begon een beetje schaars te worden, en moest nog veel oplossen, waaronder het koppelen met de filters en dergelijke en natuurlijk de songs weer zichtbaar maken.
+Uiteindelijk ben ik toch overgegaan op mijn simpelere back-up idee, en dat was alle songs met display none inladen, aangezien de meeste behalve 20 al display none zouden krijgen. Dus in plaats van alles inladen en dan alles behalve 20 display none geven het omgekeerde doen, en alles display none inladen en dan pas 20 display grid geven. Dit was snel en gemakkelijk, en het verkorte de laadtijd van de pagina aanzienlijk.
+
+<img src="https://github.com/user-attachments/assets/8643ed8e-9b37-4558-afe6-51865cc5c53b" width="300">
+
+<img src="https://github.com/user-attachments/assets/8c231841-0573-4d1c-8670-eebf37a54c07" width="400">
+
+Dat was wat ik voornamelijk heb gedaan om de laadtijd van de pagina gebruiksvriendelijk te houden. Verder had ik daarna dus het filteren voornamelijk geoptimaliseerd wat ik eerder al had uitgelegd, daarbij een beetje onderzoek gedaan, met onder andere een beetje chat om te kijken wat de meest logische manier van filteren was, waar uiteindelijk dus het idee was van minstens 1 filter per categorie moest matchen, en als er 0 filters in een categorie waren geselecteerd, moest die categorie natuurlijk niet meetellen. Zo zou er altijd een match zijn tussen de voorkeuren van de gebruiker, dat een genre en moeilijkheid tenminste met 1 van de bijvoorbeeld 3 instrumenten matcht.
+
+<img src="https://github.com/user-attachments/assets/e30bd005-8ec7-4654-ba1a-11a4bedf2f97" width="800">
+
+Daarna heb ik een kijkje genomen naar het koppelen van de 3 filter pagina's die vooraf komen aan de resultaten pagina. Daar hebben Marieke en Luka ook al een tijdje naar gekeken, maar nog geen succes, kon zijn doordat ik natuurlijk de filter en sorteer pagina had gemaakt en een duidelijk beeld had van hoe dat in elkaar zat. Ik ben naar localStorage gaan kijken, de andere ideeen waren sessionStorage, en de keuzes die per pagina op te slaan in de database via een form, en dat dan weer op te halen, maar dan zit je allemaal met de backend. localStorage ging erg soepel, moest de html wel weer een beetje aanpassen, geen forms meer bijvoorbeeld. Hieronder de code die aan de eerste drie pagina's is gekoppeld, waar de categorie en value van de filters word opgehaald en deze opslaat in drie strings die dan in de localStorage staan:
+
+<img src="https://github.com/user-attachments/assets/ec05afbb-672f-40df-b7de-6609a2ff8784" width="700">
+
+Daarna moesten deze opgeslagen filters natuurlijk opgehaald worden op de resultaat pagina, daarbij roepen we de data op uit de localStorage, en zetten we het om in een bruikbaar js object. En controleren we of het matcht en maken dan de checkbox.checked true.
+
+<img src="https://github.com/user-attachments/assets/13df45f7-38ba-4419-bacf-68367c39c78c" width="700">
+
+Dit werkte netjes, alleen waren er nog wat problemen, en dat was dat als je op de resultaat pagina filters aanpasten, en je de pagina herladen dat die aanpassingen weer weg waren, en dat de filters opgeslagen in localStorage weer toegepast waren, dus moest een manier vinden dat bij elke verandering van een filter de storage ook aangepast moest worden. Door een functie te maken die de storage update, haalt eerst alle checkboxen en value en dergelijk op, en slaat de actuele status op in de localStorage wanneer deze functie word aangeroepen. Dus dan was het alleen nog deze functie plaatsen bij de dingen die verandering in filters brengen.
+
+<img src="https://github.com/user-attachments/assets/4a58a1ca-98d2-43c4-b404-23affa52cead" width="800">
+
+Als laatst ook nog gezorgd dat als je van de home pagina begint met de zoektocht en dus weer door de drie filter pagina's gaat, dat de localStorage word leeg gehaald, niet echt leeg misschien, maar dat de strings met filters worden leeg gehaald. Want het zorgde voor rare dingen als je door die drie pagina's ging en je vervolgen bij een categorie niets had geselecteerd, maar bij de resultaten nog wel je vorige selectie ziet staan.
+
+
+# CMD Competenties
+
+### Oriënteren en begrijpen
+
+
+### Verbeelden en conceptualiseren
+
+
+### Prototypen en uitwerken
+
+
+### Evalueren
+
+
+### Samen ontwerpen
+
+
+### Georganiseerd en professioneel ontwerpen
+
+
+### Persoonlijk en geëngageerd ontwerpen
+
+
+### Vakkundig en onderzoekend ontwerpen
