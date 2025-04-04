@@ -135,7 +135,9 @@ Om te beginnen heb ik een lazy-load functie gemaakt, die zorgt dat alleen de cov
 <img src="https://github.com/user-attachments/assets/28ce827b-a69f-4c01-be90-a4661353dc10" width="500">
 
 Dan het volgende wat voor lang laden zorgen en error meldingen in de inspector, en dat was de audio. Hier is redelijk veel tijd in gaan zitten om de beste oplossing te zoeken, met wat niet correcte observaties in het begin. Een paar weken eerder had ik namelijk te maken gehad met het data toevoegen aan onze database json, waaronder dus de previewUrls, die in vergelijking tot de andere data anzienlijk langer duurde en meer moeite had om die toe te voegen. Dus in eerste instantie was mijn idee alleen deze urls toevoegen wanneer er ook echt op de play button gedrukt werd.
+
 Hierdoor moest ik een nieuwe route maken die echt specifiek de json naar de frontend stuurde, zodat ik met een AJAX aanroeping in die json keek en de url toevoegde. Dat werkte een beetje, maar het koste tijd, en de play buttons leken niet allemaal te werken, of reageerde heel traag, totaal niet gebruiksvriendelijk dus. Maar uiteindelijk, ook na het beter bestuderen van de foutmeldingen in de inspector waren het niet de previewUrls die voor het probleem zorgden. Zo was het dus niet de url waarvan ik eerst dacht dat die in het audio element voor problemen zorgde, maar er waren gewoon teveel audio elementen, aangezien elke song zijn eigen had, vandaar ook de melding dat er webMediaPlayers waren uitgeschakeld omdat er teveel waren. 
+
 Na lang en frustrerend bezig te zijn geweest, heb ik een algemene audio element aangemaakt in de js en de previewUrls in de play button gezet, op deze manier werd de pagina laad tijd aanzienlijk verkort en was het afspelen van de preview weer soepel.
 
 <img src="https://github.com/user-attachments/assets/a3bb9587-9e3e-4102-a5ac-f7f5915c11ec" width="500">
@@ -143,7 +145,9 @@ Na lang en frustrerend bezig te zijn geweest, heb ik een algemene audio element 
 Dit is een stukje van de audio afspelen js. Het staat in zijn eigen script genaamd play-audio.js
 
 Vervolgens was er ook nog het probleem dat eerst alle songs moesten worden ingeladen voordat de paginatie kon renderen en de songs dus netjes per pagina van 20 songs kon laten zien, ik zorgt dus eerst naar een manier om de paginatie te renderen zonder dat het nodig was om alle tracks in te laden. Zo had ik via de backend al eerder geregeld dat de totalTracks ook werd meegestuurd met de andere data vanuit de json. Deze data lade ik vervolgens in de container van de resultaten, daar kwam dus het totaal aantal tracks te staan die zich in de json bevonden. Dan wou ik zorgen dat de paginatie zich meteen kon renderen gebaseerd op deze data in plaats van te moeten wachten tot alle songs individueel waren ingeladen. 
+
 Ik ben hier best een tijd mee bezig geweest, en veel moment gehad dat andere code hierdoor brak, dat de paginatie helemaal niet meer werkte, of een moment waar de songs helemaal niet meer zichtbaar werden. Uiteindelijk was het gelukt om de paginatie te renderen gebaseerd op deze data, met een soort delay, omdat ook die data een split second nodig had om in te laden, dus daar moest de paginatie op renderen. Maar de songs waren nergens te bekennen, dus er was alleen paginatie aanwezig. De tijd begon een beetje schaars te worden, en moest nog veel oplossen, waaronder het koppelen met de filters en dergelijke en natuurlijk de songs weer zichtbaar maken.
+
 Uiteindelijk ben ik toch overgegaan op mijn simpelere back-up idee, en dat was alle songs met display none inladen, aangezien de meeste behalve 20 al display none zouden krijgen. Dus in plaats van alles inladen en dan alles behalve 20 display none geven het omgekeerde doen, en alles display none inladen en dan pas 20 display grid geven. Dit was snel en gemakkelijk, en het verkorte de laadtijd van de pagina aanzienlijk.
 
 <img src="https://github.com/user-attachments/assets/8643ed8e-9b37-4558-afe6-51865cc5c53b" width="300">
@@ -168,10 +172,21 @@ Dit werkte netjes, alleen waren er nog wat problemen, en dat was dat als je op d
 
 Als laatst ook nog gezorgd dat als je van de home pagina begint met de zoektocht en dus weer door de drie filter pagina's gaat, dat de localStorage word leeg gehaald, niet echt leeg misschien, maar dat de strings met filters worden leeg gehaald. Want het zorgde voor rare dingen als je door die drie pagina's ging en je vervolgen bij een categorie niets had geselecteerd, maar bij de resultaten nog wel je vorige selectie ziet staan.
 
+Verder ben ik nog wat code gaan optimaliseren en proberen zoveel mogelijke code die dubbel is weg te halen. Zo werd het filteren nog gedaan gebaseerd op de data-sets in de song div, maar dat word nu gedaan op de span text content van de extra song info, dit is namelijk toch al aanwezig, op deze manier kan ik die data-sets weghalen, zelfs al zijn het maar drie, waaronder 1 een array van instrumenten, het verschil is wel te zien als deze data-sets verdwijnen van de nu 3000+ songs die we nu hebben. Het schoont de DOM ook een beetje op.
+
+Ook een wat logischere benaming gegeven voor enkele pagina's. Heb dus nog redelijk wat dubbele css weg kunnen halen, en de selectoren wat korter kunnen maken op veel plekken zonder invloed op de opmaak. In de JavaScript heb ik hier en daar ook nog functies kunnen samenvoegen. Een goed voorbeeld al zeg ik het zelf is de aanpassing van de renderPaginatie functie. Deze functie bouwde de paginatie onderaan de pagina volledig op, Dus voegde veel buttons toe en haalde zo ook weer weg, dus veel DOM manipulatie. De pagina buttons blijft altijd een onbekend aantal, gebaseerd op het aantal songs die er zijn, maar de grootste buttons zijn de previousBtn en NextBtn, Aangezien hier ook een svg in zit met een path. Dus heb deze twee nu gewoon direct in de html in de results.ejs gezet, en dan hoef ik alleen nog de pagina's ertussen te renderen.
+
+<img src="https://github.com/user-attachments/assets/3ec51009-6ab8-4bde-b289-9f9d88e1f733" width="700">
+
+Hierboven is te zien hoeveel elementen er aangemaakt werden en in elkaar gezet werden, dat voelde toch erg overdreven, dus heb ik het aan weten te passen naar de code die hieronder te zien is, wat er meteen al een stuk schoner uit ziet. De buttons die nu vast in de html staan worden nu gewoon onzichtbaar gemaakt met display none wanneer ze niet nodig zijn.
+
+<img src="https://github.com/user-attachments/assets/f57c5218-8962-4ac2-813a-a2ade0701dc2" width="700">
+
+Ik denk dat ik nog enorm lang kan doorgaan met het verbeteren van code, weghalen wat overbodig is, en optimaliseren van functies en ga zo maar door, maar we zijn nu toch echt aan het einde gekomen van dit project, en heb zeker geen spijt dat ik voor tech ben gegaan, was erg leuk, en het is ook erg snel gegaan. Snel door naar de volgende codeer uitdaging dan maar weer :)
 
 # CMD Competenties
 
-Ik heb in principe door het verslag van de afgelopen weken de competenties ook al genoemd, maar hier ook nog per competentie vernoemd waar ze van toepassing zijn geweest.
+Ik heb in principe door het verslag van de afgelopen weken de competenties ook al benoemd, maar hier ook nog wat uitgebreider en in meer detail.
 
 ## Oriënteren en begrijpen
 
