@@ -171,25 +171,48 @@ Als laatst ook nog gezorgd dat als je van de home pagina begint met de zoektocht
 
 # CMD Competenties
 
-### Oriënteren en begrijpen
+Ik heb in principe door het verslag van de afgelopen weken de competenties ook al genoemd, maar hier ook nog per competentie vernoemd waar ze van toepassing zijn geweest.
 
+## Oriënteren en begrijpen
 
-### Verbeelden en conceptualiseren
+Dat was natuurlijk erg belangrijk voornamelijk in het begin, maar je hield het natuurlijk wel bij door de weken heen. We zijn door een heel ontwerp proces gelopen als team, waarbij we ook veranderingen hebben moeten maken in ons ontwerp gebaseerd op andere inzichten die we door het proces heen kregen. Zo hebben we aan het begin als eerste onderzoek gedaan naar welke stijl paste bij ons idee en doelgroep, waar ons eerste ontwerp bijvoorbeeld niet helemaal bij pasten, maar wat uiteindelijk wel tot een mooi ontwerp heeft geleid.
 
+Je komt hier door de weken dan wel bij terug op momenten dat je tegen een probleem in het ontwerp aanloopt, bijvoorbeeld missende informatie over de songs, daar onderzoek naar doen en dat dan toch op een mooie manier weergeven.
 
-### Prototypen en uitwerken
+## Verbeelden en conceptualiseren
 
+Dit is iets waar we als team eigenlijk de hele tijd wel mee bezig zijn geweest, hebben van begin (het ontwerp maken en verbeelden) tot aan het einde waar nog bezig zijn geweest met het verbeteren van on concept, van wat kan er nog toegevoegd worden om de ervaringen van de gebruiker optimaal te maken. Ook hier komt weer genoeg informatie verschaffen kijken, waar ik me mee bezig heb gehouden voor een tijdje. Maar ook leuke toevoegingen zoals een randomizer, die een random song uit de lijst met favorieten van de gebruiker haalt, mocht de gebruiker niet kunnen kiezen uit de opgeslagen songs.
 
-### Evalueren
+## Prototypen en uitwerken
 
+Dit is natuurlijk ook erg belangrijk en aanwezig geweest over de afgelopen weken. We hebben natuurlijk een bijna compleet werkend product gemaakt gebaseerd op ons ontwerp. Er werd vanaf het begin wel vaak gezegd dat we geen prototype gingen maken, maar een echt werkend product. Maar ook al is het een werkend product geworden, het blijft toch een beetje de eerste versie, een soort prototype zou ik zeggen. En hier hebben we natuurlijk erg veel tijd in zitten, voor zowel frontend als backend, om het helemaal werkend te krijgen zodat de gebruiker precies weet wat het is en waarvoor het gebruikt kan worden.
 
-### Samen ontwerpen
+Hierbij heb ik veel proberen te kijken naar het optimaliseren van code, dus overbodige code weg halen, nette en goed manieren van code schrijven, proberen code samen te voegen waar kan, en bekende best-practices toe te passen om een soepele ervaring te creëren. Ik heb nog steeds genoeg punten waar ik verbetering kan inbrengen, bijvoorbeeld de keuze tussen het frontend of backend filteren en sorteren. We hebben nu frontend filteren en sorteren, maar met teveel data kan dat toch wat zwaar worden met een hele hoop code. Het is dat ik dan genoeg te doen had in de frontend, maar ook omdat ik er al goed veel tijd in had zitten. Zelf denk ik de volgende keer ook meer naar het backend filteren en sorteren ga kijken, omdat dat voor een grote hoeveelheid bestanden toch optimaler en professioneler werkt.
 
+## Evalueren
 
-### Georganiseerd en professioneel ontwerpen
+Ik heb erg veel zelf evaluatie gehad dit project, dus zelf terug kijken op de dingen die ik heb gemaakt, maar ook feedback vragen bij teamgenoten, of zelfs klasgenoten. Maar waar ik de kans kreeg ook bij mensen om me heen die redelijk in de doelgroep paste. Op deze manier heb ik meer duidelijkheid gekregen of mijn ideeën goed zouden werken en ook echt wat toevoegt aan ons concept en prototype.
 
+Bijvoorbeeld van het inbrengen van ideeën tussendoor, zoals dus de uitbreiding van de song informatie en de tool die helpt met een keuze maken van een song uit de favoriete, hier was het altijd eerst evalueren in hoe verre dit wat zou toevoegen door te kijken wat het voor de doelgroep zou doen, en dus ook wat het team ervan dacht.
 
-### Persoonlijk en geëngageerd ontwerpen
+## Samen ontwerpen
 
+Dit is een erg belangrijke geweest dit project, en ben ook erg tevreden over hoe het binnen ons team gegaan is, zo hebben we elkaar goed scherp gehouden en eerlijk commentaar gegeven op elkaars werk. Ook het feedback vragen en geven voelde goed aan, elkaars ideeën goed doornemen en tot de juiste conclusies, eind concept en prototype komen ging allemaal erg soepel. Het was een goed geoliede machine, heb ook zeker in teams gezeten waar dat een heel stuk minder het geval was. Zo waren we ook veel zelfstandig bezig, maar het kwam allemaal erg goed samen als 1 geheel. En zo hebben we ook allemaal goed bijgedragen met onze delen. 
 
-### Vakkundig en onderzoekend ontwerpen
+## Georganiseerd en professioneel ontwerpen
+
+Ook iets waar we veel mee te maken hebben gehad, en ook zeker goed ging, zo hadden we elke les duidelijke doelen opgezet die we elk bij de volgende les of week gedaan hadden en konden laten zien aan elkaar om vervolgens daar weer verder op te bouwen. Zo waren er dus geen onduidelijkheden van wat er gedaan moest worden en liepen we niet vast. Ook als er momenten waren dat iemand even wat minder te doen had of klaar was met wat diegene moest doen, dat er hulp aangeboden werd bij anderen, of dat er gevraagd werd naar dingen die nog gedaan of overgenomen konden worden. Op deze manier was er altijd wel wat te doen, en werd er dus op en georganiseerde en professionele manier ontworpen en gewerkt. Ook worden er op deze manier goed prioriteiten gesteld, want soms kan het ene niet doorgaan voordat het andere af is, bijvoorbeeld wanneer de backend data aar de frontend moest sturen, maar de basis waar dat heen moest nog niet opgezet was.
+
+## Persoonlijk en geëngageerd ontwerpen
+
+Ik probeer veel van mijn keuzes op een zo logisch mogelijke manier te nemen, daarbij kijken naar wat voor een effect de keuze heeft op de werking van ons product en de invloeden die het product dan weer heeft op de wereld eromheen. Ik heb onder andere altijd in mijn achterhoofd zitten om dingen zoals code zo efficiënt mogelijk te schrijven, maar daarbij ook rekening proberen te houden dat het te begrijpen blijft ook voor anderen en niet alleen voor mij. Ik heb het voortdurend over code optimaliseren, dat kun je aan mijn team vragen. Dus het over code heen gaan, controleren of er overbodige dingen tussen staan of dat er dingen samen gevoegd kunnen worden.
+
+Ik probeer ook altijd rekening te houden met wat de gebruiker er van zal vinden, en wat het beste voor hun werkt, zo heb ik bijvoorbeeld onder andere onderzoek gedaan naar hoe het beste te filteren is dat het de meest relevante informatie toont voor onze gebruiker. Maar ook hoe ons ontwerp en uitstraling zou overkomen op onze gebruiker, zo hebben we eerder in het proces al veranderingen toegepast, omdat het een te zakelijke feel kreeg.
+
+## Vakkundig en onderzoekend ontwerpen
+
+Ik zal op dit vakgebied altijd nieuwsgierig blijven, en ook zeker leergierig, ik kan makkelijk veel tijd in coderen steken, maar ook de andere dingen die daarbij komen kijken, hoe frustrerend en hersens-krakend het soms ook kan zijn. Zo blijf ik verbeteren om betere producten op te leveren.
+
+Ik ben ook tegen veel problemen aangelopen dit proces, zowel ontwerp problemen als codeer problemen, naast het vragen aan teamgenoten en docenten gaat er erg veel onderzoek in zitten online. Natuurlijk hebben we tegenwoordig goede AI tools tot onze beschikking, maar ook daar moet je wel een beetje weten hoe je ermee om moet gaan en het op een professionele manier mee moet omgaan. Maar daarnaast kan je nog steeds veel leren met een goede web search. Onder andere is het onderzoek doen naar inspiratie en ideeen voor het concept en prototype natuurlijk erg belangrijk, daar geeft AI een stuk minder goed beeld bij.
+
+Alles bij elkaar probeer ik zo professioneel te werk te gaan, maar weet ook dat ik nog een hoop te leren heb, zowel op dit vakgebied als erbuiten, en zal daar ook altijd voor open staan, zodat ik uiteindelijk helemaal kan leveren wat opdrachtgevers van mij verwachten.
