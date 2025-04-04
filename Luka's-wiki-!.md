@@ -48,5 +48,32 @@ In week 4 ben ik aan de slag gegaan met mijn taken binnen de backend. Hier komt 
 Ik heb nu ervan gemaakt dat hij eerst zoekt naar een matchende username. Dan neemt hij die username gebruikt hij de compare functie van bcrypt. Ik had aan ivo gevraagd naar manieren om een encrypted paswoord terug te vinden en deze kaartte hij aan, vandaar dat ik hem heb gebruikt. als het passwoord matched met de username dan gaat hij door met inloggen en creeerd hij een session. Sessions waren iets waar ik iets voor heb gewerkt op de lessen, want mensen uit andere teams die ik kende waren hier al mee bezig waardoor ik ook geinspireerd was. Via de slides kon ik al de basis vinden voor de sessions.
 Naast dat moest ik ook denken aan hoe je de session kan beeindigen, met snel onderzoek kwam ik erachter dat dat via de destroy functie kan (https://stackoverflow.com/questions/5573256/how-to-end-a-session-in-expressjs). Deze week was dus veel onderzoeken naar nieuwe libraries en deze ook goed laten functioneren.
 
+# week 5
+In week 5 ben ik begonnen aan een functionaliteit om je account gegevens te updaten. via de account pagina heb je dan een form waar je je gebruikersnaam & email en wachtwoord kan veranderen. Het updaten van gegevens gaat heel makkelijk met mongodb, je hoeft alleen maar updateone te gebruiken en dan wat je wilt veranderen. Ik kwam echter wel in een andere complicatie terecht, namelijk dat gehasde wachtwoorden niet helemaal meewerkten met ons plan. Het eerste idee was om zo een soort scherm te maken 
+![image](https://github.com/user-attachments/assets/cf3e51eb-aa54-4e86-b7f3-a796620e3ff5)
+maar de manier hoe we het wachtwoord daar displayen is niet mogelijk. Want omdat ze gehashed zijn kan je je originele wachtwoord niet meer zien. Vandaar ben ik hier wat veranderen gaan doorvoeren ten opzichte van het originele scherm. Ik heb de de form gesplit in 2, username en email en de andere form alleen het wachtwoord. Dit komt omdat ik in de input van het wachtwoord geen value zet maar een placeholder. Maar daardoor kunnen ze dus niet meer in dezelfde form, want dan ben je altijd geforceerd om je wachtwoord te veranderen omdat er niks in die input staat. Nu ziet het er dus iets anders uit dan het eerste idee, maar dat komt omdat we nog niet de kennis hadden wat precies mogelijk is en de security niet in gevaar brengt.
+
+# week 6
+In week 6 ben ik aan de slag gegaan met nodemailer. Ik weet niet of Nodemailer een oude library is, maar hij werkte in de eerste instantie totaal niet lekker samen met moderne emails. Ik gebruikte eerst gmail, en daar kreeg ik constant een error met " username and password not accepted ". Ik moest hiervoor veel onderzoek doen want ai kwam er ook niet uit. Wat bleek: email providers zoals google en microsoft staan het niet meer toe dat apps zomaar je wachtwoord en username van je email gebruiken. Dus ik moest een app wachtwoord gebruiken. Een app wachtwoord is meestal een wachtwoord wat er ongeveer zo uit ziet: xxxx xxxx xxxx. Dit zorgde voor nog een grote complicatie. env bestanden kunnen spaties niet zo goed aan. Dus ik had een app wachtwoord gebruikt, maar hij accepteerde het nog steeds niet, ik was echt in verwarring want de ai mag natuurlijk niet door mn wachtwoorden bestand lezen dus die wist ook geen raad. Uiteindelijk kreeg ik willeukerig midden op de dag een ingeving dat het aan de spaties kon liggen. In de env stond toen het wachtwoord in aanhalingstekens en het werkte! een grote opluchting. Toen nodemailer eenmaal mails kon versturen was de rest te doen. Ik kon mijn kennis van het updaten van accounts wat ik vorige week maakte goed gebruiken om het wachtwoord te updaten. Ik heb de mail ook in de mailtemplate met html nog wat vormgegeven, zodat er ook een plaatje bij komt 
+![image](https://github.com/user-attachments/assets/32f74908-e5c2-4c97-b129-ed525211c9ec)
+
+# week 7
+Week 7 waren vooral fixes die in mijn functionaliteiten van week 5 6 aan bod kwamen. Ik heb bijvoorbeeld vergeten rekening te houden met error messages laten zien als je bijvoorbeeld met verkeerde gegevens inlogged, of geen geldig account aanmaakt. 
+![image](https://github.com/user-attachments/assets/4d157f6b-ba22-4c85-b0af-fe73ec4bbf2b)
+ deze week heb ik dat toegevoegd door een error message in de ejs te zetten die iets laat zien als je een error meegeeft. Zo weet de gebruiker altijd wat er gebeurt
+
+# week 8 
+Hier begon ik aan de vrienden functionlaliteit. Het grootste probleem was hier dat bij de pagina waar je je vrienden kan toevoegen list.js me behoorlijk in de weg zat. Ik had deze code geschreven om ervoor te zorgen dat als er niks in de input staan alle users niet zichtbaar zijn, maar dit werkte niet handig met listjs. In de les ging ik opzoek naar oplossingen maar ik kwam niet heel veel verder ermee. Ik liet het daarom voor nu liggen met de acceptatie dat de ux iets minder is.
+![image](https://github.com/user-attachments/assets/8fa27cda-a74b-468a-bad2-cbca4f18bc95)
+ Daarna ging ik nadenken wat je met een vriend kan doen als je hem hebt toegevoegd. Ik kwam toen op het idee om account paginas te maken voor vrienden. Dit heb ik gedaan door een link te maken met de username van de vriend in de param, en deze te zoeken in de database. 
+![image](https://github.com/user-attachments/assets/7368ac08-0803-47a6-bd51-e0d18bc2fd88)
+Ik heb hierbij ook de code gekopieerd die de favorieten laat zien, en deze een beetje getweaked in de ejs zodat hij in plaats van jouw favorieten de favorieten van de desbetreffende vriend laat zien. Zo heeft het vrienden systeem ook echt een goede waarde voor onze app.
+
+# week 9
+De laatste week van het project al.. In deze week ging ik vooral aan de slag met last minute fixes om alles mooi te krijgen. Ik zette de vrienden pagina in de navigatie als je bent ingelogd, ik zorgde ervoor dat er nu een validator zit die controleerd of jouw email wel echt een email is, en ik fixde nog kleine dingetjes. Verder ben ik bezig geweest met de promovideo van myjam.
+
+
+
+
 
 
