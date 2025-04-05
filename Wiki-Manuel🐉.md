@@ -97,15 +97,15 @@ Dit is de Client Credential Flow en deze flow hadden wij nodig voor onze website
 <img width="1412" alt="Client Credential Flow" src="https://github.com/user-attachments/assets/7c313d40-5b07-4abe-a326-c0760f42a0e9" />
 Wel had ik eigenlijk niet genoeg info aan wat er in de documentation van Spotify stond, ik vond dit allemaal nogal vaag en dit ging er voor mijn gevoel van uit dat je al veel vaker met API's had gewerkt. Wel hebben ze een voorbeeld repo online staan met de code voor een standaard Nodejs project wat ik dus perfect kon gebruiken.
 
-<img width="1417" alt="image" src="https://github.com/user-attachments/assets/f355ee6b-cb27-4cc8-970f-4beee24f65fb" />
-Wel werkte dit niet gelijk helemaal dus met wat hulp van Copilot is dat van mij net wat anders geworden en werkt dat perfect.
+<img width="1417" alt="image" src="https://github.com/user-attachments/assets/f355ee6b-cb27-4cc8-970f-4beee24f65fb" /> 
+Wel werkte dit niet gelijk helemaal dus met wat hulp van Copilot is dat van mij net wat anders geworden en werkt dat perfect. \
 
 <img width="542" alt="image" src="https://github.com/user-attachments/assets/14a239ec-99cd-4518-882c-f6e8e3487405" />
 Nu kunnen we op onze site info van een liedje in JSON formaat aanvragen als we /track/:id gebruiken in onze url.
 
 Daarna ben ik bezig geweest met een Spotify scraper, dit hebben we nodig om onze database te vullen met muziek vanuit Spotify en daarbij dan onze eigen gegevens toe te voegen. We wilden graag toevoegen welke instrumenten er in het nummer zaten en hoe moeilijk deze waren. We hebben lang gezocht naar een database / api maar konden hiervoor niks vinden dus hebben we besloten om dit random te laten genereren. Ik heb hiervoor een apart project gemaakt waarvan dit de repo is: https://github.com/Manueldh/spotify-scraper
-Hierbij had ik weer dezelfde code voor de Spotify Api gebruikt als bij het MyJam project en heb ik deze uitgebreid zodat het 50 liedjes uit een zelf opgegeven genre kan opvragen. Ook dit was niet makkelijk met de documentation van Spotify aangezien zij alles uitleggen met cURL en ik weet niet hoe ik vertaal naar Nodejs.
-<img width="584" alt="image" src="https://github.com/user-attachments/assets/f369f76f-9729-41a0-afc8-da77bae5952d" />
+Hierbij had ik weer dezelfde code voor de Spotify Api gebruikt als bij het MyJam project en heb ik deze uitgebreid zodat het 50 liedjes uit een zelf opgegeven genre kan opvragen. Ook dit was niet makkelijk met de documentation van Spotify aangezien zij alles uitleggen met cURL en ik weet niet hoe ik vertaal naar Nodejs. \
+<img width="584" alt="image" src="https://github.com/user-attachments/assets/f369f76f-9729-41a0-afc8-da77bae5952d" /> \
 Met wat hulp van het internet en CoPilot was het uiteindelijk best te doen aangezien je gewoon aan de Spotify Api kan vragen om tracks op te zoeken in een bepaalde genre. Het was niet mogelijk om 50 random nummers op te zoeken dus kwam ik een forum tegen die als tip gaf om 50 nummers in een bepaalde genre op te zoeken. 
 `const data = await spotifyApi.searchTracks(`genre:${genre}`, { limit: 50, offset: offset });`
 Nu kon ik handmatig de genre veranderen nadat ik het script had gerund om 50 verschillende nummers op te slaan. Nu was het nog een kwestie van dit opslaan in een database collection en ook ervoor zorgen dat er geen duplicates in konden komen. Met MongoDB is dit best makkelijk aangezien je makkelijk door de database kan zoeken naar id's en als die dan overeenkomen weet je dat je een duplicate hebt.
@@ -120,11 +120,11 @@ Ik kom op het moment wel tegen allemaal verschillende problemen aan. Ik heb nu e
 Dan heb ik gekeken of de gebruiker is ingelogd met Javascript en Express Sessions en als de gebruiker is ingelogd dan wordt er een POST Request gemaakt naar de backend voor de functie om iets op te slaan in de favorieten.
 
 Op het moment lukt dat allemaal en kan de gebruiker ook iets toevoegen als ze ingelogd zijn, alleen op het moment voegt het nog iets undefineds toe ipv de spotify-id. 
-<img width="588" alt="image" src="https://github.com/user-attachments/assets/0269194a-425e-491b-bd7f-40d24e209532" />
+<img width="588" alt="image" src="https://github.com/user-attachments/assets/0269194a-425e-491b-bd7f-40d24e209532" /> \
 Ik weet nog niet hoezo dit gebeurd dus dit ben ik op het moment aan het uitzoeken.
 
 Ook crasht de server bij mij op het moment dat ik wil inloggen met een account en ik heb geen idee hoezo dit gebeurd.
-<img width="810" alt="image" src="https://github.com/user-attachments/assets/ce84d518-43ed-42a8-988c-b33e2fac12a8" />
+<img width="810" alt="image" src="https://github.com/user-attachments/assets/ce84d518-43ed-42a8-988c-b33e2fac12a8" /> \
 Eigenlijk wil ik mergen maar dan niet in de main maar in mijn branch alleen weet ik niet hoe dit moet dus dit zal ik bij het feedback gesprek vragen. 
 
 En als laatste heb ik nog het probleem dat als ik een 2e favoriet wil opslaan dat ik dan een foutmelding krijg. Ik denk zelf dat dit te maken heeft met dat er op het moment iets undefined wordt toegevoegd aan de array en dit niet 2 keer kan dus ik wil dat als eerst oplossen.
