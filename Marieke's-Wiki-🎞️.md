@@ -70,9 +70,6 @@ Er zijn nog redelijk een paar dingen waar ik me op moet gaan focussen en dat zij
 
 De eerste twee punten zijn dingen waar ik geen beeld bij heb hoe ik dit moet doen. Maar ik ga dit onderzoeken.
 
-## Competenties
-Komt nog...
-
 Feedback-vraag: Ik snap niet hoe ik checkbox keuzes moet opslaan. Onderzoek naar js met sessionstorage, snap er helemaal niks van.
 
 Eigen uitdaging: Stappen maken in javascript. Überhaupt iets proberen op te slaan in session storage.
@@ -131,9 +128,6 @@ Andere dingen die ik heb gedaan:
 Op de planning:
 * Favorieten pagina als je niet bent ingelogd
 * Randomize verder afmaken
-
-## Competenties
-komt nog...
 
 # Week 8
 
