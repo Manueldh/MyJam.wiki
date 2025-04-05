@@ -81,9 +81,9 @@ Als laatste hebben we ook afspraken gemaakt in ons team, zo hebben we een aantal
 In week 4 ben ik zelf vooral bezig geweest met de api van Spotify laten werken. Ik liep hier tegen veel problemen aan omdat er nergens echt duidelijk stond hoe het nou moest.
 ![image](https://github.com/user-attachments/assets/daf8a036-a98d-41e3-9139-d60fe152170b)
 Dit is wat in de documentatie van Spotify zelf staat alleen hier kon ik niet veel van maken aangezien er niet echt werd beschreven hoe het nou precies moest maar meer de stappen die je moet volgen. Ik heb ook verschillende Youtube videos gekeken naar mensen die het deden maar kon niet echt een goede video vinden over hoe het nou echt werkte en moest op de manier die ik wilde.
-Ik had vooral grote problemen met een temporary authentication key maar op het moment dat ik het schrijf werkt het nu wel, alleen nog niet op de manier die we willen. Op het moment moet de gebruiker zelf met Spotify inloggen om data te kunnen zien, maar we willen dat de gebruiker gewoon kan 'browsen' door muziek zonder zelf een Spotify account te moeten hebben. 
+Ik had vooral grote problemen met een temporary authentication key maar op het moment dat ik het schrijf werkt het nu wel, alleen nog niet op de manier die we willen. Op het moment moet de gebruiker zelf met Spotify inloggen om data te kunnen zien, maar we willen dat de gebruiker gewoon kan 'browsen' door muziek zonder zelf een Spotify account te moeten hebben.\
 ![image](https://github.com/user-attachments/assets/cff93867-3abb-4f35-9e19-8c5d90418390)
-Dit is de code die ik nu heb en daarmee krijg ik als ik inlog met mijn Spotify account een access token:\
+Dit is de code die ik nu heb en daarmee krijg ik als ik inlog met mijn Spotify account een access token:
 <img width="1177" alt="image" src="https://github.com/user-attachments/assets/cd8ce906-0cf1-48c4-bd67-bf81dbf1dc6d" />
 
 
