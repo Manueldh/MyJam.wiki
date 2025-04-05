@@ -38,14 +38,14 @@ De volledige readme is te vinden op: https://github.com/Manueldh/spotify-scraper
 
 
 # 5️⃣ Samen ontwerpen
-## Feedback op teamrol && Hulp vragen
+## Feedback op teamrol & Hulp vragen
 De eerste 2/3 weken had eigenlijk iedereen wel nog problemen met Github en het mergen en ook ik, we hebben hier toen vaak samen mee gezeten en vaak feedback aan elkaar gevraagd hoe we dit moesten doen. Toen ik voor de eerste keer ging mergen heb ik ook aan Luka gevraagd of we even in een online meeting konden bellen zodat hij kon meekijken aangezien hij het al eerder had gedaan. We kwamen hier ook achter een terugkerend 'probleem'. Github gaf namelijk wel vaker aan dat er conflicten waren op plekken waar er eigenlijk niets aan de hand was.
-![Screenshot 2025-03-11 at 13 15 45](https://github.com/user-attachments/assets/858493bb-2778-4131-8fb3-31bf5f4ff054)
+![Screenshot 2025-03-11 at 13 15 45](https://github.com/user-attachments/assets/858493bb-2778-4131-8fb3-31bf5f4ff054) \
 Doordat we dit samen deden kwamen we er sneller achter en konden we dit ook delen met ons team.
 Zo hebben we eigenlijk allemaal het gehele project feedback aan elkaar gevraagd en persoonlijk heb ik zelf veel gespard met Luka, Luka deed ook de backend dus we konden hierbij elkaar regelmatig helpen. 
 
-Uiteraard heb ik in de les en tijdens feedback sessies ook hulp gevraagd aan de docenten, persoonlijk probeer ik altijd zelf het eerst op te lossen voordat ik echt de hulp ga vragen maar als het echt niet lukte of het duurde te lang vroeg ik hulp aan docenten. Zo had ik best veel moeite met het maken van de favorieten functie en na een feedback gesprek kwam ik eigenlijk tot de realisatie dat het favorieten opslaan anders moest, Sonja zei dat ik de button beter in een form kon zetten en dan een post request kon maken zodat ik dit niet moeilijk hoef te doen met een eigen fetch request via javascript. Ik heb dit gedaan en toen werkte het eigenlijk vrijwel gelijk met een stuk minder code. Wel had ik nog een probleem dat na de actie van het opslaan de pagina maar bleef laden en het uiteindelijk een foutmelding gaf en met hulp van CoPilot kwam ik erachter dat dat kwam omdat ik geen response terugstuur. 
-![image](https://github.com/user-attachments/assets/c75b747b-a961-457f-b470-368a7751ed80)
+Uiteraard heb ik in de les en tijdens feedback sessies ook hulp gevraagd aan de docenten, persoonlijk probeer ik altijd zelf het eerst op te lossen voordat ik echt de hulp ga vragen maar als het echt niet lukte of het duurde te lang vroeg ik hulp aan docenten. Zo had ik best veel moeite met het maken van de favorieten functie en na een feedback gesprek kwam ik eigenlijk tot de realisatie dat het favorieten opslaan anders moest, Sonja zei dat ik de button beter in een form kon zetten en dan een post request kon maken zodat ik dit niet moeilijk hoef te doen met een eigen fetch request via javascript. Ik heb dit gedaan en toen werkte het eigenlijk vrijwel gelijk met een stuk minder code. Wel had ik nog een probleem dat na de actie van het opslaan de pagina maar bleef laden en het uiteindelijk een foutmelding gaf en met hulp van CoPilot kwam ik erachter dat dat kwam omdat ik geen response terugstuur. \
+![image](https://github.com/user-attachments/assets/c75b747b-a961-457f-b470-368a7751ed80) \
 Na wat hulp van Ivo in de les heb ik een redirect toegevoegd wat er voor zorgt dat de pagina dan opnieuw laad. Dit is wel de minder complexe versie omdat het herladen van de pagina wat minder 'professioneel' is dan dat het gewoon soepeltjes gaat en niet herlaad.
 
 
@@ -82,7 +82,7 @@ In week 4 ben ik zelf vooral bezig geweest met de api van Spotify laten werken. 
 ![image](https://github.com/user-attachments/assets/daf8a036-a98d-41e3-9139-d60fe152170b)
 Dit is wat in de documentatie van Spotify zelf staat alleen hier kon ik niet veel van maken aangezien er niet echt werd beschreven hoe het nou precies moest maar meer de stappen die je moet volgen. Ik heb ook verschillende Youtube videos gekeken naar mensen die het deden maar kon niet echt een goede video vinden over hoe het nou echt werkte en moest op de manier die ik wilde.
 Ik had vooral grote problemen met een temporary authentication key maar op het moment dat ik het schrijf werkt het nu wel, alleen nog niet op de manier die we willen. Op het moment moet de gebruiker zelf met Spotify inloggen om data te kunnen zien, maar we willen dat de gebruiker gewoon kan 'browsen' door muziek zonder zelf een Spotify account te moeten hebben.\
-![image](https://github.com/user-attachments/assets/cff93867-3abb-4f35-9e19-8c5d90418390)
+![image](https://github.com/user-attachments/assets/cff93867-3abb-4f35-9e19-8c5d90418390) \
 Dit is de code die ik nu heb en daarmee krijg ik als ik inlog met mijn Spotify account een access token:
 <img width="1177" alt="image" src="https://github.com/user-attachments/assets/cd8ce906-0cf1-48c4-bd67-bf81dbf1dc6d" />
 
