@@ -186,6 +186,10 @@ Hierboven is te zien hoeveel elementen er aangemaakt werden en in elkaar gezet w
 
 <img src="https://github.com/user-attachments/assets/f57c5218-8962-4ac2-813a-a2ade0701dc2" width="700">
 
+Verder ook nog wat verbeteringen gemaakt wat betreft resposiveness in de eerste drie filterschermen. Er zat ook een animatie in de navbar, waar de iconen die rechts staan van 80% naar 100% width gaan, dit zodat ze netjes de ruimte die ze krijgen innemen, maar als het scherm al klein was deden ze die animatie elke keer als je van pagina veranderde of de pagina herladen. Met js een class toegevoegd, die die alleen heeft als het scherm breed is, en daarop de animatie met keyframs gezet, zodat wanneer het scherm smal is, de class er niet is en de animatie ook niet speelt.
+
+Dan was er ook nog een probleem met het openen van de extra informatie van de songs, want er was een onzichtbaar deel wat ook klikbaar was, waardoor dat overlapte, beetje over andere songs, maar ook over de paginatie, dus dan opende de extra info als je van pagina wou wisselen. Met wat veranderingen in de css met visibity, z-index, overflow en dergelijke dat probleem ook weer opgelost. Daarna nog een beetje overbodige code weg halen en de javaScript hier en daar een beetje opschonen.
+
 Ik denk dat ik nog enorm lang kan doorgaan met het verbeteren van code, weghalen wat overbodig is, en optimaliseren van functies en ga zo maar door, maar we zijn nu toch echt aan het einde gekomen van dit project, en heb zeker geen spijt dat ik voor tech ben gegaan, was erg leuk, en het is ook erg snel gegaan. Snel door naar de volgende codeer uitdaging dan maar weer :)
 
 # CMD Competenties
