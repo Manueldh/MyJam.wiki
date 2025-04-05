@@ -247,15 +247,57 @@ Een ander voorbeeld van hulp vragen komt uit week 8, toen ik vastliep bij de van
 ## Georganiseerd ontwerpen
 
 ### Projectplanning
+In ons project hebben we gebruikgemaakt van GitHub kanban om onze taken te plannen en de voortgang te volgen. We maakten gebruik van issues om taken toe te wijzen en de status van elk item te volgen, van "Te doen" naar "Bezig" en uiteindelijk "Klaar". Dit hielp ons om het project flexibel en georganiseerd te houden, met ruimte voor aanpassingen en iteraties wanneer nodig.
+
+<img width="600" alt="Scherm­afbeelding 2025-04-05 om 17 24 39" src="https://github.com/user-attachments/assets/181d80ed-723f-4e2e-83dd-f69096030902" />
+
 ### Verslaglegging
+Ik heb gedetailleerde documentatie opgesteld in onze wiki gesamelijk team wiki en mijn eigen persoonlijke. De productbiografie van ons team focust niet op technische details, maar vooral op visuele weergaven van ons werkproces en strategische keuzes. De documentatie is vooral opgedeeld in conceptualisatie en verder enige elementen waar we als team in onze samenwerking tegenaan liepen (die er vrijwel niet waren).
+
+In mijn persoonlijke wiki heb veel proces laten zien in de code die ik heb gemaakt, hierin ook veel problemen besproken als ik ergens tegen aan liep. Dit kan je zien per week. 
 
 ## Professioneel ontwerpen
 
 ### Zelfreflectie
+
+In mijn wiki reflecteer ik regelmatig op mijn eigen proces, keuzes en ontwikkeling. Ik benoem waar ik moeite mee had en hoe ik daarmee ben omgegaan, zoals mijn struggles met Flexbox en JavaScript:
+
+“Het is een soort gedachtengang waarin ik weet wat ik moet doen, maar ik vergeet hoe ik flex hierin kan toepassen.”
+
+Ook geef ik aan hoe ik gegroeid ben door het te blijven proberen, hulp te zoeken en doelen te stellen, zoals bij session storage of het omzetten van buttons naar forms:
+
+“Ik kreeg bij de feedbacksessie van week 6 de tip om bij iets moeilijks klein te beginnen. Namelijk iets in session storage opslaan. Dit was best simpel, en gaf me inzicht in hoe ik verder kon.”
+
+Ik laat zien dat ik continu reflecteer op mijn keuzes, verbeteringen doorvoer en hiermee bewust werk aan mijn groei als frontender.
+
 ### Presenteren
+Tijdens feedbacksessies heb ik mijn werk gepresenteerd en inhoudelijke vragen voorbereid om gerichte feedback te ontvangen. Zo documenteerde ik actief waar ik op vastliep en wat ik wilde leren:
+
+“Feedback-vraag: Ik snap niet hoe ik checkbox keuzes moet opslaan. Onderzoek naar js met sessionstorage, snap er helemaal niks van.”
+
+Dit laat zien dat ik niet alleen presenteerde wat ik had gemaakt, maar ook bewust momenten gebruikte om mijn ontwerpkeuzes te bevragen en te verbeteren. Door feedback om te zetten in concrete vervolgstappen, namelijk het omzetten van buttons naar checkboxes op advies van de docent. 
+
+De eindpresentatie volgt nog. 
 
 ## Vakkundig ontwerpen
+Tijdens het project heb ik erop gelet dat alles wat ik ontwierp en bouwde voldoet aan professionele standaarden. Dat ging niet alleen over hoe iets eruitziet, maar ook over hoe het werkt voor iedereen, hoe veilig het is en hoe goed de code in elkaar zit.
+
 ### Standaarden
+
+**Toegankelijkheid**
+Ik heb ervoor gezorgd dat de app bruikbaar is voor iedereen. Bijvoorbeeld: genoeg contrast tussen tekst en achtergrond, goede toetsenbordbediening, duidelijke labels bij invoervelden en gebruik van semantische HTML. Ook gaf ik interactieve elementen zoals buttons en checkboxes duidelijke focus- en hovereffecten, zodat ze makkelijk te herkennen zijn.
+
+**UI & visuele hiërarchie**
+Ik heb veel aandacht besteed aan het visueel logisch opbouwen van de interface. Dingen die belangrijk zijn, vallen meer op (groter of opvallender), er is genoeg witruimte en alles heeft een duidelijke plek. Knoppen en formulieren zijn overal op dezelfde manier vormgegeven, zodat de gebruiker snel begrijpt hoe iets werkt. 
+
+**Codekwaliteit & tools**
+In de code hield ik me aan duidelijke afspraken (coding standards). Ik gebruikte Prettier om de code automatisch netjes en consistent te houden. Zo voorkom je fouten en blijft het voor iedereen in het team overzichtelijk. Ook probeerde ik mijn code zoveel mogelijk herbruikbaar te maken met componenten, zodat het onderhoudbaar blijft. In CSS hebben we met comments code van verschillende pagina's onderscheden zodat mijn mede front-ender hier makkelijk door kon navigeren.
+
+**Performance & security**
+Ik heb ervoor gezorgd dat ik de gebruikte afbeeldingen onder de 300KB was. Op deze manier zijn de foto's niet te zwaar om in te laden wat zorgt voor een betere performance. 
+
+De back-end in ons team heeft vooral voor de veiligheid gezorgd in onze website.
+
 
 ## Evaluatie
 ### Productfeedback
