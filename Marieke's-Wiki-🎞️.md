@@ -285,19 +285,32 @@ Tijdens het project heb ik erop gelet dat alles wat ik ontwierp en bouwde voldoe
 ### Standaarden
 
 **Toegankelijkheid**
+
 Ik heb ervoor gezorgd dat de app bruikbaar is voor iedereen. Bijvoorbeeld: genoeg contrast tussen tekst en achtergrond, goede toetsenbordbediening, duidelijke labels bij invoervelden en gebruik van semantische HTML. Ook gaf ik interactieve elementen zoals buttons en checkboxes duidelijke focus- en hovereffecten, zodat ze makkelijk te herkennen zijn.
 
 **UI & visuele hiërarchie**
+
 Ik heb veel aandacht besteed aan het visueel logisch opbouwen van de interface. Dingen die belangrijk zijn, vallen meer op (groter of opvallender), er is genoeg witruimte en alles heeft een duidelijke plek. Knoppen en formulieren zijn overal op dezelfde manier vormgegeven, zodat de gebruiker snel begrijpt hoe iets werkt. 
 
 **Codekwaliteit & tools**
+
 In de code hield ik me aan duidelijke afspraken (coding standards). Ik gebruikte Prettier om de code automatisch netjes en consistent te houden. Zo voorkom je fouten en blijft het voor iedereen in het team overzichtelijk. Ook probeerde ik mijn code zoveel mogelijk herbruikbaar te maken met componenten, zodat het onderhoudbaar blijft. In CSS hebben we met comments code van verschillende pagina's onderscheden zodat mijn mede front-ender hier makkelijk door kon navigeren.
 
 **Performance & security**
+
 Ik heb ervoor gezorgd dat ik de gebruikte afbeeldingen onder de 300KB was. Op deze manier zijn de foto's niet te zwaar om in te laden wat zorgt voor een betere performance. 
 
 De back-end in ons team heeft vooral voor de veiligheid gezorgd in onze website.
 
 
 ## Evaluatie
+
 ### Productfeedback
+* Mini feedback moment van ander team (week 4/5)
+* Gebruikerstest met familie (week 8)
+
+Halverwege het project (week 4/5) ontvingen we van een ander team feedback over onze visuele stijl. Zij gaven aan dat de gebruikte kleuren niet goed aansloten bij het thema ‘muziek’. Op basis hiervan hebben we ons concept visueel herzien en de kleuren aangepast zodat het beter matchte met de beleving die we willen overbrengen.
+
+In de laatste week (week 8) heb ik het eindproduct getest bij mijn ouders. Zij vonden het ontwerp indrukwekkend, maar hadden ook een paar opmerkingen. Zo vroegen ze zich af of je bladmuziek kon inzien—iets, waar wij ons in dit project niet op hadden gefocust. Daarnaast waren ze van mening dat er weinig afbeeldingen waren, terwijl zij dat juist aantrekkelijk vinden. Zelf als team hebben we vooral gefocust om het visueel toegankelijk te maken door niet teveel onnodige visuele beelden toe te voegen.
+
+In beide evaluatie momenten hebben we interessante inzichten en perspectieven gekregen van buiten af. Met het ene hebben we wel wat gedaan en met het andere niet. Dat is puur op eigen afwegingen in hoe belangrijk we het vinden.
