@@ -245,7 +245,7 @@ Vervolgens ben ik in **week 5** verder gegaan met coderen door me vooral te focu
 Ik heb hierin ook de belangrijkste filter intro pagina's opgezet in buttons en vormgegeven.
 
 <img width="400" alt="Scherm­afbeelding 2025-03-14 om 15 04 26" src="https://github.com/user-attachments/assets/258ce8a9-d4df-4d0b-88c9-73108e467607" />
-<img width="307" alt="Scherm­afbeelding 2025-04-05 om 16 13 41" src="https://github.com/user-attachments/assets/aced0c5e-cd8c-41f1-ba9a-35d7fd77b487" />
+<img width="100" alt="Scherm­afbeelding 2025-04-05 om 16 13 41" src="https://github.com/user-attachments/assets/aced0c5e-cd8c-41f1-ba9a-35d7fd77b487" />
 
 Daarnaast ben ik ook gelijk van start gegaan met het responsief maken van onze website. Een belangrijk onderdeel voor de gebruikers vriendelijkheid.
 
@@ -259,3 +259,16 @@ Hierdoor heb ik de buttons om moeten zetten in forms en opnieuw form te moeten g
 Gedurende mijn proces in coderen ben ik tot nu toe alles aan het documenteren en zal dit ook bevorderen. Zo heb ik overzicht gehouden in waar ik mee bezig was en in de keuzes die ik heb gemaakt. Veel code stukken en meer detail over waar ik precies tegen aan liep is daar ook in terug te vinden.
 
 
+## _Samen ontwerpen_
+
+### Feedback op teamrol
+
+Gedurende het project heb ik actief gevraagd om feedback op mijn rol binnen het team en ben ik bezig geweest met reflecteren op mijn eigen werk en gedrag. In week 4 viel het me op dat ik vaak gespannen was bij het mengen van de code. Ik was bang om fouten te maken die de code van anderen zouden beïnvloeden. Dit leidde tot een aantal momenten waarop ik proactief om feedback vroeg. We hebben als team regelmatig samengezeten om samen de mergeproblemen op te lossen, en hierbij heb ik feedback gevraagd aan zowel mijn teamgenoten als de docent om de problemen op te lossen. Dit proces gaf me niet alleen inzicht in hoe ik dit zelf beter kon doen, maar ook in hoe we als team konden verbeteren en meer in sync konden werken.
+
+In week 7 reflecteerde ik opnieuw op mijn aanpak bij het werken met session storage. Ik had gemerkt dat ik vastliep en niet precies wist hoe ik de gebruikerskeuzes moest opslaan. In plaats van door te blijven ploeteren, vroeg ik hulp van mijn docent en teamgenoten. Deze openheid stelde me in staat om de juiste oplossing te vinden en verder te gaan met het project. Dit was een duidelijk voorbeeld van hoe ik de feedback die ik kreeg gebruikte om mijn eigen werk en mijn bijdrage aan het team te verbeteren. Ik heb hierbij ook geleerd dat het soms effectiever is om je eigen aanpak te heroverwegen en om hulp te vragen wanneer dat nodig is. Dit gaf me niet alleen meer vertrouwen in het proces, maar zorgde er ook voor dat ik meer persoonlijke groei doormaakte.
+
+### Hulp vragen
+
+In de loop van het project heb ik verschillende keren proactief hulp gevraagd aan mijn teamleden en de docent om technische obstakels te overkomen. In week 5 bijvoorbeeld, had ik moeite met flexbox en het centeren van elementen. Het kostte me wat extra tijd om erin te komen, maar door proactief hulp te vragen aan een teamgenoot die meer ervaring had met CSS (Manuel), kon ik de juiste oplossing vinden en weer verder werken. Dit maakte het voor mij gemakkelijker om de taak succesvol af te ronden en om weer goed in te komen bij het coderen.
+
+Een ander voorbeeld van hulp vragen komt uit week 8, toen ik vastliep bij de van post/get requests in de forms. Dit zorgde ervoor dat ik niet verder kwam met de filters en het doorsturen van gegevens naar de volgende pagina. Ik had hier meer tijd voor nodig, maar besloot om dit door te geven aan mijn teamgenoot Vincent, die al ervaring had met de filters. Vincent heeft dit kunnen oplossen en achteraf ook aan mij kunnen uitleggen. Op deze manier kwamen we sneller en efficiënter bij ons gewenste resultaat.
