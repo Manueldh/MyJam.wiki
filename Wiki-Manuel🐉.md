@@ -62,6 +62,7 @@ Ik heb wekelijks bijgehouden wat ik heb gedaan en wat de struggles waren, ook he
 ## Zelfreflectie
 
 
+
 ## Presenteren
 
 
