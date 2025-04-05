@@ -42,29 +42,6 @@ Ik heb er deze week ook voor gezorgd met javascript dat je meerdere buttons tege
 <img width="400" alt="Scherm­afbeelding 2025-03-14 om 15 04 41" src="https://github.com/user-attachments/assets/305e6416-2d09-41ff-be41-941ecee87ed6" />
 <img width="400" alt="Scherm­afbeelding 2025-03-14 om 15 04 55" src="https://github.com/user-attachments/assets/d14cfcd8-b49f-466b-8f05-c242e8e39d1a" />
 
-## Competenties (nog verdelen)
-Komt nog...
-
-## Samen ontwerpen
-
-### Feedback op teamrol
-### Hulp vragen
-
-## Georganiseerd ontwerpen
-
-### Projectplanning
-### Verslaglegging
-
-## Professioneel ontwerpen
-
-### Zelfreflectie
-### Presenteren
-
-## Vakkundig ontwerpen
-### Standaarden
-
-## Evaluatie
-### Productfeedback
 
 # Week 6
 
@@ -272,3 +249,19 @@ In week 7 reflecteerde ik opnieuw op mijn aanpak bij het werken met session stor
 In de loop van het project heb ik verschillende keren proactief hulp gevraagd aan mijn teamleden en de docent om technische obstakels te overkomen. In week 5 bijvoorbeeld, had ik moeite met flexbox en het centeren van elementen. Het kostte me wat extra tijd om erin te komen, maar door proactief hulp te vragen aan een teamgenoot die meer ervaring had met CSS (Manuel), kon ik de juiste oplossing vinden en weer verder werken. Dit maakte het voor mij gemakkelijker om de taak succesvol af te ronden en om weer goed in te komen bij het coderen.
 
 Een ander voorbeeld van hulp vragen komt uit week 8, toen ik vastliep bij de van post/get requests in de forms. Dit zorgde ervoor dat ik niet verder kwam met de filters en het doorsturen van gegevens naar de volgende pagina. Ik had hier meer tijd voor nodig, maar besloot om dit door te geven aan mijn teamgenoot Vincent, die al ervaring had met de filters. Vincent heeft dit kunnen oplossen en achteraf ook aan mij kunnen uitleggen. Op deze manier kwamen we sneller en efficiënter bij ons gewenste resultaat.
+
+## Georganiseerd ontwerpen
+
+### Projectplanning
+### Verslaglegging
+
+## Professioneel ontwerpen
+
+### Zelfreflectie
+### Presenteren
+
+## Vakkundig ontwerpen
+### Standaarden
+
+## Evaluatie
+### Productfeedback
