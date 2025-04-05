@@ -8,45 +8,6 @@ Uiteindelijk moesten we kiezen tussen twee verschillende concepten: een webapp w
 
 Deze week heb ik me vooral beziggehouden met de wiki, die nog verder moet worden aangevuld. Hierbij heb ik gekeken naar de job-stories en gebruikersbelangen, evenals de technische eisen. Mijn andere teammates hebben zich gefocust op het ontwerp.
 
-## _Oriënteren en begrijpen_
-
-## Gebruikersbelangen
-In deze fase heb ik onderzocht welke muziekgerelateerde apps en websites al bestaan en wat hun gebruikers nodig hebben. Ik ben samen met mijn team gaan brainstormen over de gebruikersbehoeften en hoe wij iets kunnen toevoegen aan de bestaande apps. Hierdoor kreeg ik inzicht in de problemen en behoeftes van gebruikers en hoe onze app hierop in kon spelen. 
-
-Ik heb vergeleken met andere muziek apps, reviews doorgelezen en een paar artikelen zoals, https://www.igeeksblog.com/best-music-streaming-iphone-ipad-apps/ & https://techround.co.uk/startups/the-best-apps-and-startups-for-learning-an-instrument/ om zo onderzoek te doen naar waarom deze apps worden aanbevelen en wat de gebruiker verwacht van een soortgelijke app/website.
-
-Op de manier kon ik de gebruikers belangen op een rijtje zetten die ik heb uitgewerkt in de gezamelijke productbiografie van ons team.
-
-## Technische analyse
-
-Ik heb producteisen onderzocht waarop ik mij wil focussen in de webapp en vervolgens heb ik onderzoek gedaan naar de technische mogelijkheden. Hierbij hebben we als team gekeken naar databases, API’s en de benodigde programmeertalen en frameworks, zoals Node.js en Express. Daarnaast heb ik ook visueel onderzoek gedaan met behulp van moodboards en wireframes om verschillende mogelijkheden van de toekomstige webapp in kaart te brengen.
-
-Tijdens het onderzoek overwogen we de Spotify API te gebruiken voor muziekdata. Echter, deze database bevat niet alle elementen waarop we willen filteren en sorteren, zoals instrumenten en moeilijkheidsgraad. Daarom ben zijn andere teamleden nog aan het onderzoeken of ChatGPT kan worden ingezet om deze data aan te vullen.
-
-
-## _Verbeelden en conceptualiseren_
-
-## Conceptontwikkeling
-Om ons idee tot leven te wekken, ben ik begonnen met het maken van mindmaps om verschillende conceptmogelijkheden te verkennen. Ik wilde een concept ontwikkelen dat aansluit bij al onze interesses en we kwamen zo op het idee voor een app voor mensen die een muziekinstrument bespelen en inspiratie zoeken voor liedjes.
-
-![mindmap](https://github.com/user-attachments/assets/627fa0e1-37b3-442f-be20-1804a09d74d7)
-
-<img width="785" alt="Scherm­afbeelding 2025-04-02 om 15 40 49" src="https://github.com/user-attachments/assets/6536b4e4-09fa-4698-9f4a-3bf38e7d053b" />
-
-
-## Visueel communiceren & stijlgids
-Om dit idee verder te verbeelden en conceptualiseren, ben ik aan de slag gegaan met een visueel moodboard en een lo-fi ontwerp. Vervolgens heb ik nagedacht over de gewenste look & feel van de webapp. We merkten dat kleuren zoals geel en oranje goed pasten bij de sfeer die we wilden creëren, en we hebben deze gekozen als basis voor het ontwerp.
-
-<img width="990" alt="wireflow" src="https://github.com/user-attachments/assets/d3772f31-0ce6-4e63-9bc8-9f6c0a6cfc48" />
-
-Daarna heb ik een nieuw visueel moodboard gemaakt op basis van de gekozen look & feel. Vervolgens hebben we als team de overstap gemaakt van een lo-fi naar een hi-fi ontwerp, waarbij we de stijl verder hebben uitgewerkt. Om eht ontwerp mooi af te ronden heb ik een stijlgids te gemaakt om onze visuele elementen duidelijker te communiceren. 
-
-<img width="990" alt="Scherm­afbeelding 2025-03-07 om 14 48 01" src="https://github.com/user-attachments/assets/ccebfb72-7281-43b4-a912-24a5598cfe32" />
-
-
-<img width="400" alt="Scherm­afbeelding 2025-03-09 om 18 22 25" src="https://github.com/user-attachments/assets/bf666d96-4686-41a1-b0a3-ab2243cd36a7" />
-<img width="400" alt="Scherm­afbeelding 2025-03-09 om 18 23 07" src="https://github.com/user-attachments/assets/48548486-d613-46c0-8be5-8a6fa86c0aed" />
-
 
 # Week 4
 
@@ -60,17 +21,9 @@ Wat me deze week opviel, is dat we nog moeite hebben met het mergen van code. We
 
 Ik merkte vooral dat ik veel spanning had met het mergen dus we heb dit best vaak getest en soms ook merge foutmeldingen gehad. Hierbij ook weer op hulp gevraagd bij teammates om dit samen uit te vogelen of hulp gezocht bij de docent. Het is een stukje waar ik zelf nog even soepel in moet worden om dit met meer zekerheid te kunnen doen.
 
-
-## _Prototypen en uitwerken_
-
-### Prototypeontwikkeling
-
-Ik heb de competentie prototypen en uitwerken toegepast door aan de slag te gaan met EJS templates en hierin alle html op te zetten die we als basis nodig hebben. Ook is de basis gelegd in de CSS in de fonts en een root aangemaakt met de onze basis kleuren. Ik heb gewerkt aan de basis opbouw van de inlog formulieren pagina's. 
+Ik ben aan de slag te gegaan met EJS templates en hierin alle html op te zetten die we als basis nodig hebben. Ook is de basis gelegd in de CSS in de fonts en een root aangemaakt met de onze basis kleuren. Ik heb gewerkt aan de basis opbouw van de inlog formulieren pagina's. 
 
 Ook hebben we als team regelmatig samen gezeten om proberen te mergen. Dit was nog best wel een dingetje omdat dit niet altijd heel soepel liep. Tijdens de les zijn we allemaal aan de slag met coderen en dit zijn ook momenten waarin ik constant ervoor zorg dat waar ik mee bezig is in overeenstemming is met anderen. 
-
-### Documentatie
-Gedurende mijn proces in coderen ben ik tot nu toe alles aan het documenteren en zal dit ook bevorderen. Zo hou ik overzicht in waar ik mee bezig ben en in de keuzes die ik maak. Dit onderdeel van van deze competentie zal in de komende weken door worden gevoerd.
 
 We willen daarnaast ook onze site responsive maken en hier is ook al een begin aan gemaakt. 
 
@@ -246,4 +199,54 @@ Als laatste stap heb ik veel puntjes op de i gezet. Dan vooral ook in de opmaak.
 <img width="500" alt="Scherm­afbeelding 2025-04-05 om 14 02 03" src="https://github.com/user-attachments/assets/805e0bcc-1a22-4fdc-934e-cc0d5f10091c" />
 
 De knopjes hier van edit details en log out heb ik neergezet. Ook heb ik de dialog vormgegeven en op andere pagina's een paar laatste details recht gezet. Ik ben hier heel erg blij mee.
+
+# Competentie verslag
+
+## _Oriënteren en begrijpen_
+
+## Gebruikersbelangen
+In deze fase heb ik onderzocht welke muziekgerelateerde apps en websites al bestaan en wat hun gebruikers nodig hebben. Ik ben samen met mijn team gaan brainstormen over de gebruikersbehoeften en hoe wij iets kunnen toevoegen aan de bestaande apps. Hierdoor kreeg ik inzicht in de problemen en behoeftes van gebruikers en hoe onze app hierop in kon spelen. 
+
+Ik heb vergeleken met andere muziek apps, reviews doorgelezen en een paar artikelen zoals, https://www.igeeksblog.com/best-music-streaming-iphone-ipad-apps/ & https://techround.co.uk/startups/the-best-apps-and-startups-for-learning-an-instrument/ om zo onderzoek te doen naar waarom deze apps worden aanbevelen en wat de gebruiker verwacht van een soortgelijke app/website.
+
+Op de manier kon ik de gebruikers belangen op een rijtje zetten die ik heb uitgewerkt in de gezamelijke productbiografie van ons team.
+
+## Technische analyse
+
+Ik heb producteisen onderzocht waarop ik mij wil focussen in de webapp en vervolgens heb ik onderzoek gedaan naar de technische mogelijkheden. Hierbij hebben we als team gekeken naar databases, API’s en de benodigde programmeertalen en frameworks, zoals Node.js en Express. Daarnaast heb ik ook visueel onderzoek gedaan met behulp van moodboards en wireframes om verschillende mogelijkheden van de toekomstige webapp in kaart te brengen.
+
+Tijdens het onderzoek overwogen we de Spotify API te gebruiken voor muziekdata. Echter, deze database bevat niet alle elementen waarop we willen filteren en sorteren, zoals instrumenten en moeilijkheidsgraad. Daarom ben zijn andere teamleden nog aan het onderzoeken of ChatGPT kan worden ingezet om deze data aan te vullen.
+
+
+## _Verbeelden en conceptualiseren_
+
+## Conceptontwikkeling
+Om ons idee tot leven te wekken, ben ik begonnen met het maken van mindmaps om verschillende conceptmogelijkheden te verkennen. Ik wilde een concept ontwikkelen dat aansluit bij al onze interesses en we kwamen zo op het idee voor een app voor mensen die een muziekinstrument bespelen en inspiratie zoeken voor liedjes.
+
+![mindmap](https://github.com/user-attachments/assets/627fa0e1-37b3-442f-be20-1804a09d74d7)
+
+<img width="785" alt="Scherm­afbeelding 2025-04-02 om 15 40 49" src="https://github.com/user-attachments/assets/6536b4e4-09fa-4698-9f4a-3bf38e7d053b" />
+
+
+## Visueel communiceren & stijlgids
+Om dit idee verder te verbeelden en conceptualiseren, ben ik aan de slag gegaan met een visueel moodboard en een lo-fi ontwerp. Vervolgens heb ik nagedacht over de gewenste look & feel van de webapp. We merkten dat kleuren zoals geel en oranje goed pasten bij de sfeer die we wilden creëren, en we hebben deze gekozen als basis voor het ontwerp.
+
+<img width="990" alt="wireflow" src="https://github.com/user-attachments/assets/d3772f31-0ce6-4e63-9bc8-9f6c0a6cfc48" />
+
+Daarna heb ik een nieuw visueel moodboard gemaakt op basis van de gekozen look & feel. Vervolgens hebben we als team de overstap gemaakt van een lo-fi naar een hi-fi ontwerp, waarbij we de stijl verder hebben uitgewerkt. Om eht ontwerp mooi af te ronden heb ik een stijlgids te gemaakt om onze visuele elementen duidelijker te communiceren. 
+
+<img width="990" alt="Scherm­afbeelding 2025-03-07 om 14 48 01" src="https://github.com/user-attachments/assets/ccebfb72-7281-43b4-a912-24a5598cfe32" />
+
+
+<img width="400" alt="Scherm­afbeelding 2025-03-09 om 18 22 25" src="https://github.com/user-attachments/assets/bf666d96-4686-41a1-b0a3-ab2243cd36a7" />
+<img width="400" alt="Scherm­afbeelding 2025-03-09 om 18 23 07" src="https://github.com/user-attachments/assets/48548486-d613-46c0-8be5-8a6fa86c0aed" />
+
+## _Prototypen en uitwerken_
+
+### Prototypeontwikkeling
+
+
+### Documentatie
+Gedurende mijn proces in coderen ben ik tot nu toe alles aan het documenteren en zal dit ook bevorderen. Zo hou ik overzicht in waar ik mee bezig ben en in de keuzes die ik maak. Dit onderdeel van van deze competentie zal in de komende weken door worden gevoerd.
+
 
