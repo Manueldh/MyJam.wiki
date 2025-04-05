@@ -223,3 +223,27 @@ Voor nu zal ik de laatste button even omzetten naar een link zodat die wel kan n
 <img width="900" alt="Scherm­afbeelding 2025-03-31 om 16 19 01" src="https://github.com/user-attachments/assets/f35887ce-f006-4ef1-9d88-aa87aa0b6634" />
 
 Ik wil me eigenlijk vooral ook kunnen focussen op een andere functie in javascript die ik al had aangemaakt waarin een random favoriet wordt gekozen als je op de button klikt. Deze moet alleen nog gelinkt worden aan de favorieten liedjes.
+
+Omdat ik er zelf niet uitkwam hoe ik de filters van de begin vragen koppel aan onze filter en sorteer functies, heb ik hier om hulp gevraagd bij mijn teamlid (Vincent) die zich vooral heeft bezig gehouden met de filters. Hij kreeg het uiteindelijk wel voor elkaar, hiervoor had ik een beetje kennis nodig van de code die hij al had gemaakt voor de filters op de home pagina. Dit had ik niet. Ik heb wel geprobeerd om deze te begrijpen maar dit was net iets te onduidelijk voor mij en hier zou ik meer tijd voor nodig moeten hebben. Deze tijd was vrij beperkt omdat we deze week aan het afronden waren.
+
+Ik heb me vervolgens gefocust op het koppelen van de randomizer aan de favorieten liedjes van een gebruiker. Hierin moest ik ook de code van andere induiken om dit juist te kunnen koppelen. Ik heb hierbij ook hulp gevraagd van copilot om te kunnen zien hoe ik dit het beste kan aanpakken. 
+
+<img width="800" alt="Scherm­afbeelding 2025-04-05 om 15 09 42" src="https://github.com/user-attachments/assets/fbe7c64d-2858-49d3-a575-4165aba34491" />
+
+
+<img width="400" alt="Scherm­afbeelding 2025-04-05 om 15 11 25" src="https://github.com/user-attachments/assets/eaad884f-262c-426c-9008-bf470454afa5" />
+<img width="400" alt="Scherm­afbeelding 2025-04-05 om 15 11 42" src="https://github.com/user-attachments/assets/01a30bcd-eac5-463f-ab10-2be643163756" />
+
+Ik heb vervolgens de styling nog een beetje aangepast om hem iets op te leuken en hij werkt!
+
+<img width="300" alt="Scherm­afbeelding 2025-04-05 om 15 12 47" src="https://github.com/user-attachments/assets/f3785e0d-3952-4bd5-9600-9f0208fba42d" />
+
+<img width="300" alt="Scherm­afbeelding 2025-04-05 om 15 13 01" src="https://github.com/user-attachments/assets/fc8e9d54-5ad5-4811-a70a-660c4f9d2cc3" />
+
+Als laatste stap heb ik veel puntjes op de i gezet. Dan vooral ook in de opmaak. Ik ben hier wel trots op omdat het professioneel over komt, ik vind over het algemeen dat ik wel heel trots ben op de opmaak van onze site en hoe ik dit heb neergezet. Het ziet er netjes uit en op deze manier heb ik mijn front-end skills met zekerheid verbeterd. Dit was een belangrijk doel voor mij. Vooral omdat niet zo sterk in mijn vaardigheid stond met coderen. Ik heb nu meer ervaring opgebouwd en samen gewerkt met behulpzame mensen die wel meer vaardigheid in coderen hebben dan mij. Hierdoor heb ik kunnen groeien.
+
+
+<img width="500" alt="Scherm­afbeelding 2025-04-05 om 14 02 03" src="https://github.com/user-attachments/assets/805e0bcc-1a22-4fdc-934e-cc0d5f10091c" />
+
+De knopjes hier van edit details en log out heb ik neergezet. Ook heb ik de dialog vormgegeven en op andere pagina's een paar laatste details recht gezet. Ik ben hier heel erg blij mee.
+
