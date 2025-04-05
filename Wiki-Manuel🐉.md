@@ -98,9 +98,9 @@ Dit is de Client Credential Flow en deze flow hadden wij nodig voor onze website
 Wel had ik eigenlijk niet genoeg info aan wat er in de documentation van Spotify stond, ik vond dit allemaal nogal vaag en dit ging er voor mijn gevoel van uit dat je al veel vaker met API's had gewerkt. Wel hebben ze een voorbeeld repo online staan met de code voor een standaard Nodejs project wat ik dus perfect kon gebruiken.
 
 <img width="1417" alt="image" src="https://github.com/user-attachments/assets/f355ee6b-cb27-4cc8-970f-4beee24f65fb" /> 
-Wel werkte dit niet gelijk helemaal dus met wat hulp van Copilot is dat van mij net wat anders geworden en werkt dat perfect. \
+Wel werkte dit niet gelijk helemaal dus met wat hulp van Copilot is dat van mij net wat anders geworden en werkt dat perfect.\ 
 
-<img width="542" alt="image" src="https://github.com/user-attachments/assets/14a239ec-99cd-4518-882c-f6e8e3487405" />
+<img width="542" alt="image" src="https://github.com/user-attachments/assets/14a239ec-99cd-4518-882c-f6e8e3487405" /> \
 Nu kunnen we op onze site info van een liedje in JSON formaat aanvragen als we /track/:id gebruiken in onze url.
 
 Daarna ben ik bezig geweest met een Spotify scraper, dit hebben we nodig om onze database te vullen met muziek vanuit Spotify en daarbij dan onze eigen gegevens toe te voegen. We wilden graag toevoegen welke instrumenten er in het nummer zaten en hoe moeilijk deze waren. We hebben lang gezocht naar een database / api maar konden hiervoor niks vinden dus hebben we besloten om dit random te laten genereren. Ik heb hiervoor een apart project gemaakt waarvan dit de repo is: https://github.com/Manueldh/spotify-scraper
