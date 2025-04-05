@@ -95,10 +95,12 @@ Dit was de manier hoe ik het eerst had gedaan en nu kwam ik er dus achter dat da
 
 Dit is de Client Credential Flow en deze flow hadden wij nodig voor onze website. Hierbij hoeven gebruikers dus niet in te loggen en kunnen we gewoon allemaal muziek data van Spotify opvragen.
 <img width="1412" alt="Client Credential Flow" src="https://github.com/user-attachments/assets/7c313d40-5b07-4abe-a326-c0760f42a0e9" />
+
 Wel had ik eigenlijk niet genoeg info aan wat er in de documentation van Spotify stond, ik vond dit allemaal nogal vaag en dit ging er voor mijn gevoel van uit dat je al veel vaker met API's had gewerkt. Wel hebben ze een voorbeeld repo online staan met de code voor een standaard Nodejs project wat ik dus perfect kon gebruiken.
+[Voorbeeld code Spotify api](https://github.com/spotify/web-api-examples/blob/master/authorization/client_credentials/app.js)
 
 <img width="1417" alt="image" src="https://github.com/user-attachments/assets/f355ee6b-cb27-4cc8-970f-4beee24f65fb" /> 
-Wel werkte dit niet gelijk helemaal dus met wat hulp van Copilot is dat van mij net wat anders geworden en werkt dat perfect.\ 
+Wel werkte dit niet gelijk helemaal dus met wat hulp van Copilot is dat van mij net wat anders geworden en werkt dat perfect.
 
 <img width="542" alt="image" src="https://github.com/user-attachments/assets/14a239ec-99cd-4518-882c-f6e8e3487405" /> \
 Nu kunnen we op onze site info van een liedje in JSON formaat aanvragen als we /track/:id gebruiken in onze url.
