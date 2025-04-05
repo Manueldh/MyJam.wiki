@@ -1,6 +1,25 @@
+## Inhoudsopgave
+- [Introductie](#introductie)
+- [Week 1 & 2](#week-1-&-2)
+- [Week 3](Week-3)
+- [Week 4](Week-4)
+- [Week 5](Week-5)
+- [Week 6](Week-6)
+- [Week 7](Week-7)
+- [Week 8](Week-8)
+- [CMD Competenties](CMD-Competenties)
+
+# Introductie
+
+Een goedendag, mijn naam is Vincent, en welkom bij mijn proces verslag. Ik heb me opgegeven voor tech omdat ik het coderen toch wel het leukste vind om te doen tot nu toe, ook al kan het ook het meest frustrerend zijn van tijd tot tijd, en wil er graag nog een stukje beter in worden. Inmiddels zijn er teams gemaakt en ga ik me vooral bezig houden met de frontend, wat ook nog een lichte uitdaging kan worden aangezien ik het vak frontend volgend jaar nog moet inhalen. Maar ondanks dat kijk ik er erg naar uit. Daarnaast hoop ik ook zeker wat van backend mee te krijgen en me daar ook hier en daar in te verdiepen.
+
+# Week 1 & 2
+
+Deze weken was het echt opwarmen, met oude en nieuwe theorie aan de slag gegaan, zowel klassikaal uitleg als veel oefeningetjes zelfstandig doen. Vond het wel grappig te merken dat zelfs al is het allemaal coderen het toch best van elkaar kan afwijken, natuurlijk zal dat ook gedeeltelijk te maken hebben met het feit dat we veel nieuwe stof kregen, maar het had toch andere logica voor mijn gevoel. Wel erg interessant allemaal, maar zeker heel hersenen krakend. Zo was het eigenlijk best spannend te beginnen aan het project, met best veel uitdagingen in zicht.
+
 # Week 3
 
-Hier zijn we, voor mijn gevoel, echt begonnen aan het project. Na oude en nieuwe theorie geleerd te hebben voor twee weken door middel van oefeningen hebben we teams gemaakt. En zijn direct daarna aan de slag gegaan met het bedenken van een goede matching applicatie. Zo hebben we enkele methodes gebruikt, ieder heeft ideeen ingebracht en zijn zo uitgekomen met het idee van een website die helpt bij het vinden van muziek om zelf te leren op basis van voorkeuren en eigen muzikale ervaringen. Zo zijn we dus al bezig geweest met de competenties Samen ontwerpen, verbeelden en conceptualiseren en eigenlijk ook wel georganiseerd en professioneel ontwerpen.
+Hier zijn we, voor mijn gevoel, echt begonnen aan het project. En zijn direct aan de slag gegaan met het bedenken van een goede matching applicatie. Zo hebben we enkele methodes gebruikt, ieder heeft ideeen ingebracht en zijn zo uitgekomen met het idee van een website die helpt bij het vinden van muziek om zelf te leren op basis van voorkeuren en eigen muzikale ervaringen. Zo zijn we dus al bezig geweest met de competenties Samen ontwerpen, verbeelden en conceptualiseren en eigenlijk ook wel georganiseerd en professioneel ontwerpen.
 
 Later in de week hebben we de taken meer opgesplitst, zo zijn andere begonnen met een basis neerzetten van onze server, en zijn we aan de slag gegaan met schermen ontwerpen, ik zelf heb me uiteindelijk gefocust op een passend logo maken, daarbij eerst onderzoek gedaan naar wat allemaal mogelijk is en passend zou zijn bij ons idee. Daarna aan de slag gegaan een meerdere variaties op gemaakt, om uiteindelijk met overleg van het team een keuze te maken voor ons logo. Hierbij komt bijvoorbeeld vakkundig en onderzoekend ontwerpen kijken, maar ook evalueren, of de juiste keuzes gemaakt zijn en wat er te veranderen is.
 
