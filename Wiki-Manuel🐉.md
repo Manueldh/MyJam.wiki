@@ -1,46 +1,56 @@
-# 1️⃣Oriënteren en begrijpen
+# 1️⃣ Oriënteren en begrijpen
 ## Gebruikersbelangen
+In week 3 (eerste week van groepsproject) zijn we aan de slag gegaan met ons project, en zijn we gaan starten met het verzinnen van een idee. We hebben hiervoor een mindmap gemaakt met verschillende soorten hobby's en hebben vanuit hier gekozen voor muziek, en vanuit daar zijn we op ons idee gekomen. Bij ons idee hebben we vervolgens de doelgroep gekozen en onderzocht, hierbij hebben we ook al naar andere apps gekeken om te kijken wat bij onze doelgroep past. Ook hebben we vanuit deze doelgroep al een lijst van gebruikersbelangen bij ons idee gemaakt. Dit hebben we vooral als team gedaan en zo heeft iedereen zijn eigen input gegeven en hebben we hierbij 1 mooie lijst gemaakt.
 
 ## Technische Analyse
+We hebben ook een technische analyse gemaakt waarin we hebben gekeken naar welke packages we gingen gebruiken en welke api's en eventuele databases. We hebben eerst componenten bedacht bij onze app zodat we vanuit hier kunnen kijken naar wat voor packages en api's we nodig hebben zo bedachten we voor de muziek en het muziek afspelen de Spotify api. Maar we hebben eigenlijk het gehele project packages toegevoegd, zo wilden we in week 8 de covers van de nummers op onze app tonen alleen bleek dat dit niet meer werkte met de normale Spotify api. Toen heb ik opgezocht hoe ik dit wel kon doen en kwam ik via Reddit op: https://www.npmjs.com/package/spotify-preview-finder uit. Deze package kon ik toevoegen aan mijn Spotify scraper en zo konden we toch de linkjes van de covers in onze database krijgen. 
 
-
-# 2️⃣Conceptualiseren & Verbeelden
+# 2️⃣ Conceptualiseren & Verbeelden
 ## Conceptontwikkeling
+We hebben verschillende brainstormsessies gehad om ons concept en de dingen daaromheen te bedenken. Bij de mindmap hebben we allemaal onze eigen ideeën opgeschreven, persoonlijk kwam ik met muziek en had ik hier eigenlijk ook al gelijk ons idee bij. Zelf leer ik ook een instrument en kom hierbij veel frustraties tegen dus het leek mij leuk om hier iets mee te doen. Samen met het gehele team hebben we hierbij een concreet concept bedacht en ook allemaal een paar job stories. 
 
 ## Visueel communiceren
+Bij ons concept was er al bedacht dat we de kleur oranje gingen gebruiken dus heb ik hier een aantal verschillende concepten bij gemaakt voor de login pagina zodat we een stijl konden vastzetten en de rest van ons concept kunnen ontwerpen. 
+![image](https://github.com/user-attachments/assets/a9ecbd2f-cec6-4efd-88bf-b1b016310877)
+Na het maken van deze hebben we een stijl besloten en heb ik nog een aantal andere pagina's ontworpen. 
+![image](https://github.com/user-attachments/assets/39d500a1-36f8-48d1-8433-547afbd3141b)
+
+Na een tijdje kwamen we er wel achter dat we de kleuren eigenlijk toch niet goed genoeg vonden en dat we vooral een darkmode wilden. Toen heb ik alle schermen opnieuw ontworpen voor een darkmode. Als allereerst zijn we ook nog gaan kijken naar een andere kleur alleen wilden we na overleg toch bij oranje blijven.
+![image](https://github.com/user-attachments/assets/f0c49a21-d6b1-4a0d-9347-520302077977)
+![image](https://github.com/user-attachments/assets/0f3c0a17-0765-471d-98b4-4750856ce3dc)
 
 ## Stijlgids
+Bij het ontwerpen van de pagina's ben ik bezig geweest met de typografie, kleuren, etc. En Marieke heeft deze uiteindelijk in een stijlblad gezet.
 
-
-# 3️⃣Prototypen
+# 3️⃣ Prototypen
 ## Prototypeontwikkeling
 
 ## Documentatie
 
 
-# 4️⃣Evalueren
+# 4️⃣ Evalueren
 ## Productfeedback
 
 
-# 5️⃣Samen ontwerpen
+# 5️⃣ Samen ontwerpen
 ## Feedback op teamrol
 
 ## Hulp vragen
 
 
-# 6️⃣Georganiseerd ontwerpen
+# 6️⃣ Georganiseerd ontwerpen
 ## Projectplanning
 
 ## Verslaglegging
 
 
-# 7️⃣Professioneel ontwerpen
+# 7️⃣ Professioneel ontwerpen
 ## Zelfreflectie
 
 ## Presenteren
 
 
-# 8️⃣Vakkundig ontwerpen
+# 8️⃣ Vakkundig ontwerpen
 ## Standaarden
 
 
