@@ -239,8 +239,23 @@ Daarna heb ik een nieuw visueel moodboard gemaakt op basis van de gekozen look &
 
 ### Prototypeontwikkeling
 
+In **week 4** ben ik al aan de slag gegaan met de eerste opzet van ons concept. Ik hield me bezig met de basis van de HTML (EJS templates), CSS en Javascript. Ik wilde zo snel mogelijk iets van een login pagina zodat mijn back-enders ook aan de slag konden. 
+
+Vervolgens ben ik in **week 5** verder gegaan met coderen door me vooral te focussen op de CSS en ook om het ontwerp al responsief te maken. Een essentieel onderdeel van de front-end ontwikkeling in ons project. Ook waren we in week 5 veranderd van design (kleine vormgevings aanpassing) dus moest ik dit ook zsm aanpassen.
+Ik heb hierin ook de belangrijkste filter intro pagina's opgezet in buttons en vormgegeven.
+
+<img width="400" alt="Scherm­afbeelding 2025-03-14 om 15 04 26" src="https://github.com/user-attachments/assets/258ce8a9-d4df-4d0b-88c9-73108e467607" />
+<img width="307" alt="Scherm­afbeelding 2025-04-05 om 16 13 41" src="https://github.com/user-attachments/assets/aced0c5e-cd8c-41f1-ba9a-35d7fd77b487" />
+
+Daarnaast ben ik ook gelijk van start gegaan met het responsief maken van onze website. Een belangrijk onderdeel voor de gebruikers vriendelijkheid.
+
+Interactiviteit & funtionaliteit:
+* Ik heb in **week 5** gewerkt aan de interactieve functionaliteit waarin gebruikers meerdere knoppen kunnen selecteren bij onze intro filter pagina's. Ondanks de functie later is vervangen (door mij zelf), is dit wel een stuk code wat we hadden kunnen laten werken met de rest maar hier zijn andere keuzes in gemaakt op basis van feedback.
+* In **week 6** heb ik op basis van feedback in een feedback sessie te horen gekregen dat buttons gebruiken om te filteren en sorteren lastiger is of in ieder geval er voor zorgt dat filteren en sorteren via de back-end moet. In teamoverleg hebben we besproken dat we dit via de front-end wilden doen. Vooral omdat Vincent heel erg enthousiast was om deze taak op zich te nemen. 
+Hierdoor heb ik de buttons om moeten zetten in forms en opnieuw form te moeten geven. Dit kost wel weer extra tijd, maar om ons prototype technisch te verfijnen en gebruikersvriendelijker te maken leek dit wel de juiste keuze.
+* In **week 7** en **week 8** heb ik gewerkt aan een paar verschillende functionaliteiten. Alhoewel ook vooral uitgeprobeerd en af en toe vast gelopen. Een functie die mij wel is gelukt is het randomizen van je favorieten nummers als de gebruiker niet weet welke van zijn favorieten hij/zij wilt spelen. Dit is een extra functie voor de leuk. Daarnaast was ik aan de slag gegaan met voor elkaar krijgen om de antwoorden in de intro filter pagina's op te laten slaan en door te versturen naar onze home (resultaten pagina). Hierin heb ik de eerste pagina omgezet naar GET en de volgende POSTS (in de forms). Alleen ging ie vanaf de laatste form niet door naar de resultaten. Hierin heb ik verschillende dingen geprobeerd (te zien in week 8 verslag). Ik kwam er niet uit. Het bleek uiteindelijk dat ik hiervoor kennis nodig had van Vincent zijn code voor de resultaten pagina waar de filters ook staan. Hij kwam er uiteindelijk wel uit waardoor het proces nu werkend is.
 
 ### Documentatie
-Gedurende mijn proces in coderen ben ik tot nu toe alles aan het documenteren en zal dit ook bevorderen. Zo hou ik overzicht in waar ik mee bezig ben en in de keuzes die ik maak. Dit onderdeel van van deze competentie zal in de komende weken door worden gevoerd.
+Gedurende mijn proces in coderen ben ik tot nu toe alles aan het documenteren en zal dit ook bevorderen. Zo heb ik overzicht gehouden in waar ik mee bezig was en in de keuzes die ik heb gemaakt. Veel code stukken en meer detail over waar ik precies tegen aan liep is daar ook in terug te vinden.
 
 
