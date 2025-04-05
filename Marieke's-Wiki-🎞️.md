@@ -11,21 +11,15 @@ Deze week heb ik me vooral beziggehouden met de wiki, die nog verder moet worden
 
 # Week 4
 
-In week 4 zijn we begonnen aan het inlogscherm. Als frontender lag mijn focus op het maken van de form en het visuele ontwerp ervan. Daarnaast heb ik ervoor gezorgd dat alle CSS- en HTML-basis klaarstonden, zodat de backenders direct aan de slag konden met hun taken.
+In week 4 zijn we begonnen met het inlogscherm. Als frontender lag mijn focus op het maken van de form en het visuele ontwerp ervan. Daarnaast heb ik gezorgd voor de basis in HTML en CSS, zodat de backenders direct verder konden met hun taken. Ik heb ook de basis gelegd voor de fonts en de root aangemaakt met de kleurinstellingen die we als team gingen gebruiken.
 
-Wat me deze week opviel, is dat we nog moeite hebben met het mergen van code. We weten ondertussen hoe het moet, maar we moeten misschien meer afspraken maken over wanneer we wel en niet mergen. Ik merk dat ik het ook een beetje spannend vind. Ik ben namelijk bang om hierin grote fouten te maken wat heel erg cruciaal is voor andermans code.
+Wat me deze week opviel, is dat we nog moeite hadden met het mergen van code. Hoewel we wisten hoe we moesten mergen, verliep het niet altijd zonder problemen. Het was iets waar ik zelf wat spanning bij voelde, omdat ik bang was om grote fouten te maken die invloed zouden hebben op de code van anderen. We hebben hier als team regelmatig samengezeten om samen te mergen en problemen op te lossen. Dit was een proces waar ik me meer op moest inwerken om dit met meer vertrouwen en minder angst te kunnen doen. Soms heb ik ook hulp gezocht bij onze docent en teamgenoten om ervoor te zorgen dat alles goed verliep.
 
 <img width="300" alt="Scherm­afbeelding 2025-03-14 om 18 45 54" src="https://github.com/user-attachments/assets/ec04d686-99cd-400a-99c5-7e8fd75514fd" />
 <img width="300" alt="Scherm­afbeelding 2025-03-14 om 18 46 04" src="https://github.com/user-attachments/assets/23cf31f2-910d-4c77-b5ef-f54bddd60d13" />
 <img width="300" alt="Scherm­afbeelding 2025-03-14 om 18 46 14" src="https://github.com/user-attachments/assets/fc7e79c0-3bfb-489d-837e-82a5921ff0db" />
 
-Ik merkte vooral dat ik veel spanning had met het mergen dus we heb dit best vaak getest en soms ook merge foutmeldingen gehad. Hierbij ook weer op hulp gevraagd bij teammates om dit samen uit te vogelen of hulp gezocht bij de docent. Het is een stukje waar ik zelf nog even soepel in moet worden om dit met meer zekerheid te kunnen doen.
-
-Ik ben aan de slag te gegaan met EJS templates en hierin alle html op te zetten die we als basis nodig hebben. Ook is de basis gelegd in de CSS in de fonts en een root aangemaakt met de onze basis kleuren. Ik heb gewerkt aan de basis opbouw van de inlog formulieren pagina's. 
-
-Ook hebben we als team regelmatig samen gezeten om proberen te mergen. Dit was nog best wel een dingetje omdat dit niet altijd heel soepel liep. Tijdens de les zijn we allemaal aan de slag met coderen en dit zijn ook momenten waarin ik constant ervoor zorg dat waar ik mee bezig is in overeenstemming is met anderen. 
-
-We willen daarnaast ook onze site responsive maken en hier is ook al een begin aan gemaakt. 
+Ook zijn we begonnen met het responsief maken van de website. Er is al een begin mee gemaakt, en dit is iets waar we verder aan blijven werken om de gebruikerservaring op verschillende apparaten te optimaliseren.
 
 # Week 5
 
