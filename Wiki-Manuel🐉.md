@@ -25,7 +25,12 @@ Bij het ontwerpen van de pagina's ben ik bezig geweest met de typografie, kleure
 # 3️⃣ Prototypen
 ## Prototypeontwikkeling
 
+
 ## Documentatie
+Voor de Spotify scraper heb ik een readme gemaakt over hoe de scraper voor iemand anders te gebruiken is. Ook heb ik ervoor gezorgd dat alle specificaties duidelijk zijn maar dat er ook aanbevelingen zijn hoe iemand met wat meer code ervaringen het nog kan optimaliseren en nog ideeën voor toekomstige versies.
+![image](https://github.com/user-attachments/assets/cc8ed253-d6e1-4c58-a5e7-c09299602a6d)
+![image](https://github.com/user-attachments/assets/442adebd-ee46-4b76-b9e9-22b64dd657d8)
+De volledige readme is te vinden op: https://github.com/Manueldh/spotify-scraper
 
 
 # 4️⃣ Evalueren
@@ -33,19 +38,29 @@ Bij het ontwerpen van de pagina's ben ik bezig geweest met de typografie, kleure
 
 
 # 5️⃣ Samen ontwerpen
-## Feedback op teamrol
+## Feedback op teamrol && Hulp vragen
+De eerste 2/3 weken had eigenlijk iedereen wel nog problemen met Github en het mergen en ook ik, we hebben hier toen vaak samen mee gezeten en vaak feedback aan elkaar gevraagd hoe we dit moesten doen. Toen ik voor de eerste keer ging mergen heb ik ook aan Luka gevraagd of we even in een online meeting konden bellen zodat hij kon meekijken aangezien hij het al eerder had gedaan. We kwamen hier ook achter een terugkerend 'probleem'. Github gaf namelijk wel vaker aan dat er conflicten waren op plekken waar er eigenlijk niets aan de hand was.
+![Screenshot 2025-03-11 at 13 15 45](https://github.com/user-attachments/assets/858493bb-2778-4131-8fb3-31bf5f4ff054)
+Doordat we dit samen deden kwamen we er sneller achter en konden we dit ook delen met ons team.
+Zo hebben we eigenlijk allemaal het gehele project feedback aan elkaar gevraagd en persoonlijk heb ik zelf veel gespard met Luka, Luka deed ook de backend dus we konden hierbij elkaar regelmatig helpen. 
 
-## Hulp vragen
+Uiteraard heb ik in de les en tijdens feedback sessies ook hulp gevraagd aan de docenten, persoonlijk probeer ik altijd zelf het eerst op te lossen voordat ik echt de hulp ga vragen maar als het echt niet lukte of het duurde te lang vroeg ik hulp aan docenten. Zo had ik best veel moeite met het maken van de favorieten functie en na een feedback gesprek kwam ik eigenlijk tot de realisatie dat het favorieten opslaan anders moest, Sonja zei dat ik de button beter in een form kon zetten en dan een post request kon maken zodat ik dit niet moeilijk hoef te doen met een eigen fetch request via javascript. Ik heb dit gedaan en toen werkte het eigenlijk vrijwel gelijk met een stuk minder code. Wel had ik nog een probleem dat na de actie van het opslaan de pagina maar bleef laden en het uiteindelijk een foutmelding gaf en met hulp van CoPilot kwam ik erachter dat dat kwam omdat ik geen response terugstuur. 
+![image](https://github.com/user-attachments/assets/c75b747b-a961-457f-b470-368a7751ed80)
+Na wat hulp van Ivo in de les heb ik een redirect toegevoegd wat er voor zorgt dat de pagina dan opnieuw laad. Dit is wel de minder complexe versie omdat het herladen van de pagina wat minder 'professioneel' is dan dat het gewoon soepeltjes gaat en niet herlaad.
 
 
 # 6️⃣ Georganiseerd ontwerpen
 ## Projectplanning
+We hebben Github issues gebruikt voor de projectplanning.
+![image](https://github.com/user-attachments/assets/0b6b5305-b0e6-40f6-a17c-421d15c2d82d)
+Achteraf gezien heb ik hier minder gebruik van gemaakt dan dat ik wilde maar dit kwam omdat eigenlijk het al heel soepel liep zonder het altijd in Github te zetten en we wisten allemaal van elkaar waar we mee bezig waren. Op het begin hadden we een aantal doelen wat we wilden met onze app en we hebben eigenlijk gewoon stapsgewijs de doelen verdeeld per persoon en dan deze doelen afgerond. En op een gegeven moment rond week 7/8 hebben we extra functies kunnen toevoegen omdat we tijd over hadden. Zo heeft Luka bijvoorbeeld er voor gezorgd dat er een vrienden functie is op onze app. 
 
 ## Verslaglegging
-
+Ik heb wekelijks bijgehouden wat ik heb gedaan en wat de struggles waren, ook heb ik nog teruggeblikt op het project tijdens het schrijven van hoe ik aan deze competenties heb gewerkt.
 
 # 7️⃣ Professioneel ontwerpen
 ## Zelfreflectie
+
 
 ## Presenteren
 
@@ -116,5 +131,11 @@ Na het feedbackgesprek kwam ik eigenlijk tot de realisatie dat het favorieten op
 ![image](https://github.com/user-attachments/assets/c75b747b-a961-457f-b470-368a7751ed80)
 
 Na wat hulp van Ivo heb ik een redirect toegevoegd wat er voor zorgt dat de pagina dan opnieuw laad. Dit is wel de minder complexe versie omdat het herladen van de pagina wat minder 'professioneel' is dan dat het gewoon soepeltjes gaat en niet herlaad.
+
+# Week 8
+Getest met backend filteren. Favorieten verwijderen, spotify scraper updaten, nummers afspelen.
+
+# Week 9 
+Afronden (favorites popup), wiki. 
 
 
