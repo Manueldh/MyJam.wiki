@@ -198,14 +198,14 @@ De knopjes hier van edit details en log out heb ik neergezet. Ook heb ik de dial
 
 ## _Oriënteren en begrijpen_
 
-## Gebruikersbelangen
+### Gebruikersbelangen
 In deze fase heb ik onderzocht welke muziekgerelateerde apps en websites al bestaan en wat hun gebruikers nodig hebben. Ik ben samen met mijn team gaan brainstormen over de gebruikersbehoeften en hoe wij iets kunnen toevoegen aan de bestaande apps. Hierdoor kreeg ik inzicht in de problemen en behoeftes van gebruikers en hoe onze app hierop in kon spelen. 
 
 Ik heb vergeleken met andere muziek apps, reviews doorgelezen en een paar artikelen zoals, https://www.igeeksblog.com/best-music-streaming-iphone-ipad-apps/ & https://techround.co.uk/startups/the-best-apps-and-startups-for-learning-an-instrument/ om zo onderzoek te doen naar waarom deze apps worden aanbevelen en wat de gebruiker verwacht van een soortgelijke app/website.
 
 Op de manier kon ik de gebruikers belangen op een rijtje zetten die ik heb uitgewerkt in de gezamelijke productbiografie van ons team.
 
-## Technische analyse
+### Technische analyse
 
 Ik heb producteisen onderzocht waarop ik mij wil focussen in de webapp en vervolgens heb ik onderzoek gedaan naar de technische mogelijkheden. Hierbij hebben we als team gekeken naar databases, API’s en de benodigde programmeertalen en frameworks, zoals Node.js en Express. Daarnaast heb ik ook visueel onderzoek gedaan met behulp van moodboards en wireframes om verschillende mogelijkheden van de toekomstige webapp in kaart te brengen.
 
@@ -214,7 +214,7 @@ Tijdens het onderzoek overwogen we de Spotify API te gebruiken voor muziekdata. 
 
 ## _Verbeelden en conceptualiseren_
 
-## Conceptontwikkeling
+### Conceptontwikkeling
 Om ons idee tot leven te wekken, ben ik begonnen met het maken van mindmaps om verschillende conceptmogelijkheden te verkennen. Ik wilde een concept ontwikkelen dat aansluit bij al onze interesses en we kwamen zo op het idee voor een app voor mensen die een muziekinstrument bespelen en inspiratie zoeken voor liedjes.
 
 ![mindmap](https://github.com/user-attachments/assets/627fa0e1-37b3-442f-be20-1804a09d74d7)
@@ -222,7 +222,7 @@ Om ons idee tot leven te wekken, ben ik begonnen met het maken van mindmaps om v
 <img width="785" alt="Scherm­afbeelding 2025-04-02 om 15 40 49" src="https://github.com/user-attachments/assets/6536b4e4-09fa-4698-9f4a-3bf38e7d053b" />
 
 
-## Visueel communiceren & stijlgids
+### Visueel communiceren & stijlgids
 Om dit idee verder te verbeelden en conceptualiseren, ben ik aan de slag gegaan met een visueel moodboard en een lo-fi ontwerp. Vervolgens heb ik nagedacht over de gewenste look & feel van de webapp. We merkten dat kleuren zoals geel en oranje goed pasten bij de sfeer die we wilden creëren, en we hebben deze gekozen als basis voor het ontwerp.
 
 <img width="990" alt="wireflow" src="https://github.com/user-attachments/assets/d3772f31-0ce6-4e63-9bc8-9f6c0a6cfc48" />
