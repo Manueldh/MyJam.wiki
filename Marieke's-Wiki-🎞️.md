@@ -309,7 +309,7 @@ De back-end in ons team heeft vooral voor de veiligheid gezorgd in onze website.
 * Mini feedback moment van ander team (week 4/5)
 * Gebruikerstest met familie (week 8)
 
-Halverwege het project (week 4/5) ontvingen we van een ander team feedback over onze visuele stijl. Zij gaven aan dat de gebruikte kleuren niet goed aansloten bij het thema ‘muziek’. Op basis hiervan hebben we ons concept visueel herzien en de kleuren aangepast zodat het beter matchte met de beleving die we willen overbrengen.
+Halverwege het project (week 4/5) ontvingen we van een ander team feedback over onze visuele stijl. Zij gaven aan dat de gebruikte kleuren niet goed aansloten bij het thema ‘muziek’. Op basis hiervan hebben we ons concept visueel herzien en de kleuren aangepast zodat het beter overeen kwam met de beleving die we willen overbrengen.
 
 In de laatste week (week 8) heb ik het eindproduct getest bij mijn ouders. Zij vonden het ontwerp indrukwekkend, maar hadden ook een paar opmerkingen. Zo vroegen ze zich af of je bladmuziek kon inzien—iets, waar wij ons in dit project niet op hadden gefocust. Daarnaast waren ze van mening dat er weinig afbeeldingen waren, terwijl zij dat juist aantrekkelijk vinden. Zelf als team hebben we vooral gefocust om het visueel toegankelijk te maken door niet teveel onnodige visuele beelden toe te voegen.
 
