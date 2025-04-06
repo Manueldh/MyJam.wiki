@@ -147,13 +147,13 @@ En als laatste heb ik nog het probleem dat als ik een 2e favoriet wil opslaan da
 
 # Week 7
 
-Na het feedbackgesprek kwam ik eigenlijk tot de realisatie dat het favorieten opslaan anders moet, Sonja zei dat ik de button beter in een form kon zetten en dan een post request kon maken zodat ik dit niet moeilijk hoef te doen met een eigen fetch request via javascript. Ik heb dit gedaan en toen werkte het eigenlijk vrijwel gelijk met een stuk minder code. Wel had ik nog een probleem dat na de actie van het opslaan de pagina maar bleef laden en het uiteindelijk een foutmelding gaf en met hulp van CoPilot kwam ik erachter dat dat kwam omdat ik geen response terugstuur. 
+Na het feedbackgesprek kwam ik eigenlijk tot de realisatie dat het favorieten opslaan anders moet, Sonja zei dat ik de button beter in een form kon zetten en dan een post request kon maken zodat ik dit niet moeilijk hoef te doen met een eigen fetch request via javascript. Ik heb dit gedaan en toen werkte het eigenlijk vrijwel gelijk met een stuk minder code. Wel had ik nog een probleem dat na de actie van het opslaan de pagina maar bleef laden en het uiteindelijk een foutmelding gaf en met hulp van CoPilot kwam ik erachter dat dat kwam omdat ik geen response terugstuur.\
 ![image](https://github.com/user-attachments/assets/c75b747b-a961-457f-b470-368a7751ed80)
 
 Na wat hulp van Ivo heb ik een redirect toegevoegd wat er voor zorgt dat de pagina dan opnieuw laad. Dit is wel de minder complexe versie omdat het herladen van de pagina wat minder 'professioneel' is dan dat het gewoon soepeltjes gaat en niet herlaad.
 
 # Week 8
-In week 8 ben ik begonnen met de backend voor het filteren, Vincent was bezig met de frontend en we wilden kijken wat nou beter werkte. Dit was eigenlijk best simpel alleen hebben we de overweging gemaakt om het op frontend te doen. Qua performance was in eerste instantie via backend veel beter alleen wisten we dat we dit op de frontend even goed zouden kunnen krijgen. En op de frontend konden de filters toegepast worden zonder op een submit knop te hoeven klikken en de pagina dus ook niet refresht waardoor het veel soepeler is. Vooral door dit hebben we besloten het op de frontend te doen, het enige nadeel is dan dat je geen linkjes kunt delen van de resultaten omdat het dus niet de url aanpast.
+In week 8 ben ik begonnen met de backend voor het filteren, Vincent was bezig met de frontend en we wilden kijken wat nou beter werkte. Dit was eigenlijk best simpel alleen hebben we de overweging gemaakt om het op frontend te doen. Qua performance was in eerste instantie via backend veel beter alleen wisten we dat we dit op de frontend even goed zouden kunnen krijgen. En op de frontend konden de filters toegepast worden zonder op een submit knop te hoeven klikken en de pagina dus ook niet refresht waardoor het veel soepeler is. Vooral door dit hebben we besloten het op de frontend te doen, het enige nadeel is dan dat je geen linkjes kunt delen van de resultaten omdat het dus niet de url aanpast.\
 <img width="533" alt=" Haal filters op uit de queryparameters" src="https://github.com/user-attachments/assets/7064801f-9a62-4bfa-ade9-703dfd3a9005" />
 
 Ook ben ik bezig geweest met het updaten van de Spotify scraper. Op het moment voegen we nieuwe data toe aan de database via de resultaten pagina. Dus elke keer als het wordt geladen wordt gecheckt of er nieuwe data toegevoegd kan worden aan de database in plaats van dat we het gewoon regelen via de scraper.
@@ -161,12 +161,12 @@ Ook ben ik bezig geweest met het updaten van de Spotify scraper. Op het moment v
 Dit is dus eigenlijk onnodige code wat de performance minder goed is dus heb ik besloten om de scraper up te daten en de database te resetten en opnieuw te vullen met alle goede data. 
 
 ![spotifyld track id,](https://github.com/user-attachments/assets/8972f0d5-eee3-493a-bae8-a5e8f9638edb) \
-Zo is hier echt alle data die we nodig hebben toegevoegd aan de database en heb ik voor elke genre die we hebben op de website 250 nummers toegevoegd. Ook wilden we de previewUrls toevoegen alleen als we die van Spotify gebruikten gaf hij aan dat hij deze niet kon vinden.
+Zo is hier echt alle data die we nodig hebben toegevoegd aan de database en heb ik voor elke genre die we hebben op de website 250 nummers toegevoegd. Ook wilden we de previewUrls toevoegen alleen als we die van Spotify gebruikten gaf hij aan dat hij deze niet kon vinden.\
 ![spotifyld track id,](https://github.com/user-attachments/assets/3669c57b-70af-42e5-bd4c-ecdd1912222d) \
 ![Pasted Graphic 3](https://github.com/user-attachments/assets/bf6fe18b-2ffc-4149-bef2-a43222c3a320)
 
 Na wat onderzoek bleek dat Spotify de previewUrls niet meer ondersteund en we dus niet de muziek konden laten afspelen. Na nog wat meer onderzoek kwam ik er gelukkig achter dat iemand een package had gemaakt die er juist wel weer voor zorgde dat dit kon (https://www.npmjs.com/package/spotify-preview-finder). Het enige wat ik nog moest doen was dit koppelen met mijn scraper.
-![Pasted Graphic 5](https://github.com/user-attachments/assets/44c7b469-7a79-4422-a770-e04a6a03a6d3)
+![Pasted Graphic 5](https://github.com/user-attachments/assets/44c7b469-7a79-4422-a770-e04a6a03a6d3)\
 Met wat hulp van CoPilot is dit ook gelukt en kreeg ik voor elk nummer nu de juiste preview url waarin een fragment van 30seconden van het nummer staat die dan afgespeeld kan worden. 
 ![Pasted Graphic 6](https://github.com/user-attachments/assets/b0b0ccbb-9efd-47c3-89ae-07f171fa8f13)
 
