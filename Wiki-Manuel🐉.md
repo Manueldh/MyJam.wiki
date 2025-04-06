@@ -84,7 +84,7 @@ Terugkijkend denk ik dat de code van mijn stukjes wel wat netter had gemogen, ik
 
 
 
-# Verslag per week
+# 9️⃣ Verslag per week
 
 ## Week 3
 In deze week zijn we gestart met ons project en hebben we ons idee bedacht. We hebben ook een technische analyse gemaakt waarin we hebben gekeken naar welke packages we gingen gebruiken en welke api's en eventuele databases.
