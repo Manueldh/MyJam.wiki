@@ -83,14 +83,17 @@ Ik heb ook met het ontwerpen van de app bepaalde UI/UX principes in gedachtes ge
 Terugkijkend denk ik dat de code van mijn stukjes wel wat netter had gemogen, ik heb bijvoorbeeld ook een aantal keer de hulp van CoPilot gebruikt en die voegt dan comments toe wat erg handig is, maar op bepaalde andere functies van mij doe ik dat dan weer niet wat het een beetje inconsistent maakt en wellicht wat lastiger voor andere om het te begrijpen.
 
 
-# Week 3
+
+# Verslag per week
+
+## Week 3
 In deze week zijn we gestart met ons project en hebben we ons idee bedacht. We hebben ook een technische analyse gemaakt waarin we hebben gekeken naar welke packages we gingen gebruiken en welke api's en eventuele databases.
 Hierna zijn ik en Luka begonnen met het project starten en op Github plaatsen. Hierbij hebben we al een aantal basis dingen gedaan en hebben we ook alvast wat simpele error handlings toegevoegd voor de gebruiksvriendelijkheid, deze willen we wel nog uitbreiden qua vormgeving maar dit doet de frontend later. We hebben ook al een paar routes getest om te kijken of alles werkte. 
 
 Als laatste hebben we ook afspraken gemaakt in ons team, zo hebben we een aantal code regels en hebben we afgesproken om issues te maken in Github als projectplanning.
 
 
-# Week 4
+## Week 4
 In week 4 ben ik zelf vooral bezig geweest met de api van Spotify laten werken. Ik liep hier tegen veel problemen aan omdat er nergens echt duidelijk stond hoe het nou moest.
 ![image](https://github.com/user-attachments/assets/daf8a036-a98d-41e3-9139-d60fe152170b)
 Dit is wat in de documentatie van Spotify zelf staat alleen hier kon ik niet veel van maken aangezien er niet echt werd beschreven hoe het nou precies moest maar meer de stappen die je moet volgen. Ik heb ook verschillende Youtube videos gekeken naar mensen die het deden maar kon niet echt een goede video vinden over hoe het nou echt werkte en moest op de manier die ik wilde.
@@ -101,7 +104,7 @@ Dit is de code die ik nu heb en daarmee krijg ik als ik inlog met mijn Spotify a
 
 
 
-# Week 5
+## Week 5
 Ik begon in week 5 met de Spotify Api op de juiste manier laten werken, dit vergde eerst wat meer onderzoek naar de Spotify Api zelf en toen kwam ik erachter dat je 2 verschillende flows had om data op te vragen. Een was de Authorization Code Flow en hierbij moet je dus een gebruiker laten inloggen met zijn/haar Spotify account.
 <img width="1439" alt="image" src="https://github.com/user-attachments/assets/83890e36-93f1-4bd3-94b2-03c95e1068ae" />
 Dit was de manier hoe ik het eerst had gedaan en nu kwam ik er dus achter dat dat de verkeerde was.
@@ -128,7 +131,7 @@ Nu kon ik handmatig de genre veranderen nadat ik het script had gerund om 50 ver
 Het toevoegen van random instrumenten met daarbij ook nog een random moeilijkheidsgraad was ook niet al te lastig, ik had een array met al onze beschikbare instrumenten gemaakt en een functie geschreven die hier 4 random instrumenten uithaalde, en daarvan een object maakte die een random getal van 1 t/m 5 had die de moeilijkheidsgraad van het instrument aangaf. 
 
 
-# Week 6
+## Week 6
 In week 6 ben ik begonnen met het opslaan van favorieten, ik merk dat we allemaal nog een beetje confused zijn over wanneer we nou backend en frontend moeten gebruiken of wanneer wat het handigst is. Vandaar dat ik voor deze keer een klein stukje frontend heb geschreven zodat de frontenders door konden gaan met waar ze mee bezig waren. Door dit te doen heb ik al gelijk een beter beeld wat de frontend moet doen als we dit soort functies willen maken dus kan ik ze daar in de toekomst bij helpen. 
 Ik kom op het moment wel tegen allemaal verschillende problemen aan. Ik heb nu een div gemaakt die een data-tag genaamd spotify-id heeft en daarin staat het Spotify ID (in de toekomst wordt dit dan dynamisch met de Spotify Api). In die div zit een knop en die moet er voor zorgen dat het opslaat in de favorieten.
 <img width="1061" alt="image" src="https://github.com/user-attachments/assets/d1e02511-e7f8-4239-81a7-524f902cef95" />
@@ -145,14 +148,14 @@ Eigenlijk wil ik mergen maar dan niet in de main maar in mijn branch alleen weet
 En als laatste heb ik nog het probleem dat als ik een 2e favoriet wil opslaan dat ik dan een foutmelding krijg. Ik denk zelf dat dit te maken heeft met dat er op het moment iets undefined wordt toegevoegd aan de array en dit niet 2 keer kan dus ik wil dat als eerst oplossen.
 
 
-# Week 7
+## Week 7
 
 Na het feedbackgesprek kwam ik eigenlijk tot de realisatie dat het favorieten opslaan anders moet, Sonja zei dat ik de button beter in een form kon zetten en dan een post request kon maken zodat ik dit niet moeilijk hoef te doen met een eigen fetch request via javascript. Ik heb dit gedaan en toen werkte het eigenlijk vrijwel gelijk met een stuk minder code. Wel had ik nog een probleem dat na de actie van het opslaan de pagina maar bleef laden en het uiteindelijk een foutmelding gaf en met hulp van CoPilot kwam ik erachter dat dat kwam omdat ik geen response terugstuur.\
 ![image](https://github.com/user-attachments/assets/c75b747b-a961-457f-b470-368a7751ed80)
 
 Na wat hulp van Ivo heb ik een redirect toegevoegd wat er voor zorgt dat de pagina dan opnieuw laad. Dit is wel de minder complexe versie omdat het herladen van de pagina wat minder 'professioneel' is dan dat het gewoon soepeltjes gaat en niet herlaad.
 
-# Week 8
+## Week 8
 In week 8 ben ik begonnen met de backend voor het filteren, Vincent was bezig met de frontend en we wilden kijken wat nou beter werkte. Dit was eigenlijk best simpel alleen hebben we de overweging gemaakt om het op frontend te doen. Qua performance was in eerste instantie via backend veel beter alleen wisten we dat we dit op de frontend even goed zouden kunnen krijgen. En op de frontend konden de filters toegepast worden zonder op een submit knop te hoeven klikken en de pagina dus ook niet refresht waardoor het veel soepeler is. Vooral door dit hebben we besloten het op de frontend te doen, het enige nadeel is dan dat je geen linkjes kunt delen van de resultaten omdat het dus niet de url aanpast.\
 <img width="533" alt=" Haal filters op uit de queryparameters" src="https://github.com/user-attachments/assets/7064801f-9a62-4bfa-ade9-703dfd3a9005" />
 
@@ -171,7 +174,7 @@ Met wat hulp van CoPilot is dit ook gelukt en kreeg ik voor elk nummer nu de jui
 ![Pasted Graphic 6](https://github.com/user-attachments/assets/b0b0ccbb-9efd-47c3-89ae-07f171fa8f13)
 
 
-# Week 9 
+## Week 9 
 In deze week moesten we de laatste dingetjes fixen en ben ik ook veel bezig geweest met de wiki. Daarnaast heb ik nog de functionaliteit gemaakt van een popup als er iets wordt opgeslagen in favorieten en natuurlijk de foutmelding als er iets niet opgeslagen wordt. Luka had de functionaliteit van deze meldingen al gemaakt dus hoorde dit soepel te gaan. Alleen gebeurde er niks toen ik op de knop klikte, als ik een console log toevoegde dan werkte dit wel dus wist ik even niet waar mijn fout lag. Na overleg met Luka bleek het dat ik geen message bij de Render had toegevoegd waardoor er dus geen message werd doorgegeven naar de frontend en het dus ook geen message kon laten zien.
 ![title 'Filter   Sorteer',](https://github.com/user-attachments/assets/e0bebed5-e433-4169-8642-f7608705e201)
 
