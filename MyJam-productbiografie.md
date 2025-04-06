@@ -201,6 +201,17 @@ Niet iedereen was het eens met de kleur blauw/paars dus zijn we vervolgens nog e
 
 Binnen het team zijn we nog in gesprek over de aanpak voor het verwerken van requests naar de Spotify API en de database. We overwegen of deze eerst via de server (backend) moeten verlopen of direct vanuit de frontend uitgevoerd kunnen worden. Het is wel een functie wat er aan zit te komen aangezien andere taken zoals CSS en databases, accounts maken etc. al bijna afgerond zijn. 
 
+## Evaluatie
+
+Gedurende het project hebben we meerdere keren feedback verzameld van mensen buiten ons team om ons prototype te evalueren. Rond week 4/5 ontvingen we tijdens een peer review van een ander team de opmerking dat onze kleuren niet goed aansloten bij het muzikale thema van ons concept. Op basis van die input besloten we onze visuele stijl aan te passen. We experimenteerden met andere kleuren en introduceerden een dark mode, die we opnieuw voorlegden aan dezelfde groep. Zij vonden dit visueel sterker en beter passen bij het onderwerp.
+
+In de laatste week hebben we gebruikerstests gedaan met familieleden. Zo heeft Manuel zijn zusje, een beginnende gitarist, de site laten testen. Zij vond de site duidelijk, eenvoudig te gebruiken en vond het een leuke toevoeging dat je direct een preview van een liedje kon horen. Wel miste ze de mogelijkheid om de nummers ook echt te oefenen, bijvoorbeeld via bladmuziek of oefenopties. Dat hebben we vanwege de beperkte tijd niet kunnen maken, maar het liet wel zien waar we het product in de toekomst kunnen uitbreiden.
+
+Marieke heeft het prototype getest bij haar ouders. Zij vonden het product indrukwekkend, maar stelden soortgelijke vragen over of je de nummers ook kon bespelen of bladmuziek kon inzien. Daarnaast merkten ze op dat ze wat meer visuele elementen misten, zoals afbeeldingen. Vanuit het team hadden wij bewust gekozen voor een minimalistische stijl om de site toegankelijk en overzichtelijk te houden, maar het was waardevol om dit soort voorkeuren mee te krijgen vanuit een ander perspectief.
+
+De verschillende evaluatiemomenten leverden ons waardevolle inzichten op. Sommige feedback hebben we direct toegepast, zoals de visuele aanpassing met betrekking tot kleurgebruik, terwijl andere suggesties (zoals bladmuziek en meer afbeeldingen) door tijdsdruk of keuzes in onze focus niet zijn meegenomen.
+
+
 
 
 
